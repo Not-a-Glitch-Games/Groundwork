@@ -2,7 +2,7 @@ plugins {
     id("net.notaglitch.solarsim.mod") version "0.2.0-0.8.8c8.7-snapshot8"
 }
 
-val release = "0.1.1"
+val release = "0.1.2"
 val game = "0.8.8c8.7-snapshot8"
 val sdk = "0.2.0-$game" // the plugin above has to repeat it
 
