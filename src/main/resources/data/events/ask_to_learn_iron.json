@@ -1,0 +1,25 @@
+{
+  "id": "groundwork:ask_to_learn_iron",
+  "title": "The {tribe} Ask to Learn",
+  "body": "The elders of the {tribe} have come a long way. They have seen how your people live now, and ask if their children may learn it too.",
+  "spawn": {
+    "on": "day",
+    "chance": 0.006,
+    "repeatEvery": 420,
+    "conditions": [{"type": "age", "target": "groundwork:iron"}, {"type": "tribe_behind", "amount": 1}]
+  },
+  "choices": [
+    {
+      "id": "teach_them",
+      "label": "Teach them",
+      "outcomeText": "They go home with full heads. Before they leave, they show your people something in return.",
+      "effects": [{"type": "share_ages"}, {"type": "tech_hint", "amount": 0.4}]
+    },
+    {
+      "id": "not_now",
+      "label": "Not now",
+      "outcomeText": "They thank you for the meal, and go home.",
+      "effects": [{"type": "tribe_attitude", "amount": -6}]
+    }
+  ]
+}

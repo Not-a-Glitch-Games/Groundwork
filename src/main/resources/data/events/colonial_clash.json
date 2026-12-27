@@ -8,7 +8,8 @@
       "id": "stand_your_ground",
       "label": "Stand your ground",
       "outcomeText": "Gunboats anchor in the bay.",
-      "effects": [{"type": "country_war"}]
+      "effects": [{"type": "country_war"}],
+      "requires": "groundwork:steam_power"
     },
     {
       "id": "trade_rights_for_peace",

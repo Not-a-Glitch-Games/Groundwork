@@ -17,7 +17,8 @@
       "effects": [
         {"type": "resource", "target": "solarsim:structurals", "amount": -50},
         {"type": "resource", "target": "solarsim:food", "amount": -20}
-      ]
+      ],
+      "requires": "groundwork:deep_wells"
     },
     {
       "id": "tax_the_rich_in_grain",

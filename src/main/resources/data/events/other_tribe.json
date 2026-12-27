@@ -6,26 +6,42 @@
     "on": "day",
     "chance": 0.006,
     "repeatEvery": 0,
-    "conditions": [{"type": "age", "target": "groundwork:stone"}, {"type": "tech", "target": "groundwork:language"}]
+    "conditions": [{"type": "age", "target": "groundwork:stone"}, {"type": "tech", "target": "groundwork:language"}, {"type": "tribe_unmet", "amount": 1}]
   },
   "choices": [
     {
       "id": "trade_with_them",
       "label": "Trade with them",
       "outcomeText": "Shells for flint. They show your people a better way to tie a knot.",
-      "effects": [{"type": "resource", "target": "solarsim:credits", "amount": 6}, {"type": "resource", "target": "solarsim:science", "amount": 8}]
+      "effects": [
+        {"type": "meet_tribe"},
+        {"type": "resource", "target": "solarsim:credits", "amount": 6},
+        {"type": "tech_hint", "amount": 0.4},
+        {"type": "tribe_attitude", "amount": 8}
+      ]
     },
     {
       "id": "ask_them_to_stay",
       "label": "Ask them to stay",
       "outcomeText": "Their children are playing with yours before the evening.",
-      "effects": [{"type": "people", "amount": 0.15}, {"type": "resource", "target": "solarsim:food", "amount": -10}]
+      "effects": [
+        {"type": "meet_tribe"},
+        {"type": "people", "amount": 0.15},
+        {"type": "resource", "target": "solarsim:food", "amount": -10},
+        {"type": "tribe_attitude", "amount": 12}
+      ]
     },
     {
       "id": "show_them_your_spears",
       "label": "Show them your spears",
       "outcomeText": "They leave the shells behind.",
-      "effects": [{"type": "resource", "target": "solarsim:credits", "amount": 4}, {"type": "stability", "amount": -3}]
+      "effects": [
+        {"type": "meet_tribe"},
+        {"type": "resource", "target": "solarsim:credits", "amount": 4},
+        {"type": "stability", "amount": -3},
+        {"type": "tribe_attitude", "amount": -25}
+      ],
+      "requires": "groundwork:throwing_spears"
     }
   ]
 }

@@ -12,7 +12,8 @@
         {"type": "plague", "amount": 0.7},
         {"type": "stability", "amount": -5},
         {"type": "resource", "target": "solarsim:credits", "amount": -80}
-      ]
+      ],
+      "requires": "groundwork:quarantine_law"
     },
     {
       "id": "call_every_doctor",
@@ -22,7 +23,8 @@
         {"type": "plague", "amount": 0.55},
         {"type": "resource", "target": "solarsim:credits", "amount": -160},
         {"type": "health", "amount": 4}
-      ]
+      ],
+      "requires": "groundwork:medicine_schools"
     },
     {
       "id": "close_the_ports",

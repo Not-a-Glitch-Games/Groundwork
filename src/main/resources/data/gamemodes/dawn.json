@@ -1,7 +1,7 @@
 {
   "id": "groundwork:dawn",
   "name": "SolarSim: Groundwork",
-  "description": "Begin with one tribe on your own planet, and lead it through the ages of history. When it reaches space, the usual game begins. For one player.",
+  "description": "Begin with one tribe on your own planet, and lead it through the ages of history. When it reaches space, the usual game begins.",
   "home": {
     "ages": [
       "groundwork:stone",
@@ -53,6 +53,23 @@
         "Ysselay",
         "Zanthe",
         "Brackwater"
+      ]
+    },
+    "tribes": {
+      "count": 3,
+      "names": [
+        "Red Hand",
+        "River Folk",
+        "Shell Keepers",
+        "Night Fishers",
+        "Stone Singers",
+        "Ash Walkers",
+        "Heron Clan",
+        "Reed People",
+        "Drum People",
+        "Far Walkers",
+        "Star Counters",
+        "Salt Folk"
       ]
     },
     "words": {

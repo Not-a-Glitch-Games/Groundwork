@@ -1,0 +1,35 @@
+{
+  "id": "groundwork:better_way_iron",
+  "title": "A Better Way",
+  "body": "A visitor from the {tribe} watches your people work, sighs, and sits down to show them how it is done at home.",
+  "spawn": {
+    "on": "day",
+    "chance": 0.003,
+    "repeatEvery": 600,
+    "conditions": [{"type": "age", "target": "groundwork:iron"}, {"type": "tribe_met", "amount": 1}]
+  },
+  "choices": [
+    {
+      "id": "watch_closely",
+      "label": "Watch closely",
+      "outcomeText": "It really is easier that way.",
+      "effects": [{"type": "tech_hint", "amount": 0.3}, {"type": "tribe_attitude", "amount": 3}]
+    },
+    {
+      "id": "trade_secrets",
+      "label": "Trade secrets",
+      "outcomeText": "Both sides go home sure that they got the better of it.",
+      "effects": [
+        {"type": "tech_hint", "amount": 0.45},
+        {"type": "resource", "target": "solarsim:science", "amount": -8},
+        {"type": "tribe_attitude", "amount": 8}
+      ]
+    },
+    {
+      "id": "we_know_better",
+      "label": "We know better",
+      "outcomeText": "The visitor leaves, still laughing.",
+      "effects": [{"type": "stability", "amount": 2}, {"type": "tribe_attitude", "amount": -8}]
+    }
+  ]
+}

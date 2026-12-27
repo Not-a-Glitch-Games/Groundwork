@@ -16,7 +16,8 @@
       "effects": [
         {"type": "resource", "target": "solarsim:science", "amount": 240},
         {"type": "resource", "target": "solarsim:credits", "amount": -100}
-      ]
+      ],
+      "requires": "groundwork:optics"
     },
     {
       "id": "fund_the_architects",

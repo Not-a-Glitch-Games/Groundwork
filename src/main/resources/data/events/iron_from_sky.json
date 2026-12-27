@@ -8,7 +8,8 @@
       "id": "make_a_sword_of_it",
       "label": "Make a sword of it",
       "outcomeText": "No one who sees it wants to fight you.",
-      "effects": [{"type": "stability", "amount": 4}, {"type": "country_attitude", "amount": 6}]
+      "effects": [{"type": "stability", "amount": 4}, {"type": "country_attitude", "amount": 6}],
+      "requires": "groundwork:iron_smelting"
     },
     {
       "id": "study_it",

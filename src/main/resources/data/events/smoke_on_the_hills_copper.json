@@ -1,0 +1,31 @@
+{
+  "id": "groundwork:smoke_on_the_hills_copper",
+  "title": "Smoke on the Hills",
+  "body": "There is smoke where nobody of yours lives. By noon, people with baskets come down the path.",
+  "spawn": {
+    "on": "day",
+    "chance": 0.004,
+    "repeatEvery": 500,
+    "conditions": [{"type": "age", "target": "groundwork:copper"}, {"type": "tribe_unmet", "amount": 1}]
+  },
+  "choices": [
+    {
+      "id": "look_into_the_baskets",
+      "label": "Look into the baskets",
+      "outcomeText": "Under the dried fish lies something your people have never seen.",
+      "effects": [{"type": "meet_tribe"}, {"type": "tech_hint", "amount": 0.35}, {"type": "tribe_attitude", "amount": 5}]
+    },
+    {
+      "id": "send_food_ahead",
+      "label": "Send food ahead",
+      "outcomeText": "They eat all of it, and only then begin to speak.",
+      "effects": [{"type": "meet_tribe"}, {"type": "resource", "target": "solarsim:food", "amount": -20}, {"type": "tribe_attitude", "amount": 18}]
+    },
+    {
+      "id": "stand_guard",
+      "label": "Stand guard",
+      "outcomeText": "They nod, and camp within sight.",
+      "effects": [{"type": "meet_tribe"}, {"type": "stability", "amount": 2}, {"type": "tribe_attitude", "amount": -10}]
+    }
+  ]
+}
