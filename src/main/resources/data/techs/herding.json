@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:herding",
+  "id": "groundwork:herding",
   "name": "Herding",
   "description": "Why follow the herd, when the herd can follow you?",
-  "age": "dawn_of_ages:stone",
+  "age": "groundwork:stone",
   "scienceCost": 95,
-  "prerequisites": ["dawn_of_ages:throwing_spears", "dawn_of_ages:shelters"],
+  "prerequisites": ["groundwork:throwing_spears", "groundwork:shelters"],
   "home": {"food": 0.15}
 }

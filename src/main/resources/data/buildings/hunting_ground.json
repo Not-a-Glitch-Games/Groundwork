@@ -1,17 +1,17 @@
 {
-  "id": "dawn_of_ages:hunting_ground",
+  "id": "groundwork:hunting_ground",
   "name": "Hunting Ground",
   "description": "Best where there is game.",
   "costs": {"solarsim:structurals": 9},
-  "requiredTech": "dawn_of_ages:throwing_spears",
+  "requiredTech": "groundwork:throwing_spears",
   "maxLevel": 2,
   "map": {
     "ground": ["home"],
     "shape": "hut",
     "workers": 1,
     "size": 0.8,
-    "lastAge": "dawn_of_ages:iron",
-    "age": "dawn_of_ages:stone",
+    "lastAge": "groundwork:iron",
+    "age": "groundwork:stone",
     "home": {"food": 0.36}
   }
 }

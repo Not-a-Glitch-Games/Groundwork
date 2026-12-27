@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:smooth_pyramid",
+  "id": "groundwork:smooth_pyramid",
   "name": "Great Pyramid",
   "description": "Smooth white sides that can be seen from two days away. Remembered for its builders: more structurals in the space ages.",
   "costs": {"solarsim:structurals": 4500, "solarsim:credits": 1700},
-  "requiredTech": "dawn_of_ages:monumental_masonry",
+  "requiredTech": "groundwork:monumental_masonry",
   "maxLevel": 1,
   "map": {
     "ground": ["home"],
@@ -11,7 +11,7 @@
     "size": 3,
     "group": "pyramid",
     "limit": 1,
-    "age": "dawn_of_ages:ancient",
+    "age": "groundwork:ancient",
     "home": {"stability": 8, "wealth": 0.5},
     "legacy": {"STRUCTURALS_INCOME_MULT": 1.05}
   }

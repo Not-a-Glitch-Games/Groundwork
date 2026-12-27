@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:star_charts",
+  "id": "groundwork:star_charts",
   "name": "Star Charts",
   "description": "The wandering lights are given names, and their paths are written down.",
-  "age": "dawn_of_ages:bronze",
+  "age": "groundwork:bronze",
   "scienceCost": 1100,
-  "prerequisites": ["dawn_of_ages:mathematics"],
+  "prerequisites": ["groundwork:mathematics"],
   "home": {"knowledge": 0.15}
 }

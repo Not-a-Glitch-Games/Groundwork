@@ -1,24 +1,24 @@
 {
-  "id": "dawn_of_ages:first_words",
+  "id": "groundwork:first_words",
   "title": "The First Words",
-  "start": {"conditions": [{"type": "age", "target": "dawn_of_ages:bronze"}]},
+  "start": {"conditions": [{"type": "age", "target": "groundwork:bronze"}]},
   "stages": [
     {
       "id": "write",
       "text": "There are too many sheep, debts and promises to remember. Invent a way to write them down.",
-      "goals": [{"type": "tech", "target": "dawn_of_ages:writing"}],
+      "goals": [{"type": "tech", "target": "groundwork:writing"}],
       "effects": [{"type": "resource", "target": "solarsim:science", "amount": 40}]
     },
     {
       "id": "school",
       "text": "Build a House of Scribes.",
-      "goals": [{"type": "building", "target": "dawn_of_ages:scribe_house", "amount": 1}],
+      "goals": [{"type": "building", "target": "groundwork:scribe_house", "amount": 1}],
       "effects": [{"type": "resource", "target": "solarsim:science", "amount": 50}]
     },
     {
       "id": "law",
       "text": "Your people want to know what is allowed before they are punished for it.",
-      "goals": [{"type": "tech", "target": "dawn_of_ages:code_of_laws"}],
+      "goals": [{"type": "tech", "target": "groundwork:code_of_laws"}],
       "effects": [
         {"type": "stability", "amount": 8},
         {"type": "message", "text": "The laws stand in the middle of the city. Someone reads them aloud every morning."}

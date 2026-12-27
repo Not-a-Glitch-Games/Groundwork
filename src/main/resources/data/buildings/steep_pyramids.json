@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:steep_pyramids",
+  "id": "groundwork:steep_pyramids",
   "name": "Steep Pyramids",
   "description": "A field of needles over the tombs of merchant queens. Remembered for their gold: more credits in the space ages.",
   "costs": {"solarsim:structurals": 4500, "solarsim:credits": 1700},
-  "requiredTech": "dawn_of_ages:monumental_masonry",
+  "requiredTech": "groundwork:monumental_masonry",
   "maxLevel": 1,
   "map": {
     "ground": ["home"],
@@ -11,7 +11,7 @@
     "size": 3,
     "group": "pyramid",
     "limit": 1,
-    "age": "dawn_of_ages:ancient",
+    "age": "groundwork:ancient",
     "home": {"stability": 6, "wealth": 1.3},
     "legacy": {"CREDITS_INCOME_MULT": 1.05}
   }

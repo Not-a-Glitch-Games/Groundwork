@@ -1,24 +1,24 @@
 {
-  "id": "dawn_of_ages:guilds_and_plague",
+  "id": "groundwork:guilds_and_plague",
   "title": "Guilds and Fever",
-  "start": {"conditions": [{"type": "age", "target": "dawn_of_ages:medieval"}]},
+  "start": {"conditions": [{"type": "age", "target": "groundwork:medieval"}]},
   "stages": [
     {
       "id": "guild",
       "text": "Towns are growing crowded with workshops. Found Craft Guilds.",
-      "goals": [{"type": "tech", "target": "dawn_of_ages:guilds"}],
+      "goals": [{"type": "tech", "target": "groundwork:guilds"}],
       "effects": [{"type": "resource", "target": "solarsim:credits", "amount": 120}]
     },
     {
       "id": "survive",
       "text": "Build a Plague Hospital before fever empties the streets.",
-      "goals": [{"type": "building", "target": "dawn_of_ages:plague_ward", "amount": 1}],
+      "goals": [{"type": "building", "target": "groundwork:plague_ward", "amount": 1}],
       "effects": [{"type": "health", "amount": 8}, {"type": "stability", "amount": 5}]
     },
     {
       "id": "clocks",
       "text": "Ring the hour for every town with Mechanical Clocks.",
-      "goals": [{"type": "tech", "target": "dawn_of_ages:mechanical_clock"}],
+      "goals": [{"type": "tech", "target": "groundwork:mechanical_clock"}],
       "effects": [
         {"type": "resource", "target": "solarsim:science", "amount": 180},
         {"type": "message", "text": "The middle ages are measured, walled and learning fast."}

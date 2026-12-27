@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:sailing",
+  "id": "groundwork:sailing",
   "name": "Sailing",
   "description": "A cloth and a pole, and the wind does the work.",
-  "age": "dawn_of_ages:copper",
+  "age": "groundwork:copper",
   "scienceCost": 220,
-  "prerequisites": ["dawn_of_ages:barter"],
+  "prerequisites": ["groundwork:barter"],
   "home": {"wealth": 0.1, "food": 0.05}
 }

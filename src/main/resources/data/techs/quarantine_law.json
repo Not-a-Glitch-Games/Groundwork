@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:quarantine_law",
+  "id": "groundwork:quarantine_law",
   "name": "Quarantine Law",
   "description": "Forty days at anchor stops a fever before it lands.",
-  "age": "dawn_of_ages:medieval",
+  "age": "groundwork:medieval",
   "scienceCost": 11600,
-  "prerequisites": ["dawn_of_ages:universities"],
+  "prerequisites": ["groundwork:universities"],
   "home": {"health": 6, "stability": 1}
 }

@@ -1,12 +1,12 @@
 {
-  "id": "dawn_of_ages:witch_scare",
+  "id": "groundwork:witch_scare",
   "title": "Fear in the Valley",
   "body": "A cold summer and a dead herd have set rumors flying through the villages.",
   "spawn": {
     "on": "day",
     "chance": 0.0045,
     "repeatEvery": 900,
-    "conditions": [{"type": "age", "target": "dawn_of_ages:medieval"}, {"type": "tech", "target": "dawn_of_ages:universities"}]
+    "conditions": [{"type": "age", "target": "groundwork:medieval"}, {"type": "tech", "target": "groundwork:universities"}]
   },
   "choices": [
     {

@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:railways",
+  "id": "groundwork:railways",
   "name": "Railways",
   "description": "Iron tracks shrink a continent to a weekend ride.",
-  "age": "dawn_of_ages:modern",
+  "age": "groundwork:modern",
   "scienceCost": 114400,
-  "prerequisites": ["dawn_of_ages:steam_power"],
+  "prerequisites": ["groundwork:steam_power"],
   "home": {"wealth": 0.25, "materials": 0.15, "defense": 18}
 }

@@ -1,16 +1,16 @@
 {
-  "id": "dawn_of_ages:plague_ward",
+  "id": "groundwork:plague_ward",
   "name": "Plague Hospital",
   "description": "Clean linen, boiled water and beds kept apart.",
   "costs": {"solarsim:structurals": 5700, "solarsim:credits": 2400},
-  "requiredTech": "dawn_of_ages:quarantine_law",
+  "requiredTech": "groundwork:quarantine_law",
   "maxLevel": 3,
   "map": {
     "ground": ["home"],
     "shape": "dome",
     "workers": 2,
     "limit": 3,
-    "age": "dawn_of_ages:medieval",
+    "age": "groundwork:medieval",
     "home": {"health": 4, "growth": 0.04, "wealth": -0.4}
   }
 }

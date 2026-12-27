@@ -1,10 +1,10 @@
 {
-  "id": "dawn_of_ages:one_light",
+  "id": "groundwork:one_light",
   "group": "belief",
   "name": "The One Light",
   "description": "One light, one law, and the same prayer from coast to coast.",
-  "age": "dawn_of_ages:ancient",
-  "requires": "dawn_of_ages:organized_faith",
+  "age": "groundwork:ancient",
+  "requires": "groundwork:organized_faith",
   "home": {"stability": 9, "knowledge": -0.03},
   "legacy": {"POPULATION_GROWTH_MULT": 1.03}
 }

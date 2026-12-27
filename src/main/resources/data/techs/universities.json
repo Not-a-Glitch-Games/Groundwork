@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:universities",
+  "id": "groundwork:universities",
   "name": "Universities",
   "description": "Scholars argue over old books until new questions fall out.",
-  "age": "dawn_of_ages:medieval",
+  "age": "groundwork:medieval",
   "scienceCost": 9300,
-  "prerequisites": ["dawn_of_ages:feudal_law"],
+  "prerequisites": ["groundwork:feudal_law"],
   "home": {"knowledge": 0.22, "stability": 1}
 }

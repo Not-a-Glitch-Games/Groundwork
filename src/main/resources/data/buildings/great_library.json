@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:great_library",
+  "id": "groundwork:great_library",
   "name": "Great Library",
   "description": "All that is known, on shelves, in order. More science in the space ages.",
   "costs": {"solarsim:structurals": 3900, "solarsim:credits": 1950},
-  "requiredTech": "dawn_of_ages:great_libraries",
+  "requiredTech": "groundwork:great_libraries",
   "maxLevel": 1,
   "map": {
     "ground": ["home"],
@@ -11,7 +11,7 @@
     "size": 2.4,
     "group": "ancient_wonder",
     "limit": 1,
-    "age": "dawn_of_ages:ancient",
+    "age": "groundwork:ancient",
     "home": {"knowledge": 1.6, "stability": 3},
     "legacy": {"SCIENCE_RATE_MULT": 1.04}
   }

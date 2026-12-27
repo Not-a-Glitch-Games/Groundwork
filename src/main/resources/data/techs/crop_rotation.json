@@ -1,8 +1,8 @@
 {
-  "id": "dawn_of_ages:crop_rotation",
+  "id": "groundwork:crop_rotation",
   "name": "Crop Rotation",
   "description": "Resting a third of every field keeps the soil alive.",
-  "age": "dawn_of_ages:medieval",
+  "age": "groundwork:medieval",
   "scienceCost": 6900,
   "home": {"food": 0.2, "growth": 0.08}
 }

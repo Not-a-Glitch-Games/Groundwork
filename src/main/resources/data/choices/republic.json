@@ -1,10 +1,10 @@
 {
-  "id": "dawn_of_ages:republic",
+  "id": "groundwork:republic",
   "group": "government",
   "name": "Republic",
   "description": "Citizens elect their leaders, and complain about them at once.",
-  "age": "dawn_of_ages:iron",
-  "requires": "dawn_of_ages:alphabet",
+  "age": "groundwork:iron",
+  "requires": "groundwork:alphabet",
   "home": {"wealth": 0.15, "knowledge": 0.1, "stability": -3},
   "legacy": {"CREDITS_INCOME_MULT": 1.03}
 }

@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:sea_trade",
+  "id": "groundwork:sea_trade",
   "name": "Sea Trade",
   "description": "Ships full of tin, oil and purple cloth sail out of sight of land.",
-  "age": "dawn_of_ages:bronze",
+  "age": "groundwork:bronze",
   "scienceCost": 1200,
-  "prerequisites": ["dawn_of_ages:storehouses"],
+  "prerequisites": ["groundwork:storehouses"],
   "home": {"wealth": 0.2}
 }

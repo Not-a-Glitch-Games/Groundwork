@@ -1,12 +1,12 @@
 {
-  "id": "dawn_of_ages:fire_in_library",
+  "id": "groundwork:fire_in_library",
   "title": "Smoke over the Library",
   "body": "A lamp has fallen over in the reading room.",
   "spawn": {
     "on": "day",
     "chance": 0.004,
     "repeatEvery": 0,
-    "conditions": [{"type": "age", "target": "dawn_of_ages:ancient"}, {"type": "building", "target": "dawn_of_ages:great_library"}]
+    "conditions": [{"type": "age", "target": "groundwork:ancient"}, {"type": "building", "target": "groundwork:great_library"}]
   },
   "choices": [
     {

@@ -1,16 +1,16 @@
 {
-  "id": "dawn_of_ages:factory",
+  "id": "groundwork:factory",
   "name": "Factory",
   "description": "Smoking chimneys turn raw ore into goods by the ton.",
   "costs": {"solarsim:structurals": 59400, "solarsim:credits": 14300},
-  "requiredTech": "dawn_of_ages:factory_system",
+  "requiredTech": "groundwork:factory_system",
   "maxLevel": 3,
   "map": {
     "ground": ["home"],
     "shape": "factory",
     "workers": 2,
     "limit": 6,
-    "age": "dawn_of_ages:modern",
+    "age": "groundwork:modern",
     "home": {"materials": 3.4, "wealth": 1.8, "stability": -2, "health": -2}
   }
 }

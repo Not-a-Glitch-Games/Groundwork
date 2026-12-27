@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:mint",
+  "id": "groundwork:mint",
   "name": "Mint",
   "description": "The ruler's face, a thousand times a day.",
   "costs": {"solarsim:structurals": 720, "solarsim:credits": 360},
-  "requiredTech": "dawn_of_ages:coinage",
+  "requiredTech": "groundwork:coinage",
   "maxLevel": 2,
-  "map": {"ground": ["home"], "shape": "palace", "workers": 1, "needs": "gold", "limit": 2, "age": "dawn_of_ages:iron", "home": {"wealth": 0.9}}
+  "map": {"ground": ["home"], "shape": "palace", "workers": 1, "needs": "gold", "limit": 2, "age": "groundwork:iron", "home": {"wealth": 0.9}}
 }

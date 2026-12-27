@@ -1,7 +1,7 @@
 {
-  "id": "dawn_of_ages:good_neighbors",
+  "id": "groundwork:good_neighbors",
   "title": "Good Neighbors",
-  "start": {"conditions": [{"type": "age", "target": "dawn_of_ages:iron"}]},
+  "start": {"conditions": [{"type": "age", "target": "groundwork:iron"}]},
   "stages": [
     {
       "id": "land",
@@ -12,13 +12,13 @@
     {
       "id": "strength",
       "text": "Strong borders are quiet ones. Build Barracks.",
-      "goals": [{"type": "building", "target": "dawn_of_ages:barracks", "amount": 1}],
+      "goals": [{"type": "building", "target": "groundwork:barracks", "amount": 1}],
       "effects": [{"type": "country_attitude", "amount": 6}]
     },
     {
       "id": "roads",
       "text": "Pave your roads, so that help arrives in time.",
-      "goals": [{"type": "tech", "target": "dawn_of_ages:paved_roads"}],
+      "goals": [{"type": "tech", "target": "groundwork:paved_roads"}],
       "effects": [{"type": "stability", "amount": 5}, {"type": "resource", "target": "solarsim:credits", "amount": 60}]
     }
   ]

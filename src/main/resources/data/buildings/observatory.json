@@ -1,16 +1,16 @@
 {
-  "id": "dawn_of_ages:observatory",
+  "id": "groundwork:observatory",
   "name": "Observatory",
   "description": "Brass tubes chart the moons and measure the sky.",
   "costs": {"solarsim:structurals": 23100, "solarsim:credits": 7000},
-  "requiredTech": "dawn_of_ages:optics",
+  "requiredTech": "groundwork:optics",
   "maxLevel": 2,
   "map": {
     "ground": ["home"],
     "shape": "dome",
     "workers": 2,
     "limit": 3,
-    "age": "dawn_of_ages:early_modern",
+    "age": "groundwork:early_modern",
     "home": {"knowledge": 2.2, "wealth": -0.6}
   }
 }

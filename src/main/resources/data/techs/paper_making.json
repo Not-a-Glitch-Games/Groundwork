@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:paper_making",
+  "id": "groundwork:paper_making",
   "name": "Paper Making",
   "description": "Cheap sheets let records spread beyond the palace.",
-  "age": "dawn_of_ages:medieval",
+  "age": "groundwork:medieval",
   "scienceCost": 8700,
-  "prerequisites": ["dawn_of_ages:guilds"],
+  "prerequisites": ["groundwork:guilds"],
   "home": {"knowledge": 0.15, "wealth": 0.08}
 }

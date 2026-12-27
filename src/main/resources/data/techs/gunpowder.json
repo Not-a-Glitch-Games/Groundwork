@@ -1,8 +1,8 @@
 {
-  "id": "dawn_of_ages:gunpowder",
+  "id": "groundwork:gunpowder",
   "name": "Gunpowder",
   "description": "Black powder ends the long reign of thick stone walls.",
-  "age": "dawn_of_ages:early_modern",
+  "age": "groundwork:early_modern",
   "scienceCost": 30200,
   "home": {"defense": 35, "materials": 0.1}
 }

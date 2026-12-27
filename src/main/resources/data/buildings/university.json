@@ -1,16 +1,16 @@
 {
-  "id": "dawn_of_ages:university",
+  "id": "groundwork:university",
   "name": "University",
   "description": "Towers of books, noisy students and bright minds.",
   "costs": {"solarsim:structurals": 7000, "solarsim:credits": 2850},
-  "requiredTech": "dawn_of_ages:universities",
+  "requiredTech": "groundwork:universities",
   "maxLevel": 3,
   "map": {
     "ground": ["home"],
     "shape": "school",
     "workers": 2,
     "limit": 4,
-    "age": "dawn_of_ages:medieval",
+    "age": "groundwork:medieval",
     "home": {"knowledge": 1.4, "wealth": -0.6}
   }
 }

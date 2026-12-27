@@ -1,4 +1,4 @@
-package net.notaglitch.solarsim.dawnofages;
+package net.notaglitch.solarsim.groundwork;
 
 import static org.junit.Assert.*;
 
@@ -11,8 +11,8 @@ import net.notaglitch.solarsim.api.registry.*;
 import org.junit.Test;
 
 /** Validates all SolarSim: Groundwork data files, references, icons, ages, and legacy caps. */
-public class DawnDataTest {
-    private static final String MOD = "dawn_of_ages";
+public class GroundworkDataTest {
+    private static final String MOD = "groundwork";
     private static final Path DATA = Path.of("src/main/resources/data");
 
     private static List<Path> files(String folder) throws Exception {

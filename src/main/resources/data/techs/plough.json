@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:plough",
+  "id": "groundwork:plough",
   "name": "The Plough",
   "description": "Oxen pull it, and one family feeds three.",
-  "age": "dawn_of_ages:bronze",
+  "age": "groundwork:bronze",
   "scienceCost": 720,
-  "prerequisites": ["dawn_of_ages:bronze_casting"],
+  "prerequisites": ["groundwork:bronze_casting"],
   "home": {"food": 0.2}
 }

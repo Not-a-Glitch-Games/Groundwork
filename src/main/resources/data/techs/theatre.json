@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:theatre",
+  "id": "groundwork:theatre",
   "name": "Theatre",
   "description": "Kings are laughed at, and everyone goes home content.",
-  "age": "dawn_of_ages:ancient",
+  "age": "groundwork:ancient",
   "scienceCost": 3700,
-  "prerequisites": ["dawn_of_ages:philosophy"],
+  "prerequisites": ["groundwork:philosophy"],
   "home": {"stability": 3, "wealth": 0.05}
 }

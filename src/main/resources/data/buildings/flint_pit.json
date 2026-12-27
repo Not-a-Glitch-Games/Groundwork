@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:flint_pit",
+  "id": "groundwork:flint_pit",
   "name": "Flint Pit",
   "description": "The best stone lies deepest.",
   "costs": {"solarsim:structurals": 9},
-  "requiredTech": "dawn_of_ages:stone_tools",
+  "requiredTech": "groundwork:stone_tools",
   "maxLevel": 2,
   "map": {
     "ground": ["home"],
@@ -11,8 +11,8 @@
     "workers": 1,
     "size": 0.8,
     "needs": "stone",
-    "lastAge": "dawn_of_ages:bronze",
-    "age": "dawn_of_ages:stone",
+    "lastAge": "groundwork:bronze",
+    "age": "groundwork:stone",
     "home": {"materials": 0.2}
   }
 }

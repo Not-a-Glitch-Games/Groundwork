@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:stone_castles",
+  "id": "groundwork:stone_castles",
   "name": "Stone Castles",
   "description": "Thick keeps turn raids into long, expensive sieges.",
-  "age": "dawn_of_ages:medieval",
+  "age": "groundwork:medieval",
   "scienceCost": 9800,
-  "prerequisites": ["dawn_of_ages:stirrups"],
+  "prerequisites": ["groundwork:stirrups"],
   "home": {"defense": 32, "stability": 1}
 }

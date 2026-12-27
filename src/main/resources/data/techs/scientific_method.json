@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:scientific_method",
+  "id": "groundwork:scientific_method",
   "name": "Scientific Method",
   "description": "Test the claim, write down what failed, and try again.",
-  "age": "dawn_of_ages:early_modern",
+  "age": "groundwork:early_modern",
   "scienceCost": 36500,
-  "prerequisites": ["dawn_of_ages:printing_press", "dawn_of_ages:optics"],
+  "prerequisites": ["groundwork:printing_press", "groundwork:optics"],
   "home": {"knowledge": 0.28, "health": 2}
 }

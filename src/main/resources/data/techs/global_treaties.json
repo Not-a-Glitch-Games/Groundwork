@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:global_treaties",
+  "id": "groundwork:global_treaties",
   "name": "Global Treaties",
   "description": "Permanent councils talk through crises before armies march.",
-  "age": "dawn_of_ages:modern",
+  "age": "groundwork:modern",
   "scienceCost": 160600,
-  "prerequisites": ["dawn_of_ages:mass_press", "dawn_of_ages:aviation"],
+  "prerequisites": ["groundwork:mass_press", "groundwork:aviation"],
   "home": {"stability": 3, "wealth": 0.18, "health": 4}
 }

@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:mud_brick",
+  "id": "groundwork:mud_brick",
   "name": "Mud Brick",
   "description": "Houses that stand wall to wall, for many lifetimes.",
-  "age": "dawn_of_ages:copper",
+  "age": "groundwork:copper",
   "scienceCost": 120,
-  "prerequisites": ["dawn_of_ages:pottery"],
+  "prerequisites": ["groundwork:pottery"],
   "home": {"housing": 15}
 }

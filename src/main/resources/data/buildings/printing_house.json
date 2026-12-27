@@ -1,16 +1,16 @@
 {
-  "id": "dawn_of_ages:printing_house",
+  "id": "groundwork:printing_house",
   "name": "Printing House",
   "description": "Clattering presses turn ideas into public arguments.",
   "costs": {"solarsim:structurals": 21000, "solarsim:credits": 6300},
-  "requiredTech": "dawn_of_ages:printing_press",
+  "requiredTech": "groundwork:printing_press",
   "maxLevel": 3,
   "map": {
     "ground": ["home"],
     "shape": "house",
     "workers": 2,
     "limit": 5,
-    "age": "dawn_of_ages:early_modern",
+    "age": "groundwork:early_modern",
     "home": {"knowledge": 1.9, "wealth": 0.4}
   }
 }

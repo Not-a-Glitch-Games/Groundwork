@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:electricity",
+  "id": "groundwork:electricity",
   "name": "Electric Grid",
   "description": "Clean light at midnight and power at the flip of a switch.",
-  "age": "dawn_of_ages:modern",
+  "age": "groundwork:modern",
   "scienceCost": 139600,
-  "prerequisites": ["dawn_of_ages:telegraph", "dawn_of_ages:steel_making"],
+  "prerequisites": ["groundwork:telegraph", "groundwork:steel_making"],
   "home": {"materials": 0.22, "wealth": 0.22, "health": 4, "housing": 14}
 }

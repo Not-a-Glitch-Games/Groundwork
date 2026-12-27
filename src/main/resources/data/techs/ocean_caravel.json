@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:ocean_caravel",
+  "id": "groundwork:ocean_caravel",
   "name": "Ocean Voyages",
   "description": "Deep hulls and mixed sails cross whole seas on schedule.",
-  "age": "dawn_of_ages:early_modern",
+  "age": "groundwork:early_modern",
   "scienceCost": 34400,
-  "prerequisites": ["dawn_of_ages:optics"],
+  "prerequisites": ["groundwork:optics"],
   "home": {"wealth": 0.25, "food": 0.08}
 }

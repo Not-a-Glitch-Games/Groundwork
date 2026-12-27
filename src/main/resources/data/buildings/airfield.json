@@ -1,16 +1,16 @@
 {
-  "id": "dawn_of_ages:airfield",
+  "id": "groundwork:airfield",
   "name": "Airfield",
   "description": "Runways shrink oceans to hours.",
   "costs": {"solarsim:structurals": 62700, "solarsim:credits": 17600},
-  "requiredTech": "dawn_of_ages:aviation",
+  "requiredTech": "groundwork:aviation",
   "maxLevel": 2,
   "map": {
     "ground": ["home"],
     "shape": "station",
     "workers": 2,
     "limit": 4,
-    "age": "dawn_of_ages:modern",
+    "age": "groundwork:modern",
     "home": {"defense": 48, "wealth": 1.6, "knowledge": 0.8}
   }
 }

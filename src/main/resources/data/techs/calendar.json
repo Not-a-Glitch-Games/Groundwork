@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:calendar",
+  "id": "groundwork:calendar",
   "name": "Calendar",
   "description": "When to sow, when to reap, and when the floods will come.",
-  "age": "dawn_of_ages:copper",
+  "age": "groundwork:copper",
   "scienceCost": 240,
-  "prerequisites": ["dawn_of_ages:irrigation"],
+  "prerequisites": ["groundwork:irrigation"],
   "home": {"food": 0.05, "knowledge": 0.15}
 }

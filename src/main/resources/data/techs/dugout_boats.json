@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:dugout_boats",
+  "id": "groundwork:dugout_boats",
   "name": "Dugout Boats",
   "description": "Hollowed trunks carry families along coasts and over rivers.",
-  "age": "dawn_of_ages:stone",
+  "age": "groundwork:stone",
   "scienceCost": 65,
-  "prerequisites": ["dawn_of_ages:throwing_spears"],
+  "prerequisites": ["groundwork:throwing_spears"],
   "home": {"food": 0.05, "knowledge": 0.05}
 }

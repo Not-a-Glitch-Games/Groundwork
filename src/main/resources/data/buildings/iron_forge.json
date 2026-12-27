@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:iron_forge",
+  "id": "groundwork:iron_forge",
   "name": "Iron Forge",
   "description": "The hammers are heard from the next valley.",
   "costs": {"solarsim:structurals": 810, "solarsim:credits": 220},
-  "requiredTech": "dawn_of_ages:iron_smelting",
+  "requiredTech": "groundwork:iron_smelting",
   "maxLevel": 3,
-  "map": {"ground": ["home"], "shape": "smith", "workers": 2, "limit": 5, "age": "dawn_of_ages:iron", "home": {"materials": 0.95, "defense": 6}}
+  "map": {"ground": ["home"], "shape": "smith", "workers": 2, "limit": 5, "age": "groundwork:iron", "home": {"materials": 0.95, "defense": 6}}
 }

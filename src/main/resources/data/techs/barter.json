@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:barter",
+  "id": "groundwork:barter",
   "name": "Barter",
   "description": "Salt for cloth, cloth for copper. Paths between villages become roads.",
-  "age": "dawn_of_ages:copper",
+  "age": "groundwork:copper",
   "scienceCost": 155,
-  "prerequisites": ["dawn_of_ages:weaving"],
+  "prerequisites": ["groundwork:weaving"],
   "home": {"wealth": 0.15}
 }

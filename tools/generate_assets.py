@@ -16,7 +16,7 @@ import icons_late
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "src/main/resources/data"
-MOD = "dawn_of_ages"
+MOD = "groundwork"
 
 
 def main():

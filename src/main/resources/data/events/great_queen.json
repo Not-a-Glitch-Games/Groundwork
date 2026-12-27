@@ -1,12 +1,12 @@
 {
-  "id": "dawn_of_ages:great_queen",
+  "id": "groundwork:great_queen",
   "title": "A Brilliant Heir",
   "body": "The ruler's daughter is twelve, and corrects the scribes. Her brother is older, and likes hunting.",
   "spawn": {
     "on": "day",
     "chance": 0.006,
     "repeatEvery": 0,
-    "conditions": [{"type": "age", "target": "dawn_of_ages:bronze"}, {"type": "choice", "target": "dawn_of_ages:kingdom"}]
+    "conditions": [{"type": "age", "target": "groundwork:bronze"}, {"type": "choice", "target": "groundwork:kingdom"}]
   },
   "choices": [
     {

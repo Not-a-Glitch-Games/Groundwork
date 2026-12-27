@@ -1,8 +1,8 @@
 {
-  "id": "dawn_of_ages:stone_tools",
+  "id": "groundwork:stone_tools",
   "name": "Stone Tools",
   "description": "A sharp edge changes everything: hides, wood and bone can be worked.",
-  "age": "dawn_of_ages:stone",
+  "age": "groundwork:stone",
   "scienceCost": 13,
   "home": {"materials": 0.15}
 }

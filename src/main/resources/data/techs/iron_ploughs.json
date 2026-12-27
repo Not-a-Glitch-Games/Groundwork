@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:iron_ploughs",
+  "id": "groundwork:iron_ploughs",
   "name": "Iron Ploughs",
   "description": "Heavy soils that no one could farm before now grow wheat.",
-  "age": "dawn_of_ages:iron",
+  "age": "groundwork:iron",
   "scienceCost": 2150,
-  "prerequisites": ["dawn_of_ages:iron_smelting"],
+  "prerequisites": ["groundwork:iron_smelting"],
   "home": {"food": 0.2}
 }

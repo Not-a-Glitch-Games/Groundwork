@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:perspective_art",
+  "id": "groundwork:perspective_art",
   "name": "Perspective and Design",
   "description": "Measured drawings let architects and painters share one eye.",
-  "age": "dawn_of_ages:early_modern",
+  "age": "groundwork:early_modern",
   "scienceCost": 32300,
-  "prerequisites": ["dawn_of_ages:printing_press"],
+  "prerequisites": ["groundwork:printing_press"],
   "home": {"stability": 2, "wealth": 0.1}
 }

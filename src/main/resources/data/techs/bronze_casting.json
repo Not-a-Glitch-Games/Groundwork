@@ -1,8 +1,8 @@
 {
-  "id": "dawn_of_ages:bronze_casting",
+  "id": "groundwork:bronze_casting",
   "name": "Bronze Casting",
   "description": "One part tin to nine of copper: harder than either.",
-  "age": "dawn_of_ages:bronze",
+  "age": "groundwork:bronze",
   "scienceCost": 600,
   "home": {"materials": 0.2, "defense": 15}
 }

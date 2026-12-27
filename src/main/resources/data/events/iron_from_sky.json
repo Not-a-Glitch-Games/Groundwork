@@ -1,8 +1,8 @@
 {
-  "id": "dawn_of_ages:iron_from_sky",
+  "id": "groundwork:iron_from_sky",
   "title": "A Star Falls",
   "body": "A burning stone has landed in a field, a day's ride away. It is metal, all the way through.",
-  "spawn": {"on": "day", "chance": 0.006, "repeatEvery": 0, "conditions": [{"type": "age", "target": "dawn_of_ages:iron"}]},
+  "spawn": {"on": "day", "chance": 0.006, "repeatEvery": 0, "conditions": [{"type": "age", "target": "groundwork:iron"}]},
   "choices": [
     {
       "id": "make_a_sword_of_it",

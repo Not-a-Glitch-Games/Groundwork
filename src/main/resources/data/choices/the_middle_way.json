@@ -1,10 +1,10 @@
 {
-  "id": "dawn_of_ages:the_middle_way",
+  "id": "groundwork:the_middle_way",
   "group": "belief",
   "name": "The Middle Way",
   "description": "Want less, breathe more, and be kind to oxen.",
-  "age": "dawn_of_ages:ancient",
-  "requires": "dawn_of_ages:philosophy",
+  "age": "groundwork:ancient",
+  "requires": "groundwork:philosophy",
   "home": {"health": 5, "stability": 6},
   "legacy": {"UPKEEP_COST_MULT": 0.98}
 }

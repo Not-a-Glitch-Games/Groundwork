@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:irrigation",
+  "id": "groundwork:irrigation",
   "name": "Irrigation",
   "description": "Ditches bring the river to the fields.",
-  "age": "dawn_of_ages:copper",
+  "age": "groundwork:copper",
   "scienceCost": 175,
-  "prerequisites": ["dawn_of_ages:mud_brick"],
+  "prerequisites": ["groundwork:mud_brick"],
   "home": {"food": 0.2}
 }

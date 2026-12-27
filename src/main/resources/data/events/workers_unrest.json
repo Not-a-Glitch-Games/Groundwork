@@ -1,12 +1,12 @@
 {
-  "id": "dawn_of_ages:workers_unrest",
+  "id": "groundwork:workers_unrest",
   "title": "Strikes in the Works",
   "body": "Ten thousand workers march past the palace asking for shorter days and real votes.",
   "spawn": {
     "on": "day",
     "chance": 0.0055,
     "repeatEvery": 900,
-    "conditions": [{"type": "age", "target": "dawn_of_ages:modern"}, {"type": "tech", "target": "dawn_of_ages:factory_system"}]
+    "conditions": [{"type": "age", "target": "groundwork:modern"}, {"type": "tech", "target": "groundwork:factory_system"}]
   },
   "choices": [
     {

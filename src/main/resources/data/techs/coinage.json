@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:coinage",
+  "id": "groundwork:coinage",
   "name": "Coinage",
   "description": "A stamped piece of metal that everyone agrees on.",
-  "age": "dawn_of_ages:iron",
+  "age": "groundwork:iron",
   "scienceCost": 2300,
-  "prerequisites": ["dawn_of_ages:alphabet"],
+  "prerequisites": ["groundwork:alphabet"],
   "home": {"wealth": 0.25}
 }

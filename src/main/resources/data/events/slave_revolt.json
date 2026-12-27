@@ -1,12 +1,12 @@
 {
-  "id": "dawn_of_ages:slave_revolt",
+  "id": "groundwork:slave_revolt",
   "title": "Broken Chains",
   "body": "The people who work the mines have risen, with a gladiator at their head. They ask for one thing.",
   "spawn": {
     "on": "day",
     "chance": 0.005,
     "repeatEvery": 0,
-    "conditions": [{"type": "age", "target": "dawn_of_ages:ancient"}, {"type": "tech", "target": "dawn_of_ages:legions"}]
+    "conditions": [{"type": "age", "target": "groundwork:ancient"}, {"type": "tech", "target": "groundwork:legions"}]
   },
   "choices": [
     {

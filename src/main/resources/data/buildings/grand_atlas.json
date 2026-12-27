@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:grand_atlas",
+  "id": "groundwork:grand_atlas",
   "name": "Oceanic Exchange",
   "description": "Routes mapped to the minute speed every voyage. Faster craft in the space ages.",
   "costs": {"solarsim:structurals": 52500, "solarsim:credits": 15800},
-  "requiredTech": "dawn_of_ages:charter_companies",
+  "requiredTech": "groundwork:charter_companies",
   "maxLevel": 1,
   "map": {
     "ground": ["coast"],
@@ -11,7 +11,7 @@
     "size": 2.8,
     "group": "early_modern_wonder",
     "limit": 1,
-    "age": "dawn_of_ages:early_modern",
+    "age": "groundwork:early_modern",
     "home": {"wealth": 4.2, "food": 1.5},
     "legacy": {"CRAFT_SPEED_MULT": 1.04}
   }

@@ -1,10 +1,10 @@
 {
-  "id": "dawn_of_ages:spirits",
+  "id": "groundwork:spirits",
   "group": "belief",
   "name": "Spirits of the Land",
   "description": "Every spring and stone has someone living in it. Be polite.",
-  "age": "dawn_of_ages:stone",
-  "requires": "dawn_of_ages:ancestor_rites",
+  "age": "groundwork:stone",
+  "requires": "groundwork:ancestor_rites",
   "home": {"food": 0.08, "stability": 4},
   "legacy": {"FOOD_INCOME_MULT": 1.02}
 }

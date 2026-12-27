@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:healing_herbs",
+  "id": "groundwork:healing_herbs",
   "name": "Healing Herbs",
   "description": "Some leaves ease pain and some stop a fever. The old ones remember which.",
-  "age": "dawn_of_ages:stone",
+  "age": "groundwork:stone",
   "scienceCost": 60,
-  "prerequisites": ["dawn_of_ages:language"],
+  "prerequisites": ["groundwork:language"],
   "home": {"health": 6}
 }

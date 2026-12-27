@@ -1,16 +1,16 @@
 {
-  "id": "dawn_of_ages:clay_pit",
+  "id": "groundwork:clay_pit",
   "name": "Potter's Village",
   "description": "Jars for the whole valley.",
   "costs": {"solarsim:structurals": 55},
-  "requiredTech": "dawn_of_ages:pottery",
+  "requiredTech": "groundwork:pottery",
   "maxLevel": 3,
   "map": {
     "ground": ["home"],
     "shape": "hut",
     "workers": 1,
     "needs": "clay",
-    "age": "dawn_of_ages:copper",
+    "age": "groundwork:copper",
     "home": {"wealth": 0.16, "materials": 0.08}
   }
 }

@@ -1,8 +1,8 @@
 {
-  "id": "dawn_of_ages:philosophy",
+  "id": "groundwork:philosophy",
   "name": "Philosophy",
   "description": "What is good? What is real? Why is it always asked at dinner?",
-  "age": "dawn_of_ages:ancient",
+  "age": "groundwork:ancient",
   "scienceCost": 2900,
   "home": {"knowledge": 0.25}
 }

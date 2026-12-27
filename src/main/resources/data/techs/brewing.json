@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:brewing",
+  "id": "groundwork:brewing",
   "name": "Brewing",
   "description": "Safer than the well, and better company.",
-  "age": "dawn_of_ages:copper",
+  "age": "groundwork:copper",
   "scienceCost": 185,
-  "prerequisites": ["dawn_of_ages:pottery"],
+  "prerequisites": ["groundwork:pottery"],
   "home": {"stability": 2, "health": 2}
 }

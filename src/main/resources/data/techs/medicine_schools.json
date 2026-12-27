@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:medicine_schools",
+  "id": "groundwork:medicine_schools",
   "name": "Schools of Medicine",
   "description": "Look, listen and take notes before you cut.",
-  "age": "dawn_of_ages:ancient",
+  "age": "groundwork:ancient",
   "scienceCost": 3600,
-  "prerequisites": ["dawn_of_ages:philosophy"],
+  "prerequisites": ["groundwork:philosophy"],
   "home": {"health": 8, "growth": 0.1}
 }

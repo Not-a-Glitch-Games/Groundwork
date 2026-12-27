@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:epic_poetry",
+  "id": "groundwork:epic_poetry",
   "name": "Epic Poetry",
   "description": "Heroes, monsters and a long way home, learned by heart.",
-  "age": "dawn_of_ages:iron",
+  "age": "groundwork:iron",
   "scienceCost": 2950,
-  "prerequisites": ["dawn_of_ages:alphabet"],
+  "prerequisites": ["groundwork:alphabet"],
   "home": {"stability": 3, "knowledge": 0.05}
 }

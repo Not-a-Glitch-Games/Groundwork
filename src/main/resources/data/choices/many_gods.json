@@ -1,10 +1,10 @@
 {
-  "id": "dawn_of_ages:many_gods",
+  "id": "groundwork:many_gods",
   "group": "belief",
   "name": "House of Many Gods",
   "description": "There is a god for everything, and a feast for each of them.",
-  "age": "dawn_of_ages:bronze",
-  "requires": "dawn_of_ages:writing",
+  "age": "groundwork:bronze",
+  "requires": "groundwork:writing",
   "home": {"wealth": 0.08, "stability": 5},
   "legacy": {"CREDITS_INCOME_MULT": 1.02}
 }

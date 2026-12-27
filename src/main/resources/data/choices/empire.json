@@ -1,10 +1,10 @@
 {
-  "id": "dawn_of_ages:empire",
+  "id": "groundwork:empire",
   "group": "government",
   "name": "Empire",
   "description": "Many peoples under one banner, held together by roads and soldiers.",
-  "age": "dawn_of_ages:ancient",
-  "requires": "dawn_of_ages:legions",
+  "age": "groundwork:ancient",
+  "requires": "groundwork:legions",
   "home": {"defense": 30, "materials": 0.1, "wealth": 0.1, "stability": -4},
   "legacy": {"COMBAT_ATTACK_MULT": 1.03}
 }

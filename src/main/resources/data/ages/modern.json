@@ -1,5 +1,5 @@
 {
-  "id": "dawn_of_ages:modern",
+  "id": "groundwork:modern",
   "name": "Modern Age",
   "description": "Steam, steel and revolutions remake the world. Reach orbit, and the stars open ahead.",
   "from": 1760,
@@ -8,13 +8,13 @@
   "sky": "#142438",
   "accent": "#78C0FF",
   "goals": [
-    {"type": "tech", "target": "dawn_of_ages:steam_power"},
-    {"type": "tech", "target": "dawn_of_ages:electricity"},
-    {"type": "tech", "target": "dawn_of_ages:global_treaties"},
-    {"type": "tech", "target": "dawn_of_ages:rocketry"},
-    {"type": "building", "target": "dawn_of_ages:factory", "amount": 1},
-    {"type": "building", "target": "dawn_of_ages:hospital", "amount": 1},
-    {"type": "building", "target": "dawn_of_ages:spaceport", "amount": 1},
+    {"type": "tech", "target": "groundwork:steam_power"},
+    {"type": "tech", "target": "groundwork:electricity"},
+    {"type": "tech", "target": "groundwork:global_treaties"},
+    {"type": "tech", "target": "groundwork:rocketry"},
+    {"type": "building", "target": "groundwork:factory", "amount": 1},
+    {"type": "building", "target": "groundwork:hospital", "amount": 1},
+    {"type": "building", "target": "groundwork:spaceport", "amount": 1},
     {"type": "people", "amount": 280}
   ]
 }

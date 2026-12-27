@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:rocketry",
+  "id": "groundwork:rocketry",
   "name": "Rocketry and Orbit",
   "description": "Equations and burning fuel point past the sky to the stars.",
-  "age": "dawn_of_ages:modern",
+  "age": "groundwork:modern",
   "scienceCost": 170100,
-  "prerequisites": ["dawn_of_ages:aviation", "dawn_of_ages:electricity"],
+  "prerequisites": ["groundwork:aviation", "groundwork:electricity"],
   "home": {"knowledge": 0.35, "defense": 25}
 }

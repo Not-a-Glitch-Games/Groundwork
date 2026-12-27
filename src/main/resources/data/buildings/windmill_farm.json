@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:windmill_farm",
+  "id": "groundwork:windmill_farm",
   "name": "Windmill",
   "description": "White sails spin above the grain fields.",
   "costs": {"solarsim:structurals": 5300, "solarsim:credits": 1550},
-  "requiredTech": "dawn_of_ages:windmill",
+  "requiredTech": "groundwork:windmill",
   "maxLevel": 3,
-  "map": {"ground": ["home"], "shape": "mill", "workers": 1, "limit": 6, "age": "dawn_of_ages:medieval", "home": {"food": 1.3, "materials": 0.7}}
+  "map": {"ground": ["home"], "shape": "mill", "workers": 1, "limit": 6, "age": "groundwork:medieval", "home": {"food": 1.3, "materials": 0.7}}
 }

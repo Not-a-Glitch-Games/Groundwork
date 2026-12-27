@@ -1,8 +1,8 @@
 {
-  "id": "dawn_of_ages:weaving",
+  "id": "groundwork:weaving",
   "name": "Weaving",
   "description": "Flax and wool become cloth, and cloth becomes something to trade.",
-  "age": "dawn_of_ages:copper",
+  "age": "groundwork:copper",
   "scienceCost": 105,
   "home": {"health": 3, "wealth": 0.1}
 }

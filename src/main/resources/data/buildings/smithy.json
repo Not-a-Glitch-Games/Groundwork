@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:smithy",
+  "id": "groundwork:smithy",
   "name": "Smithy",
   "description": "Tools, pins and blades.",
   "costs": {"solarsim:structurals": 85},
-  "requiredTech": "dawn_of_ages:copper_smelting",
+  "requiredTech": "groundwork:copper_smelting",
   "maxLevel": 3,
-  "map": {"ground": ["home"], "shape": "smith", "workers": 1, "limit": 6, "age": "dawn_of_ages:copper", "home": {"materials": 0.28, "defense": 2}}
+  "map": {"ground": ["home"], "shape": "smith", "workers": 1, "limit": 6, "age": "groundwork:copper", "home": {"materials": 0.28, "defense": 2}}
 }

@@ -1,23 +1,23 @@
 {
-  "id": "dawn_of_ages:dawn",
+  "id": "groundwork:dawn",
   "name": "SolarSim: Groundwork",
   "description": "Begin with one tribe on your own planet, and lead it through the ages of history. When it reaches space, the usual game begins. For one player.",
   "home": {
     "ages": [
-      "dawn_of_ages:stone",
-      "dawn_of_ages:copper",
-      "dawn_of_ages:bronze",
-      "dawn_of_ages:iron",
-      "dawn_of_ages:ancient",
-      "dawn_of_ages:medieval",
-      "dawn_of_ages:early_modern",
-      "dawn_of_ages:modern"
+      "groundwork:stone",
+      "groundwork:copper",
+      "groundwork:bronze",
+      "groundwork:iron",
+      "groundwork:ancient",
+      "groundwork:medieval",
+      "groundwork:early_modern",
+      "groundwork:modern"
     ],
     "people": 4,
     "food": 45,
     "materials": 22,
     "countries": {
-      "from": "dawn_of_ages:bronze",
+      "from": "groundwork:bronze",
       "least": 4,
       "most": 8,
       "names": [

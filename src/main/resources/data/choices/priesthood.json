@@ -1,11 +1,11 @@
 {
-  "id": "dawn_of_ages:priesthood",
+  "id": "groundwork:priesthood",
   "group": "government",
   "name": "Rule of Priests",
   "description": "The temple keeps the grain, the calendar and the peace.",
-  "age": "dawn_of_ages:bronze",
-  "lastAge": "dawn_of_ages:medieval",
-  "requires": "dawn_of_ages:ancestor_rites",
+  "age": "groundwork:bronze",
+  "lastAge": "groundwork:medieval",
+  "requires": "groundwork:ancestor_rites",
   "home": {"stability": 10, "knowledge": -0.05},
   "legacy": {"POPULATION_GROWTH_MULT": 1.02}
 }

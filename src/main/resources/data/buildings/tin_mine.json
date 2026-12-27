@@ -1,16 +1,16 @@
 {
-  "id": "dawn_of_ages:tin_mine",
+  "id": "groundwork:tin_mine",
   "name": "Tin Mine",
   "description": "A rare metal that others will sail far to buy.",
   "costs": {"solarsim:structurals": 240, "solarsim:credits": 70},
-  "requiredTech": "dawn_of_ages:bronze_casting",
+  "requiredTech": "groundwork:bronze_casting",
   "maxLevel": 3,
   "map": {
     "ground": ["home"],
     "shape": "mine",
     "workers": 2,
     "needs": "tin",
-    "age": "dawn_of_ages:bronze",
+    "age": "groundwork:bronze",
     "home": {"materials": 0.6, "wealth": 0.15}
   }
 }

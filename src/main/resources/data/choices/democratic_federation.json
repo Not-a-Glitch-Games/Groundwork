@@ -1,10 +1,10 @@
 {
-  "id": "dawn_of_ages:democratic_federation",
+  "id": "groundwork:democratic_federation",
   "group": "government",
   "name": "Democratic Federation",
   "description": "Rights, courts and shared rules span every region.",
-  "age": "dawn_of_ages:modern",
-  "requires": "dawn_of_ages:global_treaties",
+  "age": "groundwork:modern",
+  "requires": "groundwork:global_treaties",
   "home": {"stability": 14, "health": 6, "wealth": 0.16, "knowledge": 0.14},
   "legacy": {"POPULATION_GROWTH_MULT": 1.02}
 }

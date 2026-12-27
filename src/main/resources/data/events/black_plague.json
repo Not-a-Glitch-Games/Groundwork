@@ -1,8 +1,8 @@
 {
-  "id": "dawn_of_ages:black_plague",
+  "id": "groundwork:black_plague",
   "title": "The Black Fever",
   "body": "Dark ships dock before dawn, and by Friday the market is quiet and burning pitch fills the lanes.",
-  "spawn": {"on": "day", "chance": 0.0055, "repeatEvery": 1100, "conditions": [{"type": "age", "target": "dawn_of_ages:medieval"}]},
+  "spawn": {"on": "day", "chance": 0.0055, "repeatEvery": 1100, "conditions": [{"type": "age", "target": "groundwork:medieval"}]},
   "choices": [
     {
       "id": "quarantine_the_wards",

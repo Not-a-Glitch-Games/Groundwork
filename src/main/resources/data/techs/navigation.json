@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:navigation",
+  "id": "groundwork:navigation",
   "name": "Navigation",
   "description": "By the stars at night, and by birds and swell during the day.",
-  "age": "dawn_of_ages:iron",
+  "age": "groundwork:iron",
   "scienceCost": 3100,
-  "prerequisites": ["dawn_of_ages:coinage"],
+  "prerequisites": ["groundwork:coinage"],
   "home": {"wealth": 0.15, "knowledge": 0.1}
 }

@@ -1,8 +1,8 @@
 {
-  "id": "dawn_of_ages:long_winter_copper",
+  "id": "groundwork:long_winter_copper",
   "title": "The Long Winter",
   "body": "The snow came early and will not go. The stores are running low.",
-  "spawn": {"on": "day", "chance": 0.004, "repeatEvery": 900, "conditions": [{"type": "age", "target": "dawn_of_ages:copper"}]},
+  "spawn": {"on": "day", "chance": 0.004, "repeatEvery": 900, "conditions": [{"type": "age", "target": "groundwork:copper"}]},
   "choices": [
     {
       "id": "share_everything",

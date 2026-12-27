@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:stirrups",
+  "id": "groundwork:stirrups",
   "name": "Stirrups and Plate",
   "description": "A rider locked to the saddle hits like a battering ram.",
-  "age": "dawn_of_ages:medieval",
+  "age": "groundwork:medieval",
   "scienceCost": 8000,
-  "prerequisites": ["dawn_of_ages:feudal_law"],
+  "prerequisites": ["groundwork:feudal_law"],
   "home": {"defense": 25}
 }

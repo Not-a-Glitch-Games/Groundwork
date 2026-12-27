@@ -1,16 +1,16 @@
 {
-  "id": "dawn_of_ages:research_lab",
+  "id": "groundwork:research_lab",
   "name": "Research Institute",
   "description": "Dedicated teams break down heat, light and the atom.",
   "costs": {"solarsim:structurals": 62700, "solarsim:credits": 19800},
-  "requiredTech": "dawn_of_ages:mass_press",
+  "requiredTech": "groundwork:mass_press",
   "maxLevel": 3,
   "map": {
     "ground": ["home"],
     "shape": "school",
     "workers": 2,
     "limit": 4,
-    "age": "dawn_of_ages:modern",
+    "age": "groundwork:modern",
     "home": {"knowledge": 4.2, "wealth": -1.1}
   }
 }

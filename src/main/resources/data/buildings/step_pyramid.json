@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:step_pyramid",
+  "id": "groundwork:step_pyramid",
   "name": "Step Pyramid",
   "description": "Four stairs, one for each season. Remembered for its feasts: faster growth in the space ages.",
   "costs": {"solarsim:structurals": 4500, "solarsim:credits": 1700},
-  "requiredTech": "dawn_of_ages:monumental_masonry",
+  "requiredTech": "groundwork:monumental_masonry",
   "maxLevel": 1,
   "map": {
     "ground": ["home"],
@@ -11,7 +11,7 @@
     "size": 3,
     "group": "pyramid",
     "limit": 1,
-    "age": "dawn_of_ages:ancient",
+    "age": "groundwork:ancient",
     "home": {"stability": 6, "food": 1.5},
     "legacy": {"POPULATION_GROWTH_MULT": 1.05}
   }

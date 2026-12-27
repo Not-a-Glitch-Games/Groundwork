@@ -1,8 +1,8 @@
 {
-  "id": "dawn_of_ages:language",
+  "id": "groundwork:language",
   "name": "Language",
   "description": "What one of us learns, all of us can know.",
-  "age": "dawn_of_ages:stone",
+  "age": "groundwork:stone",
   "scienceCost": 25,
   "home": {"knowledge": 0.15}
 }

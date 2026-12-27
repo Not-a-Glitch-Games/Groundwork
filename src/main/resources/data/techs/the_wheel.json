@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:the_wheel",
+  "id": "groundwork:the_wheel",
   "name": "The Wheel",
   "description": "First for pots, then for carts, then for everything.",
-  "age": "dawn_of_ages:copper",
+  "age": "groundwork:copper",
   "scienceCost": 200,
-  "prerequisites": ["dawn_of_ages:copper_smelting", "dawn_of_ages:barter"],
+  "prerequisites": ["groundwork:copper_smelting", "groundwork:barter"],
   "home": {"materials": 0.15, "wealth": 0.05}
 }

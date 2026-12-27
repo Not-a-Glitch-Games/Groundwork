@@ -4,4 +4,4 @@ pluginManagement {
 dependencyResolutionManagement {
     repositories { mavenLocal(); maven("https://solarsim.fun/cdn/maven/"); google(); mavenCentral() }
 }
-rootProject.name = "dawn-of-ages"
+rootProject.name = "groundwork"

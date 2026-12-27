@@ -1,7 +1,7 @@
 {
-  "id": "dawn_of_ages:old_order",
+  "id": "groundwork:old_order",
   "title": "The Old Order",
-  "start": {"conditions": [{"type": "age", "target": "dawn_of_ages:modern"}, {"type": "tech", "target": "dawn_of_ages:factory_system"}]},
+  "start": {"conditions": [{"type": "age", "target": "groundwork:modern"}, {"type": "tech", "target": "groundwork:factory_system"}]},
   "stages": [
     {
       "id": "streets",
@@ -10,7 +10,7 @@
         {
           "label": "Give them a constitution",
           "effects": [
-            {"type": "choose", "target": "dawn_of_ages:constitutional_monarchy"},
+            {"type": "choose", "target": "groundwork:constitutional_monarchy"},
             {"type": "stability", "amount": 6},
             {"type": "resource", "target": "solarsim:credits", "amount": -300},
             {"type": "message", "text": "The ruler signs with a shaking hand. By morning, there is dancing."}
@@ -57,7 +57,7 @@
     {
       "id": "rivals",
       "text": "Alliances and secret treaties now tie every country to every other. One shot in a border town would be enough. Build Barracks or an Airfield if you must, but send Telegraph wires to every capital first.",
-      "goals": [{"type": "tech", "target": "dawn_of_ages:telegraph"}],
+      "goals": [{"type": "tech", "target": "groundwork:telegraph"}],
       "effects": [{"type": "country_attitude", "amount": 4}]
     },
     {
@@ -92,7 +92,7 @@
     {
       "id": "peace",
       "text": "Never again, says everyone, and this time they write it down. Bring the world to one table with Global Treaties.",
-      "goals": [{"type": "tech", "target": "dawn_of_ages:global_treaties"}],
+      "goals": [{"type": "tech", "target": "groundwork:global_treaties"}],
       "effects": [
         {"type": "country_attitude", "amount": 15},
         {"type": "stability", "amount": 6},

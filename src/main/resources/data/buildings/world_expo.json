@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:world_expo",
+  "id": "groundwork:world_expo",
   "name": "World Pavilion",
   "description": "Every nation brings its best work under one bright arch. Lower upkeep in the space ages.",
   "costs": {"solarsim:structurals": 102300, "solarsim:credits": 31900},
-  "requiredTech": "dawn_of_ages:global_treaties",
+  "requiredTech": "groundwork:global_treaties",
   "maxLevel": 1,
   "map": {
     "ground": ["home"],
@@ -11,7 +11,7 @@
     "size": 2.6,
     "group": "modern_wonder",
     "limit": 1,
-    "age": "dawn_of_ages:modern",
+    "age": "groundwork:modern",
     "home": {"stability": 7, "wealth": 4.5, "health": 5},
     "legacy": {"UPKEEP_COST_MULT": 0.96}
   }

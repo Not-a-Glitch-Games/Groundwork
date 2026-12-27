@@ -1,8 +1,8 @@
 {
-  "id": "dawn_of_ages:plague_ships",
+  "id": "groundwork:plague_ships",
   "title": "Ships with No Crew",
   "body": "Two grain ships have drifted into the harbor. No one answers from the decks.",
-  "spawn": {"on": "day", "chance": 0.0035, "repeatEvery": 0, "conditions": [{"type": "age", "target": "dawn_of_ages:ancient"}]},
+  "spawn": {"on": "day", "chance": 0.0035, "repeatEvery": 0, "conditions": [{"type": "age", "target": "groundwork:ancient"}]},
   "choices": [
     {
       "id": "burn_them_where_they_are",

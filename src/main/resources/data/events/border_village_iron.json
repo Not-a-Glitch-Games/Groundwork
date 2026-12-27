@@ -1,8 +1,8 @@
 {
-  "id": "dawn_of_ages:border_village_iron",
+  "id": "groundwork:border_village_iron",
   "title": "A Village on the Border",
   "body": "A village between you and a neighbor would like to know which of you it belongs to. Both of you have sent someone to collect the taxes.",
-  "spawn": {"on": "day", "chance": 0.005, "repeatEvery": 700, "conditions": [{"type": "age", "target": "dawn_of_ages:iron"}]},
+  "spawn": {"on": "day", "chance": 0.005, "repeatEvery": 700, "conditions": [{"type": "age", "target": "groundwork:iron"}]},
   "choices": [
     {
       "id": "it_is_ours",

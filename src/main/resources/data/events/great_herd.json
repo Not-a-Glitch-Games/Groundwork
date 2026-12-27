@@ -1,12 +1,12 @@
 {
-  "id": "dawn_of_ages:great_herd",
+  "id": "groundwork:great_herd",
   "title": "The Great Herd",
   "body": "A herd is crossing your valley. It takes a whole day to pass.",
   "spawn": {
     "on": "day",
     "chance": 0.007,
     "repeatEvery": 700,
-    "conditions": [{"type": "age", "target": "dawn_of_ages:stone"}, {"type": "tech", "target": "dawn_of_ages:throwing_spears"}]
+    "conditions": [{"type": "age", "target": "groundwork:stone"}, {"type": "tech", "target": "groundwork:throwing_spears"}]
   },
   "choices": [
     {

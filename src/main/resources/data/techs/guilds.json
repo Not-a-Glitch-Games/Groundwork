@@ -1,8 +1,8 @@
 {
-  "id": "dawn_of_ages:guilds",
+  "id": "groundwork:guilds",
   "name": "Craft Guilds",
   "description": "Masters, apprentices and fair weights turn towns into workshops.",
-  "age": "dawn_of_ages:medieval",
+  "age": "groundwork:medieval",
   "scienceCost": 7500,
   "home": {"materials": 0.18, "wealth": 0.12}
 }

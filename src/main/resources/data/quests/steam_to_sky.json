@@ -1,30 +1,30 @@
 {
-  "id": "dawn_of_ages:steam_to_sky",
+  "id": "groundwork:steam_to_sky",
   "title": "From Steam to Sky",
-  "start": {"conditions": [{"type": "age", "target": "dawn_of_ages:modern"}]},
+  "start": {"conditions": [{"type": "age", "target": "groundwork:modern"}]},
   "stages": [
     {
       "id": "steam",
       "text": "Put coal and boiling water to work. Learn Steam Power.",
-      "goals": [{"type": "tech", "target": "dawn_of_ages:steam_power"}],
+      "goals": [{"type": "tech", "target": "groundwork:steam_power"}],
       "effects": [{"type": "resource", "target": "solarsim:structurals", "amount": 320}]
     },
     {
       "id": "grid",
       "text": "Light every street with an Electric Grid.",
-      "goals": [{"type": "tech", "target": "dawn_of_ages:electricity"}],
+      "goals": [{"type": "tech", "target": "groundwork:electricity"}],
       "effects": [{"type": "stability", "amount": 6}, {"type": "health", "amount": 6}]
     },
     {
       "id": "treaty",
       "text": "Bring the world to one table with Global Treaties.",
-      "goals": [{"type": "tech", "target": "dawn_of_ages:global_treaties"}],
+      "goals": [{"type": "tech", "target": "groundwork:global_treaties"}],
       "effects": [{"type": "country_attitude", "amount": 15}, {"type": "resource", "target": "solarsim:credits", "amount": 400}]
     },
     {
       "id": "pad",
       "text": "Build the Launch Pad and point your future upward.",
-      "goals": [{"type": "building", "target": "dawn_of_ages:spaceport", "amount": 1}],
+      "goals": [{"type": "building", "target": "groundwork:spaceport", "amount": 1}],
       "effects": [
         {"type": "resource", "target": "solarsim:science", "amount": 500},
         {"type": "message", "text": "The countdown echoes off the clouds."}

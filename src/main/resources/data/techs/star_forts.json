@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:star_forts",
+  "id": "groundwork:star_forts",
   "name": "Star Forts",
   "description": "Low angled earthworks shrug off cannonballs.",
-  "age": "dawn_of_ages:early_modern",
+  "age": "groundwork:early_modern",
   "scienceCost": 38200,
-  "prerequisites": ["dawn_of_ages:gunpowder"],
+  "prerequisites": ["groundwork:gunpowder"],
   "home": {"defense": 40, "stability": 1}
 }

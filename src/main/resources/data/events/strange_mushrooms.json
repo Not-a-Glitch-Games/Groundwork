@@ -1,8 +1,8 @@
 {
-  "id": "dawn_of_ages:strange_mushrooms",
+  "id": "groundwork:strange_mushrooms",
   "title": "Strange Mushrooms",
   "body": "The children have found a ring of red mushrooms and want to know if they are food.",
-  "spawn": {"on": "day", "chance": 0.006, "repeatEvery": 0, "conditions": [{"type": "age", "target": "dawn_of_ages:stone"}]},
+  "spawn": {"on": "day", "chance": 0.006, "repeatEvery": 0, "conditions": [{"type": "age", "target": "groundwork:stone"}]},
   "choices": [
     {
       "id": "nobody_eats_them",

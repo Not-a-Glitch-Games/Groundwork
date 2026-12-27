@@ -2,15 +2,15 @@ plugins {
     id("net.notaglitch.solarsim.mod") version "0.2.0-0.8.8c8.7-snapshot6"
 }
 
-val release = "0.1.0"
+val release = "0.1.1"
 val game = "0.8.8c8.7-snapshot6"
 val sdk = "0.2.0-$game" // the plugin above has to repeat it
 
-group = "net.notaglitch.solarsim.dawnofages"
+group = "net.notaglitch.solarsim.groundwork"
 version = release
 
 solarsim {
-    modId.set("dawn_of_ages")
+    modId.set("groundwork")
     modName.set("SolarSim: Groundwork")
     modVersion.set(release)
     sdkVersion.set(sdk)
@@ -45,7 +45,7 @@ dependencies {
 tasks.register<Zip>("sourceZip") {
     group = "distribution"
     description = "Packs the source, data, art scripts and build files."
-    archiveFileName = "dawn_of_ages-$release-source.zip"
+    archiveFileName = "groundwork-$release-source.zip"
     destinationDirectory = layout.buildDirectory.dir("source")
     outputs.upToDateWhen { false } // always look again
 
@@ -59,7 +59,7 @@ tasks.register<Zip>("sourceZip") {
         "src/test/java" to setOf("java"),
     )
     val root = layout.projectDirectory.asFile
-    into("dawn-of-ages-$release") {
+    into("groundwork-$release") {
         from(root) {
             include(single)
             include(folders.keys.map { "$it/**" })

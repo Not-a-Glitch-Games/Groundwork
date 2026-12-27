@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:mass_press",
+  "id": "groundwork:mass_press",
   "name": "Mass Press and Law",
   "description": "Daily papers and courts keep empires loud and accountable.",
-  "age": "dawn_of_ages:modern",
+  "age": "groundwork:modern",
   "scienceCost": 146000,
-  "prerequisites": ["dawn_of_ages:telegraph"],
+  "prerequisites": ["groundwork:telegraph"],
   "home": {"stability": 2, "knowledge": 0.18, "wealth": 0.08}
 }

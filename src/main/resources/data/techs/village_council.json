@@ -1,8 +1,8 @@
 {
-  "id": "dawn_of_ages:village_council",
+  "id": "groundwork:village_council",
   "name": "Village Council",
   "description": "Quarrels are settled by talking, most of the time.",
-  "age": "dawn_of_ages:copper",
+  "age": "groundwork:copper",
   "scienceCost": 130,
   "home": {"stability": 2}
 }

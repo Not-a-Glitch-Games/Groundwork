@@ -1,12 +1,12 @@
 {
-  "id": "dawn_of_ages:first_satellite",
+  "id": "groundwork:first_satellite",
   "title": "A Beep from Overhead",
   "body": "For the first time, a tiny metal sphere crosses the dusk sky above every capital.",
   "spawn": {
     "on": "day",
     "chance": 0.006,
     "repeatEvery": 0,
-    "conditions": [{"type": "age", "target": "dawn_of_ages:modern"}, {"type": "tech", "target": "dawn_of_ages:rocketry"}]
+    "conditions": [{"type": "age", "target": "groundwork:modern"}, {"type": "tech", "target": "groundwork:rocketry"}]
   },
   "choices": [
     {

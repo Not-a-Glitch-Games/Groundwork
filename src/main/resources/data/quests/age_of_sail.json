@@ -1,24 +1,24 @@
 {
-  "id": "dawn_of_ages:age_of_sail",
+  "id": "groundwork:age_of_sail",
   "title": "Print and Sail",
-  "start": {"conditions": [{"type": "age", "target": "dawn_of_ages:early_modern"}]},
+  "start": {"conditions": [{"type": "age", "target": "groundwork:early_modern"}]},
   "stages": [
     {
       "id": "press",
       "text": "Spread ideas faster than horses can carry them. Invent the Printing Press.",
-      "goals": [{"type": "tech", "target": "dawn_of_ages:printing_press"}],
+      "goals": [{"type": "tech", "target": "groundwork:printing_press"}],
       "effects": [{"type": "resource", "target": "solarsim:science", "amount": 220}]
     },
     {
       "id": "bank",
       "text": "Fund global fleets with a Central Bank.",
-      "goals": [{"type": "building", "target": "dawn_of_ages:bank", "amount": 1}],
+      "goals": [{"type": "building", "target": "groundwork:bank", "amount": 1}],
       "effects": [{"type": "resource", "target": "solarsim:credits", "amount": 300}]
     },
     {
       "id": "reason",
       "text": "Welcome the Enlightenment to every council hall.",
-      "goals": [{"type": "tech", "target": "dawn_of_ages:enlightenment"}],
+      "goals": [{"type": "tech", "target": "groundwork:enlightenment"}],
       "effects": [
         {"type": "stability", "amount": 8},
         {"type": "resource", "target": "solarsim:science", "amount": 280},

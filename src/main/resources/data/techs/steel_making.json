@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:steel_making",
+  "id": "groundwork:steel_making",
   "name": "Bessemer Steel",
   "description": "Air blown through molten iron pours strong beams in minutes.",
-  "age": "dawn_of_ages:modern",
+  "age": "groundwork:modern",
   "scienceCost": 126000,
-  "prerequisites": ["dawn_of_ages:factory_system"],
+  "prerequisites": ["groundwork:factory_system"],
   "home": {"materials": 0.32, "defense": 25}
 }

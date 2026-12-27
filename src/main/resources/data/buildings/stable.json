@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:stable",
+  "id": "groundwork:stable",
   "name": "Horse Pasture",
   "description": "The fastest thing on four legs.",
   "costs": {"solarsim:structurals": 240, "solarsim:credits": 70},
-  "requiredTech": "dawn_of_ages:horse_riding",
+  "requiredTech": "groundwork:horse_riding",
   "maxLevel": 2,
   "map": {
     "ground": ["home"],
@@ -11,7 +11,7 @@
     "workers": 1,
     "needs": "horses",
     "limit": 4,
-    "age": "dawn_of_ages:bronze",
+    "age": "groundwork:bronze",
     "home": {"defense": 12, "wealth": 0.1}
   }
 }

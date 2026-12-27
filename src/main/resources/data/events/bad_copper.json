@@ -1,12 +1,12 @@
 {
-  "id": "dawn_of_ages:bad_copper",
+  "id": "groundwork:bad_copper",
   "title": "A Complaint",
   "body": "A merchant has written an angry tablet: the copper he was sold is of bad quality, and his messenger was treated with contempt.",
   "spawn": {
     "on": "day",
     "chance": 0.006,
     "repeatEvery": 0,
-    "conditions": [{"type": "age", "target": "dawn_of_ages:bronze"}, {"type": "tech", "target": "dawn_of_ages:writing"}]
+    "conditions": [{"type": "age", "target": "groundwork:bronze"}, {"type": "tech", "target": "groundwork:writing"}]
   },
   "choices": [
     {

@@ -1,8 +1,8 @@
 {
-  "id": "dawn_of_ages:drought_bronze",
+  "id": "groundwork:drought_bronze",
   "title": "The Rains Fail",
   "body": "For the second year, the fields are cracked and the cattle thin.",
-  "spawn": {"on": "day", "chance": 0.004, "repeatEvery": 900, "conditions": [{"type": "age", "target": "dawn_of_ages:bronze"}]},
+  "spawn": {"on": "day", "chance": 0.004, "repeatEvery": 900, "conditions": [{"type": "age", "target": "groundwork:bronze"}]},
   "choices": [
     {
       "id": "open_the_stores",

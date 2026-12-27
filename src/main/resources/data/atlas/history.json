@@ -1,11 +1,11 @@
 {
-  "id": "dawn_of_ages:history",
+  "id": "groundwork:history",
   "name": "SolarSim: Groundwork",
   "layout": "timeline",
   "parts": [
     {
       "name": "Stone Age",
-      "age": "dawn_of_ages:stone",
+      "age": "groundwork:stone",
       "top": "#4A3324",
       "bottom": "#241710",
       "pattern": "cave",
@@ -18,7 +18,7 @@
     },
     {
       "name": "Copper Age",
-      "age": "dawn_of_ages:copper",
+      "age": "groundwork:copper",
       "top": "#6A3A26",
       "bottom": "#331A12",
       "pattern": "clay",
@@ -31,7 +31,7 @@
     },
     {
       "name": "Bronze Age",
-      "age": "dawn_of_ages:bronze",
+      "age": "groundwork:bronze",
       "top": "#5A4418",
       "bottom": "#2A1E0A",
       "pattern": "bronze",
@@ -44,7 +44,7 @@
     },
     {
       "name": "Iron Age",
-      "age": "dawn_of_ages:iron",
+      "age": "groundwork:iron",
       "top": "#2E3748",
       "bottom": "#161B26",
       "pattern": "grid",
@@ -57,7 +57,7 @@
     },
     {
       "name": "Ancient World",
-      "age": "dawn_of_ages:ancient",
+      "age": "groundwork:ancient",
       "top": "#6A5A34",
       "bottom": "#322A16",
       "pattern": "papyrus",
@@ -70,7 +70,7 @@
     },
     {
       "name": "Medieval Age",
-      "age": "dawn_of_ages:medieval",
+      "age": "groundwork:medieval",
       "top": "#3E2E4A",
       "bottom": "#1B1422",
       "pattern": "manuscript",
@@ -83,7 +83,7 @@
     },
     {
       "name": "Early Modern",
-      "age": "dawn_of_ages:early_modern",
+      "age": "groundwork:early_modern",
       "top": "#233F52",
       "bottom": "#101E28",
       "pattern": "engraving",
@@ -96,7 +96,7 @@
     },
     {
       "name": "Modern Age",
-      "age": "dawn_of_ages:modern",
+      "age": "groundwork:modern",
       "top": "#163458",
       "bottom": "#0A182B",
       "pattern": "blueprint",

@@ -1,16 +1,16 @@
 {
-  "id": "dawn_of_ages:scribe_house",
+  "id": "groundwork:scribe_house",
   "name": "House of Scribes",
   "description": "Clay by day, copying by lamplight.",
   "costs": {"solarsim:structurals": 270, "solarsim:credits": 120},
-  "requiredTech": "dawn_of_ages:writing",
+  "requiredTech": "groundwork:writing",
   "maxLevel": 3,
   "map": {
     "ground": ["home"],
     "shape": "school",
     "workers": 1,
     "limit": 4,
-    "age": "dawn_of_ages:bronze",
+    "age": "groundwork:bronze",
     "home": {"knowledge": 0.24, "wealth": -0.12}
   }
 }

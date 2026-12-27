@@ -1,12 +1,12 @@
 {
-  "id": "dawn_of_ages:eclipse_bronze",
+  "id": "groundwork:eclipse_bronze",
   "title": "The Sun Goes Dark",
   "body": "At noon a shadow eats the sun. The streets are full of people screaming.",
   "spawn": {
     "on": "day",
     "chance": 0.006,
     "repeatEvery": 0,
-    "conditions": [{"type": "age", "target": "dawn_of_ages:bronze"}, {"type": "tech", "target": "dawn_of_ages:star_charts"}]
+    "conditions": [{"type": "age", "target": "groundwork:bronze"}, {"type": "tech", "target": "groundwork:star_charts"}]
   },
   "choices": [
     {

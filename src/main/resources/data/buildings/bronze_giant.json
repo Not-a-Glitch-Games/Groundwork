@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:bronze_giant",
+  "id": "groundwork:bronze_giant",
   "name": "Bronze Giant",
   "description": "It stands over the harbor with a torch and an expression. Better defense in the space ages.",
   "costs": {"solarsim:structurals": 4200, "solarsim:credits": 1950},
-  "requiredTech": "dawn_of_ages:legions",
+  "requiredTech": "groundwork:legions",
   "maxLevel": 1,
   "map": {
     "ground": ["coast"],
@@ -11,7 +11,7 @@
     "size": 2.8,
     "group": "ancient_wonder",
     "limit": 1,
-    "age": "dawn_of_ages:ancient",
+    "age": "groundwork:ancient",
     "home": {"defense": 60, "stability": 6},
     "legacy": {"COMBAT_DEFENSE_MULT": 1.05}
   }

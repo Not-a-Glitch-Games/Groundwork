@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:ancestor_rites",
+  "id": "groundwork:ancestor_rites",
   "name": "Ancestor Rites",
   "description": "The dead are buried with care, and great stones are raised to them.",
-  "age": "dawn_of_ages:stone",
+  "age": "groundwork:stone",
   "scienceCost": 80,
-  "prerequisites": ["dawn_of_ages:cave_painting"],
+  "prerequisites": ["groundwork:cave_painting"],
   "home": {"stability": 3}
 }

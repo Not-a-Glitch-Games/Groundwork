@@ -1,12 +1,12 @@
 {
-  "id": "dawn_of_ages:overseas_company",
+  "id": "groundwork:overseas_company",
   "title": "The Charter Fleet",
   "body": "Merchants ask for armed escorts to open a spice port across the sea.",
   "spawn": {
     "on": "day",
     "chance": 0.005,
     "repeatEvery": 800,
-    "conditions": [{"type": "age", "target": "dawn_of_ages:early_modern"}, {"type": "tech", "target": "dawn_of_ages:charter_companies"}]
+    "conditions": [{"type": "age", "target": "groundwork:early_modern"}, {"type": "tech", "target": "groundwork:charter_companies"}]
   },
   "choices": [
     {

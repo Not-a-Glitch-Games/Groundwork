@@ -1,5 +1,5 @@
 {
-  "id": "dawn_of_ages:medieval",
+  "id": "groundwork:medieval",
   "name": "Medieval Age",
   "description": "Guilds, stone keeps and crowded towns. When plague reaches your ports, act quickly or lose a generation.",
   "from": 500,
@@ -8,11 +8,11 @@
   "sky": "#2A2233",
   "accent": "#D8B4E8",
   "goals": [
-    {"type": "tech", "target": "dawn_of_ages:guilds"},
-    {"type": "tech", "target": "dawn_of_ages:quarantine_law"},
-    {"type": "tech", "target": "dawn_of_ages:mechanical_clock"},
-    {"type": "building", "target": "dawn_of_ages:university", "amount": 1},
-    {"type": "building", "target": "dawn_of_ages:guild_hall", "amount": 1},
+    {"type": "tech", "target": "groundwork:guilds"},
+    {"type": "tech", "target": "groundwork:quarantine_law"},
+    {"type": "tech", "target": "groundwork:mechanical_clock"},
+    {"type": "building", "target": "groundwork:university", "amount": 1},
+    {"type": "building", "target": "groundwork:guild_hall", "amount": 1},
     {"type": "people", "amount": 140}
   ]
 }

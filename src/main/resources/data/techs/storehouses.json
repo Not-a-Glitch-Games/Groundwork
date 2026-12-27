@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:storehouses",
+  "id": "groundwork:storehouses",
   "name": "Storehouses and Tax",
   "description": "A share of every harvest goes to the palace. Most of it comes back in bad years.",
-  "age": "dawn_of_ages:bronze",
+  "age": "groundwork:bronze",
   "scienceCost": 980,
-  "prerequisites": ["dawn_of_ages:writing", "dawn_of_ages:plough"],
+  "prerequisites": ["groundwork:writing", "groundwork:plough"],
   "home": {"wealth": 0.2, "stability": -2}
 }

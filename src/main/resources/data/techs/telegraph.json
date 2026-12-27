@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:telegraph",
+  "id": "groundwork:telegraph",
   "name": "Telegraph",
   "description": "News crosses borders at the speed of a spark on a wire.",
-  "age": "dawn_of_ages:modern",
+  "age": "groundwork:modern",
   "scienceCost": 132300,
-  "prerequisites": ["dawn_of_ages:factory_system"],
+  "prerequisites": ["groundwork:factory_system"],
   "home": {"wealth": 0.22, "knowledge": 0.18, "defense": 12}
 }

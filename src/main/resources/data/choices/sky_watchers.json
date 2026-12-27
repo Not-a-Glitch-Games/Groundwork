@@ -1,10 +1,10 @@
 {
-  "id": "dawn_of_ages:sky_watchers",
+  "id": "groundwork:sky_watchers",
   "group": "belief",
   "name": "The Turning Sky",
   "description": "The lights above are a clock, a map and a promise.",
-  "age": "dawn_of_ages:bronze",
-  "requires": "dawn_of_ages:star_charts",
+  "age": "groundwork:bronze",
+  "requires": "groundwork:star_charts",
   "home": {"knowledge": 0.1, "stability": 3},
   "legacy": {"SCIENCE_RATE_MULT": 1.03}
 }

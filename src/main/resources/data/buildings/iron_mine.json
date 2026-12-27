@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:iron_mine",
+  "id": "groundwork:iron_mine",
   "name": "Iron Mine",
   "description": "Red earth, black smoke and hard work.",
   "costs": {"solarsim:structurals": 680, "solarsim:credits": 180},
-  "requiredTech": "dawn_of_ages:iron_smelting",
+  "requiredTech": "groundwork:iron_smelting",
   "maxLevel": 3,
-  "map": {"ground": ["home"], "shape": "mine", "workers": 2, "needs": "iron", "age": "dawn_of_ages:iron", "home": {"materials": 1.1}}
+  "map": {"ground": ["home"], "shape": "mine", "workers": 2, "needs": "iron", "age": "groundwork:iron", "home": {"materials": 1.1}}
 }

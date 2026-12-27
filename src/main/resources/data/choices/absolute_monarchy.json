@@ -1,10 +1,10 @@
 {
-  "id": "dawn_of_ages:absolute_monarchy",
+  "id": "groundwork:absolute_monarchy",
   "group": "government",
   "name": "Absolute Monarchy",
   "description": "One court decides quickly, and taxes just as quickly.",
-  "age": "dawn_of_ages:early_modern",
-  "requires": "dawn_of_ages:banking",
+  "age": "groundwork:early_modern",
+  "requires": "groundwork:banking",
   "home": {"materials": 0.16, "wealth": 0.12, "defense": 20, "stability": -4},
   "legacy": {"STRUCTURALS_INCOME_MULT": 1.02}
 }

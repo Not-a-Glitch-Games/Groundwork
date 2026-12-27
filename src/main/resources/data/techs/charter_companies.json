@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:charter_companies",
+  "id": "groundwork:charter_companies",
   "name": "Charter Companies",
   "description": "Merchants pool their risk for fleets bound across the globe.",
-  "age": "dawn_of_ages:early_modern",
+  "age": "groundwork:early_modern",
   "scienceCost": 40300,
-  "prerequisites": ["dawn_of_ages:ocean_caravel"],
+  "prerequisites": ["groundwork:ocean_caravel"],
   "home": {"wealth": 0.28, "stability": -3}
 }

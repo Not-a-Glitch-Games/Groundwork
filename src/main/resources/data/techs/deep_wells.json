@@ -1,9 +1,9 @@
 {
-  "id": "dawn_of_ages:deep_wells",
+  "id": "groundwork:deep_wells",
   "name": "Deep Wells",
   "description": "Clean water, even in a dry summer.",
-  "age": "dawn_of_ages:iron",
+  "age": "groundwork:iron",
   "scienceCost": 2700,
-  "prerequisites": ["dawn_of_ages:iron_ploughs"],
+  "prerequisites": ["groundwork:iron_ploughs"],
   "home": {"health": 7, "housing": 8}
 }

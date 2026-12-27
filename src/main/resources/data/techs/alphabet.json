@@ -1,8 +1,8 @@
 {
-  "id": "dawn_of_ages:alphabet",
+  "id": "groundwork:alphabet",
   "name": "Alphabet",
   "description": "Two dozen signs instead of a thousand. Children can learn it.",
-  "age": "dawn_of_ages:iron",
+  "age": "groundwork:iron",
   "scienceCost": 2000,
   "home": {"knowledge": 0.2, "wealth": 0.05}
 }
