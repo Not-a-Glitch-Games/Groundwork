@@ -5,5 +5,5 @@
   "age": "dawn_of_ages:early_modern",
   "scienceCost": 47000,
   "prerequisites": ["dawn_of_ages:ocean_caravel", "dawn_of_ages:scientific_method"],
-  "home": {"food": 0.18, "health": 8, "growth": 0.08}
+  "home": {"food": 0.18, "health": 5, "growth": 0.08}
 }

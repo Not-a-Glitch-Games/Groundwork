@@ -2,7 +2,7 @@
   "id": "dawn_of_ages:airfield",
   "name": "Airfield",
   "description": "Runways shrink oceans to hours.",
-  "costs": {"solarsim:structurals": 20900, "solarsim:credits": 17600},
+  "costs": {"solarsim:structurals": 62700, "solarsim:credits": 17600},
   "requiredTech": "dawn_of_ages:aviation",
   "maxLevel": 2,
   "map": {

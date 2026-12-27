@@ -1,0 +1,104 @@
+{
+  "id": "dawn_of_ages:old_order",
+  "title": "The Old Order",
+  "start": {"conditions": [{"type": "age", "target": "dawn_of_ages:modern"}, {"type": "tech", "target": "dawn_of_ages:factory_system"}]},
+  "stages": [
+    {
+      "id": "streets",
+      "text": "The city has doubled in ten years. Those who fill the factories have no say in anything, and tonight they are all in the streets. The way your people are ruled will not last the week.",
+      "choices": [
+        {
+          "label": "Give them a constitution",
+          "effects": [
+            {"type": "choose", "target": "dawn_of_ages:constitutional_monarchy"},
+            {"type": "stability", "amount": 6},
+            {"type": "resource", "target": "solarsim:credits", "amount": -300},
+            {"type": "message", "text": "The ruler signs with a shaking hand. By morning, there is dancing."}
+          ],
+          "next": "empire"
+        },
+        {
+          "label": "Bar the gates",
+          "effects": [{"type": "revolution"}, {"type": "people", "amount": -0.03}, {"type": "message", "text": "The gates hold until midnight."}],
+          "next": "empire"
+        }
+      ]
+    },
+    {
+      "id": "empire",
+      "text": "Your factories want cotton, rubber and tin, and those lie in other people's lands. Your neighbors have already begun to draw lines on the map.",
+      "choices": [
+        {
+          "label": "Take a share",
+          "effects": [
+            {"type": "resource", "target": "solarsim:structurals", "amount": 900},
+            {"type": "resource", "target": "solarsim:credits", "amount": 900},
+            {"type": "country_attitude", "amount": -28},
+            {"type": "stability", "amount": -4}
+          ],
+          "next": "rivals"
+        },
+        {
+          "label": "Trade, but plant no flags",
+          "effects": [{"type": "resource", "target": "solarsim:credits", "amount": 450}, {"type": "country_attitude", "amount": 10}],
+          "next": "rivals"
+        },
+        {
+          "label": "Speak for those who live there",
+          "effects": [
+            {"type": "resource", "target": "solarsim:science", "amount": 700},
+            {"type": "country_attitude", "amount": -6},
+            {"type": "stability", "amount": 5}
+          ],
+          "next": "rivals"
+        }
+      ]
+    },
+    {
+      "id": "rivals",
+      "text": "Alliances and secret treaties now tie every country to every other. One shot in a border town would be enough. Build Barracks or an Airfield if you must, but send Telegraph wires to every capital first.",
+      "goals": [{"type": "tech", "target": "dawn_of_ages:telegraph"}],
+      "effects": [{"type": "country_attitude", "amount": 4}]
+    },
+    {
+      "id": "crisis",
+      "text": "The shot has been fired. Armies are boarding trains, and the telegraph has not stopped since dawn.",
+      "choices": [
+        {
+          "label": "Call for a conference",
+          "effects": [
+            {"type": "country_attitude", "amount": 8},
+            {"type": "resource", "target": "solarsim:credits", "amount": -400},
+            {"type": "message", "text": "They talk for eleven days. The trains turn round."}
+          ],
+          "next": "peace"
+        },
+        {
+          "label": "Stand by your allies",
+          "effects": [{"type": "country_war"}, {"type": "stability", "amount": 5}, {"type": "country_attitude", "amount": 6}],
+          "next": "peace"
+        },
+        {
+          "label": "Strike first",
+          "effects": [
+            {"type": "country_war"},
+            {"type": "country_attitude", "amount": -18},
+            {"type": "resource", "target": "solarsim:structurals", "amount": 600}
+          ],
+          "next": "peace"
+        }
+      ]
+    },
+    {
+      "id": "peace",
+      "text": "Never again, says everyone, and this time they write it down. Bring the world to one table with Global Treaties.",
+      "goals": [{"type": "tech", "target": "dawn_of_ages:global_treaties"}],
+      "effects": [
+        {"type": "country_attitude", "amount": 15},
+        {"type": "stability", "amount": 6},
+        {"type": "resource", "target": "solarsim:science", "amount": 900},
+        {"type": "message", "text": "Ships, letters and music now cross every border. Your people begin to call it one world."}
+      ]
+    }
+  ]
+}

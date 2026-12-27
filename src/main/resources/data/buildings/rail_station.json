@@ -2,7 +2,7 @@
   "id": "dawn_of_ages:rail_station",
   "name": "Rail Station",
   "description": "Clock towers and steam whistles bind distant towns together.",
-  "costs": {"solarsim:structurals": 17600, "solarsim:credits": 15400},
+  "costs": {"solarsim:structurals": 52800, "solarsim:credits": 15400},
   "requiredTech": "dawn_of_ages:railways",
   "maxLevel": 3,
   "map": {

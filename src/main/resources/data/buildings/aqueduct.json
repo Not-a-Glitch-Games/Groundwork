@@ -11,6 +11,6 @@
     "size": 1.6,
     "limit": 4,
     "age": "dawn_of_ages:ancient",
-    "home": {"health": 6, "housing": 8, "food": 0.2, "wealth": -0.3}
+    "home": {"health": 3, "housing": 8, "food": 0.2, "wealth": -0.3}
   }
 }

@@ -4,5 +4,5 @@
   "description": "Invisible life explains the fevers that haunted every city.",
   "age": "dawn_of_ages:modern",
   "scienceCost": 101800,
-  "home": {"health": 16, "growth": 0.12}
+  "home": {"health": 10, "growth": 0.12}
 }

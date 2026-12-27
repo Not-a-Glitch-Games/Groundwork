@@ -5,5 +5,5 @@
   "age": "dawn_of_ages:modern",
   "scienceCost": 119700,
   "prerequisites": ["dawn_of_ages:germ_theory"],
-  "home": {"health": 18, "stability": 2}
+  "home": {"health": 11, "stability": 1}
 }

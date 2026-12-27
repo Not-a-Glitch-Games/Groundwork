@@ -5,5 +5,5 @@
   "age": "dawn_of_ages:modern",
   "scienceCost": 160600,
   "prerequisites": ["dawn_of_ages:mass_press", "dawn_of_ages:aviation"],
-  "home": {"stability": 6, "wealth": 0.18, "health": 6}
+  "home": {"stability": 3, "wealth": 0.18, "health": 4}
 }

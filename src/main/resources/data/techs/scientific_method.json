@@ -5,5 +5,5 @@
   "age": "dawn_of_ages:early_modern",
   "scienceCost": 36500,
   "prerequisites": ["dawn_of_ages:printing_press", "dawn_of_ages:optics"],
-  "home": {"knowledge": 0.28, "health": 4}
+  "home": {"knowledge": 0.28, "health": 2}
 }

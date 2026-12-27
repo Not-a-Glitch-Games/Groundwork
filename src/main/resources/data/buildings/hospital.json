@@ -2,15 +2,15 @@
   "id": "dawn_of_ages:hospital",
   "name": "Modern Hospital",
   "description": "Clean wards, vaccines and trained nurses empty the graveyards.",
-  "costs": {"solarsim:structurals": 16500, "solarsim:credits": 14300},
+  "costs": {"solarsim:structurals": 49500, "solarsim:credits": 14300},
   "requiredTech": "dawn_of_ages:vaccines",
   "maxLevel": 3,
   "map": {
     "ground": ["home"],
     "shape": "dome",
     "workers": 2,
-    "limit": 5,
+    "limit": 3,
     "age": "dawn_of_ages:modern",
-    "home": {"health": 18, "growth": 0.06, "stability": 2, "wealth": -0.9}
+    "home": {"health": 5, "growth": 0.06, "wealth": -0.9}
   }
 }

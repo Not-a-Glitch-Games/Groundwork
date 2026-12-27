@@ -5,5 +5,5 @@
   "age": "dawn_of_ages:early_modern",
   "scienceCost": 42800,
   "prerequisites": ["dawn_of_ages:charter_companies"],
-  "home": {"wealth": 0.3, "stability": 2}
+  "home": {"wealth": 0.3, "stability": 1}
 }

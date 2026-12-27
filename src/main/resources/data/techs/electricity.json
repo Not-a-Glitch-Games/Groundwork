@@ -5,5 +5,5 @@
   "age": "dawn_of_ages:modern",
   "scienceCost": 139600,
   "prerequisites": ["dawn_of_ages:telegraph", "dawn_of_ages:steel_making"],
-  "home": {"materials": 0.22, "wealth": 0.22, "health": 6, "housing": 14}
+  "home": {"materials": 0.22, "wealth": 0.22, "health": 4, "housing": 14}
 }

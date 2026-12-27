@@ -5,5 +5,5 @@
   "age": "dawn_of_ages:medieval",
   "scienceCost": 11000,
   "prerequisites": ["dawn_of_ages:guilds", "dawn_of_ages:paper_making"],
-  "home": {"wealth": 0.22, "stability": 2}
+  "home": {"wealth": 0.22, "stability": 1}
 }

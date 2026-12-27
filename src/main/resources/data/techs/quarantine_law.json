@@ -5,5 +5,5 @@
   "age": "dawn_of_ages:medieval",
   "scienceCost": 11600,
   "prerequisites": ["dawn_of_ages:universities"],
-  "home": {"health": 10, "stability": 1}
+  "home": {"health": 6, "stability": 1}
 }

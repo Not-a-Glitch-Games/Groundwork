@@ -2,7 +2,7 @@
   "id": "dawn_of_ages:research_lab",
   "name": "Research Institute",
   "description": "Dedicated teams break down heat, light and the atom.",
-  "costs": {"solarsim:structurals": 20900, "solarsim:credits": 19800},
+  "costs": {"solarsim:structurals": 62700, "solarsim:credits": 19800},
   "requiredTech": "dawn_of_ages:mass_press",
   "maxLevel": 3,
   "map": {

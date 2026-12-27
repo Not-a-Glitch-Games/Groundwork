@@ -5,5 +5,5 @@
   "age": "dawn_of_ages:early_modern",
   "scienceCost": 38200,
   "prerequisites": ["dawn_of_ages:gunpowder"],
-  "home": {"defense": 40, "stability": 2}
+  "home": {"defense": 40, "stability": 1}
 }

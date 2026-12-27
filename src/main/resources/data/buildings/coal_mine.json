@@ -2,7 +2,7 @@
   "id": "dawn_of_ages:coal_mine",
   "name": "Coal Mine",
   "description": "Dark seams power engines across every valley.",
-  "costs": {"solarsim:structurals": 15400, "solarsim:credits": 11000},
+  "costs": {"solarsim:structurals": 46200, "solarsim:credits": 11000},
   "requiredTech": "dawn_of_ages:steam_power",
   "maxLevel": 3,
   "map": {

@@ -2,7 +2,7 @@
   "id": "dawn_of_ages:grand_atlas",
   "name": "Oceanic Exchange",
   "description": "Routes mapped to the minute speed every voyage. Faster craft in the space ages.",
-  "costs": {"solarsim:structurals": 17500, "solarsim:credits": 15800},
+  "costs": {"solarsim:structurals": 52500, "solarsim:credits": 15800},
   "requiredTech": "dawn_of_ages:charter_companies",
   "maxLevel": 1,
   "map": {

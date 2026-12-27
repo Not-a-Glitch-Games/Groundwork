@@ -12,7 +12,7 @@
     "group": "ancient_wonder",
     "limit": 1,
     "age": "dawn_of_ages:ancient",
-    "home": {"health": 8, "food": 1.2, "stability": 5},
+    "home": {"health": 5, "food": 1.2, "stability": 5},
     "legacy": {"FOOD_INCOME_MULT": 1.05}
   }
 }

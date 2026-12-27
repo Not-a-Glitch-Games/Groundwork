@@ -2,7 +2,7 @@
   "id": "dawn_of_ages:castle",
   "name": "Castle",
   "description": "High walls and a stubborn keep watch the border.",
-  "costs": {"solarsim:structurals": 3950, "solarsim:credits": 2200},
+  "costs": {"solarsim:structurals": 7900, "solarsim:credits": 2200},
   "requiredTech": "dawn_of_ages:stone_castles",
   "maxLevel": 3,
   "map": {
@@ -12,6 +12,6 @@
     "size": 1.5,
     "limit": 4,
     "age": "dawn_of_ages:medieval",
-    "home": {"defense": 48, "stability": 3, "wealth": -0.5}
+    "home": {"defense": 48, "stability": 1, "wealth": -0.5}
   }
 }

@@ -2,7 +2,7 @@
   "id": "dawn_of_ages:oil_well",
   "name": "Oil Field",
   "description": "Black fuel lights lamps and drives the first engines of flight.",
-  "costs": {"solarsim:structurals": 18700, "solarsim:credits": 15400},
+  "costs": {"solarsim:structurals": 56100, "solarsim:credits": 15400},
   "requiredTech": "dawn_of_ages:steel_making",
   "maxLevel": 3,
   "map": {

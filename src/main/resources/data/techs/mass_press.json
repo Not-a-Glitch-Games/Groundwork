@@ -5,5 +5,5 @@
   "age": "dawn_of_ages:modern",
   "scienceCost": 146000,
   "prerequisites": ["dawn_of_ages:telegraph"],
-  "home": {"stability": 4, "knowledge": 0.18, "wealth": 0.08}
+  "home": {"stability": 2, "knowledge": 0.18, "wealth": 0.08}
 }
