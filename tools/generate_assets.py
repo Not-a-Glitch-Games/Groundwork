@@ -1,4 +1,4 @@
-"""Computes every picture of Dawn of Ages. Nothing here is drawn by hand.
+"""Computes every picture of SolarSim: Groundwork. Nothing here is drawn by hand.
 
     python tools/generate_assets.py               writes the icons as shapes, and icon.png (needs Pillow)
     python tools/generate_assets.py sheet.png     also draws all icons on one page, to look at

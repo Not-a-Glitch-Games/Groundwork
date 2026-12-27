@@ -11,7 +11,7 @@ version = release
 
 solarsim {
     modId.set("dawn_of_ages")
-    modName.set("Dawn of Ages")
+    modName.set("SolarSim: Groundwork")
     modVersion.set(release)
     sdkVersion.set(sdk)
     minGameVersion.set(game)

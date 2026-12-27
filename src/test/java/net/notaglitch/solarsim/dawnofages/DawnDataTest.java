@@ -10,7 +10,7 @@ import net.notaglitch.solarsim.api.asset.VisualDef;
 import net.notaglitch.solarsim.api.registry.*;
 import org.junit.Test;
 
-/** Validates all Dawn of Ages data files, references, icons, ages, and legacy caps. */
+/** Validates all SolarSim: Groundwork data files, references, icons, ages, and legacy caps. */
 public class DawnDataTest {
     private static final String MOD = "dawn_of_ages";
     private static final Path DATA = Path.of("src/main/resources/data");
