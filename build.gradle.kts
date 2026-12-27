@@ -1,9 +1,9 @@
 plugins {
-    id("net.notaglitch.solarsim.mod") version "0.2.0-0.8.8c8.7-snapshot5"
+    id("net.notaglitch.solarsim.mod") version "0.2.0-0.8.8c8.7-snapshot6"
 }
 
 val release = "0.1.0"
-val game = "0.8.8c8.7-snapshot5"
+val game = "0.8.8c8.7-snapshot6"
 val sdk = "0.2.0-$game" // the plugin above has to repeat it
 
 group = "net.notaglitch.solarsim.dawnofages"
