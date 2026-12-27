@@ -21,7 +21,7 @@ When you reach the Planetary Age, the usual game starts on day 0. Your settlemen
 
 ## Details
 
-- **Single player before space.** Co-op, Versus and dedicated servers refuse starting SolarSim: Groundwork before space; once your civilization reaches the Planetary Age, the usual space game continues.
+- **Multiplayer before space** needs 0.8.8c8.7-snapshot7 or later. In co-op everyone leads one people together; in Versus each player leads their own and reaches space when it is ready. For a dedicated server, set `galaxy.scenario` to this mod's game mode.
 - **Species-aware names.** Aquatic, ocean-dwelling, robotic and rock-dwelling peoples get fitting terms (for example *Kelp Fields* and *Reef camp* instead of *Fields* and *Camp*).
 - **92 procedural icons.** Every technology has its own vector icon generated from math in `tools/generate_assets.py` (with `icon_kit.py`, `icons_early.py` and `icons_late.py`).
 - **Custom timeline atlas.** The technology tree shifts from cave wall, clay, bronze, iron and papyrus to manuscript, engraving and blueprint.
