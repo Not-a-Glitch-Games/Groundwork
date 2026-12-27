@@ -1,0 +1,25 @@
+{
+  "id": "dawn_of_ages:wolf_pups",
+  "title": "Wolf Pups",
+  "body": "Two wolf pups have followed the smell of roasting meat into the camp. They do not seem to want to leave.",
+  "spawn": {
+    "on": "day",
+    "chance": 0.006,
+    "repeatEvery": 0,
+    "conditions": [{"type": "age", "target": "dawn_of_ages:stone"}, {"type": "tech", "target": "dawn_of_ages:fire"}]
+  },
+  "choices": [
+    {
+      "id": "feed_them",
+      "label": "Feed them",
+      "outcomeText": "By next winter they guard the camp, and sleep closest to the fire.",
+      "effects": [{"type": "resource", "target": "solarsim:food", "amount": -8}, {"type": "stability", "amount": 5}, {"type": "health", "amount": 2}]
+    },
+    {
+      "id": "chase_them_away",
+      "label": "Chase them away",
+      "outcomeText": "They look back once.",
+      "effects": [{"type": "resource", "target": "solarsim:food", "amount": 4}]
+    }
+  ]
+}

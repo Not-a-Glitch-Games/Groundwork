@@ -1,0 +1,26 @@
+{
+  "id": "dawn_of_ages:triumph",
+  "title": "A General Comes Home",
+  "body": "Your best general waits outside the city with an army that loves them. They would like a parade.",
+  "spawn": {
+    "on": "day",
+    "chance": 0.005,
+    "repeatEvery": 0,
+    "conditions": [{"type": "age", "target": "dawn_of_ages:ancient"}, {"type": "tech", "target": "dawn_of_ages:legions"}]
+  },
+  "choices": [
+    {
+      "id": "give_the_parade",
+      "label": "Give the parade",
+      "outcomeText": "Flowers, elephants and a very long speech.",
+      "effects": [{"type": "resource", "target": "solarsim:credits", "amount": -80}, {"type": "stability", "amount": 7}]
+    },
+    {
+      "id": "thank_them_and_send_the_",
+      "label": "Thank them and send the army home",
+      "outcomeText": "The general buys a farm, and grows famous cabbages.",
+      "effects": [{"type": "stability", "amount": 2}, {"type": "resource", "target": "solarsim:food", "amount": 50}]
+    },
+    {"id": "refuse", "label": "Refuse", "outcomeText": "The army is not pleased.", "effects": [{"type": "stability", "amount": -12}]}
+  ]
+}

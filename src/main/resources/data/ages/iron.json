@@ -1,0 +1,18 @@
+{
+  "id": "dawn_of_ages:iron",
+  "name": "Iron Age",
+  "description": "Iron for ploughs, and iron for swords. Borders begin to move.",
+  "from": -1200,
+  "to": -500,
+  "minutes": 25,
+  "sky": "#1B2230",
+  "accent": "#A8BCD8",
+  "goals": [
+    {"type": "tech", "target": "dawn_of_ages:iron_smelting"},
+    {"type": "tech", "target": "dawn_of_ages:coinage"},
+    {"type": "tech", "target": "dawn_of_ages:paved_roads"},
+    {"type": "building", "target": "dawn_of_ages:iron_forge", "amount": 1},
+    {"type": "building", "target": "dawn_of_ages:barracks", "amount": 1},
+    {"type": "people", "amount": 70}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:aviation",
+  "name": "Aviation",
+  "description": "Canvas, propellers and courage lift travel into the air.",
+  "age": "dawn_of_ages:modern",
+  "scienceCost": 153300,
+  "prerequisites": ["dawn_of_ages:electricity", "dawn_of_ages:steel_making"],
+  "home": {"wealth": 0.2, "defense": 35, "knowledge": 0.12}
+}

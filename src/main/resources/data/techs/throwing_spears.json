@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:throwing_spears",
+  "name": "Throwing Spears",
+  "description": "Hunt from a distance, and keep others at one.",
+  "age": "dawn_of_ages:stone",
+  "scienceCost": 30,
+  "prerequisites": ["dawn_of_ages:stone_tools"],
+  "home": {"food": 0.1, "defense": 10}
+}

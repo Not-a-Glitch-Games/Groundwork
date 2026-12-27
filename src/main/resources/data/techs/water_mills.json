@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:water_mills",
+  "name": "Water Mills",
+  "description": "The river grinds the grain while the miller sleeps.",
+  "age": "dawn_of_ages:ancient",
+  "scienceCost": 4200,
+  "prerequisites": ["dawn_of_ages:aqueducts"],
+  "home": {"food": 0.15, "materials": 0.15}
+}

@@ -1,0 +1,8 @@
+{
+  "id": "dawn_of_ages:iron_smelting",
+  "name": "Iron Smelting",
+  "description": "It takes a hotter fire, but the ore is everywhere.",
+  "age": "dawn_of_ages:iron",
+  "scienceCost": 1900,
+  "home": {"materials": 0.25, "defense": 15}
+}

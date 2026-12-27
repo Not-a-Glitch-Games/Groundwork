@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:pasture",
+  "name": "Pasture",
+  "description": "Herds graze here.",
+  "costs": {"solarsim:structurals": 12},
+  "requiredTech": "dawn_of_ages:herding",
+  "maxLevel": 3,
+  "map": {"ground": ["home"], "shape": "field", "workers": 1, "size": 1.2, "age": "dawn_of_ages:stone", "home": {"food": 0.4, "materials": 0.04}}
+}

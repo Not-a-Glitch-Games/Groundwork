@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:factory_system",
+  "name": "Factory System",
+  "description": "Machines under one roof make goods cheap and crowds restless.",
+  "age": "dawn_of_ages:modern",
+  "scienceCost": 108200,
+  "prerequisites": ["dawn_of_ages:steam_power"],
+  "home": {"materials": 0.3, "wealth": 0.2, "stability": -5}
+}

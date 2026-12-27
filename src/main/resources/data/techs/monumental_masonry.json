@@ -1,0 +1,8 @@
+{
+  "id": "dawn_of_ages:monumental_masonry",
+  "name": "Monumental Masonry",
+  "description": "Blocks heavier than a ship, set so close that no knife fits between them.",
+  "age": "dawn_of_ages:ancient",
+  "scienceCost": 2800,
+  "home": {"materials": 0.15, "stability": 2}
+}

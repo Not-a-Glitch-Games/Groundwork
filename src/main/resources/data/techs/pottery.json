@@ -1,0 +1,8 @@
+{
+  "id": "dawn_of_ages:pottery",
+  "name": "Pottery",
+  "description": "Fired clay keeps grain dry and mice out.",
+  "age": "dawn_of_ages:copper",
+  "scienceCost": 95,
+  "home": {"food": 0.1, "wealth": 0.05}
+}

@@ -1,0 +1,8 @@
+{
+  "id": "dawn_of_ages:steam_power",
+  "name": "Steam Power",
+  "description": "Coal and boiling water lift what arms and oxen never could.",
+  "age": "dawn_of_ages:modern",
+  "scienceCost": 96600,
+  "home": {"materials": 0.28, "wealth": 0.15}
+}

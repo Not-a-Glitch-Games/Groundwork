@@ -1,0 +1,18 @@
+{
+  "id": "dawn_of_ages:great_lighthouse",
+  "name": "Great Lighthouse",
+  "description": "Its fire is seen a day's sail away. Cheaper launches in the space ages.",
+  "costs": {"solarsim:structurals": 3900, "solarsim:credits": 1950},
+  "requiredTech": "dawn_of_ages:geometry",
+  "maxLevel": 1,
+  "map": {
+    "ground": ["coast"],
+    "shape": "tower",
+    "size": 2.6,
+    "group": "ancient_wonder",
+    "limit": 1,
+    "age": "dawn_of_ages:ancient",
+    "home": {"wealth": 1.6, "stability": 4},
+    "legacy": {"LAUNCH_FUEL_COST_MULT": 0.95}
+  }
+}

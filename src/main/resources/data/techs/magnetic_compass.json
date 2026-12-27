@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:magnetic_compass",
+  "name": "Magnetic Compass",
+  "description": "A trembling needle points home through fog and night.",
+  "age": "dawn_of_ages:medieval",
+  "scienceCost": 10400,
+  "prerequisites": ["dawn_of_ages:guilds"],
+  "home": {"wealth": 0.18, "knowledge": 0.1}
+}

@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:vaccines",
+  "name": "Vaccines",
+  "description": "A small lesson teaches the body to turn away old killers.",
+  "age": "dawn_of_ages:modern",
+  "scienceCost": 119700,
+  "prerequisites": ["dawn_of_ages:germ_theory"],
+  "home": {"health": 18, "stability": 2}
+}

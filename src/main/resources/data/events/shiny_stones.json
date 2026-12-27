@@ -1,0 +1,25 @@
+{
+  "id": "dawn_of_ages:shiny_stones",
+  "title": "A Quarrel over Copper",
+  "body": "Two families claim the same green vein in the hill. Both have brought clubs.",
+  "spawn": {
+    "on": "day",
+    "chance": 0.006,
+    "repeatEvery": 0,
+    "conditions": [{"type": "age", "target": "dawn_of_ages:copper"}, {"type": "tech", "target": "dawn_of_ages:copper_smelting"}]
+  },
+  "choices": [
+    {
+      "id": "split_it",
+      "label": "Split it",
+      "outcomeText": "Each gets half, and thinks it is the smaller one.",
+      "effects": [{"type": "stability", "amount": 2}]
+    },
+    {
+      "id": "the_village_owns_it",
+      "label": "The village owns it",
+      "outcomeText": "The families are angry. The village is richer.",
+      "effects": [{"type": "resource", "target": "solarsim:structurals", "amount": 30}, {"type": "stability", "amount": -4}]
+    }
+  ]
+}

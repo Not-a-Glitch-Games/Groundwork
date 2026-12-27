@@ -1,0 +1,29 @@
+{
+  "id": "dawn_of_ages:pamphlet_war",
+  "title": "Flood of Pamphlets",
+  "body": "Every morning brings fresh pages mocking ministers, bishops and tax collectors alike.",
+  "spawn": {
+    "on": "day",
+    "chance": 0.0055,
+    "repeatEvery": 850,
+    "conditions": [{"type": "age", "target": "dawn_of_ages:early_modern"}, {"type": "tech", "target": "dawn_of_ages:printing_press"}]
+  },
+  "choices": [
+    {
+      "id": "allow_the_presses",
+      "label": "Allow the presses",
+      "outcomeText": "Noise rises, and so do new ideas.",
+      "effects": [{"type": "resource", "target": "solarsim:science", "amount": 180}, {"type": "stability", "amount": -4}]
+    },
+    {
+      "id": "ban_the_sheets",
+      "label": "Ban the sheets",
+      "outcomeText": "The books simply cost twice as much in alleys.",
+      "effects": [
+        {"type": "stability", "amount": 3},
+        {"type": "resource", "target": "solarsim:credits", "amount": -90},
+        {"type": "country_attitude", "amount": -4}
+      ]
+    }
+  ]
+}

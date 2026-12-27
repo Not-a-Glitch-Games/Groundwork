@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:banking",
+  "name": "Central Banking",
+  "description": "Paper promises backed by vaults pay for fleets and wars alike.",
+  "age": "dawn_of_ages:early_modern",
+  "scienceCost": 42800,
+  "prerequisites": ["dawn_of_ages:charter_companies"],
+  "home": {"wealth": 0.3, "stability": 2}
+}

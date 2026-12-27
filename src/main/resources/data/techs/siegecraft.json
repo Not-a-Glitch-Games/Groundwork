@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:siegecraft",
+  "name": "Siegecraft",
+  "description": "Rams, ladders and towers on wheels: walls are no longer the end of a war.",
+  "age": "dawn_of_ages:iron",
+  "scienceCost": 2850,
+  "prerequisites": ["dawn_of_ages:shield_wall"],
+  "home": {"defense": 15, "materials": 0.05}
+}

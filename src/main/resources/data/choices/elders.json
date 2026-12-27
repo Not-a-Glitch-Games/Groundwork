@@ -1,0 +1,10 @@
+{
+  "id": "dawn_of_ages:elders",
+  "group": "government",
+  "name": "Council of Elders",
+  "description": "The oldest talk until everyone agrees, or falls asleep.",
+  "age": "dawn_of_ages:stone",
+  "lastAge": "dawn_of_ages:bronze",
+  "requires": "dawn_of_ages:language",
+  "home": {"stability": 5, "knowledge": 0.05}
+}

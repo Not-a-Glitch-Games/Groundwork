@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:horse_riding",
+  "name": "Horse Riding",
+  "description": "News travels in days instead of weeks, and so do raiders.",
+  "age": "dawn_of_ages:bronze",
+  "scienceCost": 920,
+  "prerequisites": ["dawn_of_ages:plough"],
+  "home": {"defense": 15, "wealth": 0.05}
+}

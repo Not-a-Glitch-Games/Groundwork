@@ -1,0 +1,38 @@
+{
+  "id": "dawn_of_ages:black_plague",
+  "title": "The Black Fever",
+  "body": "Dark ships dock before dawn, and by Friday the market is quiet and burning pitch fills the lanes.",
+  "spawn": {"on": "day", "chance": 0.0055, "repeatEvery": 1100, "conditions": [{"type": "age", "target": "dawn_of_ages:medieval"}]},
+  "choices": [
+    {
+      "id": "quarantine_the_wards",
+      "label": "Quarantine the wards",
+      "outcomeText": "Guards seal the gates. Trade slows, but fewer die.",
+      "effects": [
+        {"type": "plague", "amount": 0.7},
+        {"type": "stability", "amount": -5},
+        {"type": "resource", "target": "solarsim:credits", "amount": -80}
+      ]
+    },
+    {
+      "id": "call_every_doctor",
+      "label": "Call every doctor",
+      "outcomeText": "Costly care keeps half the sick alive.",
+      "effects": [
+        {"type": "plague", "amount": 0.55},
+        {"type": "resource", "target": "solarsim:credits", "amount": -160},
+        {"type": "health", "amount": 4}
+      ]
+    },
+    {
+      "id": "close_the_ports",
+      "label": "Close the ports",
+      "outcomeText": "The harbors fall silent until spring.",
+      "effects": [
+        {"type": "plague", "amount": 0.5},
+        {"type": "resource", "target": "solarsim:credits", "amount": -120},
+        {"type": "country_attitude", "amount": -5}
+      ]
+    }
+  ]
+}

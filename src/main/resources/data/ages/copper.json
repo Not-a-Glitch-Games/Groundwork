@@ -1,0 +1,17 @@
+{
+  "id": "dawn_of_ages:copper",
+  "name": "Copper Age",
+  "description": "Villages, kilns and the first metal. Neighbors come to trade, and some of them stay.",
+  "from": -6000,
+  "to": -3300,
+  "minutes": 25,
+  "sky": "#3A1F16",
+  "accent": "#E88A5A",
+  "goals": [
+    {"type": "tech", "target": "dawn_of_ages:copper_smelting"},
+    {"type": "tech", "target": "dawn_of_ages:the_wheel"},
+    {"type": "tech", "target": "dawn_of_ages:irrigation"},
+    {"type": "building", "target": "dawn_of_ages:market", "amount": 1},
+    {"type": "people", "amount": 34}
+  ]
+}

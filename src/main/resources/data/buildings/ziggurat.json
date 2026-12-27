@@ -1,0 +1,18 @@
+{
+  "id": "dawn_of_ages:ziggurat",
+  "name": "Great Ziggurat",
+  "description": "A temple on a tower on a tower, close to the stars. Remembered for its sky watchers: more science in the space ages.",
+  "costs": {"solarsim:structurals": 4500, "solarsim:credits": 1700},
+  "requiredTech": "dawn_of_ages:monumental_masonry",
+  "maxLevel": 1,
+  "map": {
+    "ground": ["home"],
+    "shape": "ziggurat",
+    "size": 3,
+    "group": "pyramid",
+    "limit": 1,
+    "age": "dawn_of_ages:ancient",
+    "home": {"stability": 6, "knowledge": 1},
+    "legacy": {"SCIENCE_RATE_MULT": 1.05}
+  }
+}

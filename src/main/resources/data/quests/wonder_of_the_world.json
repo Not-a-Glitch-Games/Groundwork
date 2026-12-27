@@ -1,0 +1,28 @@
+{
+  "id": "dawn_of_ages:wonder_of_the_world",
+  "title": "A Wonder of the World",
+  "start": {"conditions": [{"type": "age", "target": "dawn_of_ages:ancient"}]},
+  "stages": [
+    {
+      "id": "stones",
+      "text": "Your masons say that they could build something as high as a hill. Learn Monumental Masonry.",
+      "goals": [{"type": "tech", "target": "dawn_of_ages:monumental_masonry"}],
+      "effects": [{"type": "resource", "target": "solarsim:structurals", "amount": 80}]
+    },
+    {
+      "id": "pyramid",
+      "text": "Choose what kind of pyramid it will be. You can build only one, and it will stand there forever.",
+      "goals": [{"type": "building", "target": "dawn_of_ages:pyramid", "amount": 1}],
+      "effects": [{"type": "stability", "amount": 6}, {"type": "resource", "target": "solarsim:credits", "amount": 100}]
+    },
+    {
+      "id": "wonder",
+      "text": "One wonder calls for another: a lighthouse, gardens, a library or a giant of bronze.",
+      "goals": [{"type": "building", "target": "dawn_of_ages:ancient_wonder", "amount": 1}],
+      "effects": [
+        {"type": "resource", "target": "solarsim:science", "amount": 200},
+        {"type": "message", "text": "Travelers now come from the edge of the map to see what your people have built."}
+      ]
+    }
+  ]
+}

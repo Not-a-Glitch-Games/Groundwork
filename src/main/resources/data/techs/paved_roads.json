@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:paved_roads",
+  "name": "Paved Roads",
+  "description": "Straight, dry and made to last. Soldiers use them too.",
+  "age": "dawn_of_ages:iron",
+  "scienceCost": 2450,
+  "prerequisites": ["dawn_of_ages:iron_smelting"],
+  "home": {"wealth": 0.1, "defense": 10, "materials": 0.05}
+}

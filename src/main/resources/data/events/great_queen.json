@@ -1,0 +1,25 @@
+{
+  "id": "dawn_of_ages:great_queen",
+  "title": "A Brilliant Heir",
+  "body": "The ruler's daughter is twelve, and corrects the scribes. Her brother is older, and likes hunting.",
+  "spawn": {
+    "on": "day",
+    "chance": 0.006,
+    "repeatEvery": 0,
+    "conditions": [{"type": "age", "target": "dawn_of_ages:bronze"}, {"type": "choice", "target": "dawn_of_ages:kingdom"}]
+  },
+  "choices": [
+    {
+      "id": "she_will_rule",
+      "label": "She will rule",
+      "outcomeText": "For forty years, things simply work.",
+      "effects": [{"type": "stability", "amount": 8}, {"type": "resource", "target": "solarsim:credits", "amount": 40}]
+    },
+    {
+      "id": "he_will_rule",
+      "label": "He will rule",
+      "outcomeText": "There are fewer deer.",
+      "effects": [{"type": "stability", "amount": -3}, {"type": "resource", "target": "solarsim:food", "amount": 30}]
+    }
+  ]
+}

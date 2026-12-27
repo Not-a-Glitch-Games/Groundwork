@@ -1,0 +1,25 @@
+{
+  "id": "dawn_of_ages:good_neighbors",
+  "title": "Good Neighbors",
+  "start": {"conditions": [{"type": "age", "target": "dawn_of_ages:iron"}]},
+  "stages": [
+    {
+      "id": "land",
+      "text": "Other countries claim land every year. Hold eight regions, by settling at the edge of your own.",
+      "goals": [{"type": "regions", "amount": 8}],
+      "effects": [{"type": "resource", "target": "solarsim:credits", "amount": 60}]
+    },
+    {
+      "id": "strength",
+      "text": "Strong borders are quiet ones. Build Barracks.",
+      "goals": [{"type": "building", "target": "dawn_of_ages:barracks", "amount": 1}],
+      "effects": [{"type": "country_attitude", "amount": 6}]
+    },
+    {
+      "id": "roads",
+      "text": "Pave your roads, so that help arrives in time.",
+      "goals": [{"type": "tech", "target": "dawn_of_ages:paved_roads"}],
+      "effects": [{"type": "stability", "amount": 5}, {"type": "resource", "target": "solarsim:credits", "amount": 60}]
+    }
+  ]
+}

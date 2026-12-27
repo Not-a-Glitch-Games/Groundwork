@@ -1,0 +1,25 @@
+{
+  "id": "dawn_of_ages:red_metal",
+  "title": "The Red Metal",
+  "start": {"conditions": [{"type": "age", "target": "dawn_of_ages:copper"}]},
+  "stages": [
+    {
+      "id": "smelt",
+      "text": "A potter has found drops of metal in the ashes of a kiln. Find out how they got there.",
+      "goals": [{"type": "tech", "target": "dawn_of_ages:copper_smelting"}],
+      "effects": [{"type": "resource", "target": "solarsim:structurals", "amount": 30}]
+    },
+    {
+      "id": "smithy",
+      "text": "Build a Smithy, so that the metal becomes something.",
+      "goals": [{"type": "building", "target": "dawn_of_ages:smithy", "amount": 1}],
+      "effects": [{"type": "resource", "target": "solarsim:credits", "amount": 25}]
+    },
+    {
+      "id": "trade",
+      "text": "Your neighbors have seen your tools and want some. Build a Market.",
+      "goals": [{"type": "building", "target": "dawn_of_ages:market", "amount": 1}],
+      "effects": [{"type": "resource", "target": "solarsim:credits", "amount": 40}, {"type": "stability", "amount": 4}]
+    }
+  ]
+}

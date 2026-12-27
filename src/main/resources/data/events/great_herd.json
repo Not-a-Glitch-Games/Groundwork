@@ -1,0 +1,25 @@
+{
+  "id": "dawn_of_ages:great_herd",
+  "title": "The Great Herd",
+  "body": "A herd is crossing your valley. It takes a whole day to pass.",
+  "spawn": {
+    "on": "day",
+    "chance": 0.007,
+    "repeatEvery": 700,
+    "conditions": [{"type": "age", "target": "dawn_of_ages:stone"}, {"type": "tech", "target": "dawn_of_ages:throwing_spears"}]
+  },
+  "choices": [
+    {
+      "id": "hunt_all_you_can",
+      "label": "Hunt all you can",
+      "outcomeText": "There is meat for a season, and the valley is quiet afterwards.",
+      "effects": [{"type": "resource", "target": "solarsim:food", "amount": 35}]
+    },
+    {
+      "id": "take_only_what_you_need",
+      "label": "Take only what you need",
+      "outcomeText": "The herd comes back the next year, and the next.",
+      "effects": [{"type": "resource", "target": "solarsim:food", "amount": 15}, {"type": "stability", "amount": 3}]
+    }
+  ]
+}

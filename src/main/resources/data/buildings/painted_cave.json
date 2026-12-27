@@ -1,0 +1,18 @@
+{
+  "id": "dawn_of_ages:painted_cave",
+  "name": "Painted Cave",
+  "description": "Where the stories are kept.",
+  "costs": {"solarsim:structurals": 16},
+  "requiredTech": "dawn_of_ages:cave_painting",
+  "maxLevel": 1,
+  "map": {
+    "ground": ["home"],
+    "shape": "dome",
+    "workers": 1,
+    "size": 0.9,
+    "limit": 2,
+    "lastAge": "dawn_of_ages:iron",
+    "age": "dawn_of_ages:stone",
+    "home": {"knowledge": 0.1, "stability": 2}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:calculus",
+  "name": "Calculus",
+  "description": "The math of moving things opens the sky to prediction.",
+  "age": "dawn_of_ages:early_modern",
+  "scienceCost": 44900,
+  "prerequisites": ["dawn_of_ages:scientific_method"],
+  "home": {"knowledge": 0.25, "materials": 0.1}
+}

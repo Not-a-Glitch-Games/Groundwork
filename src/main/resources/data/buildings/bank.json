@@ -1,0 +1,16 @@
+{
+  "id": "dawn_of_ages:bank",
+  "name": "Central Bank",
+  "description": "Marble halls trade promises across entire oceans.",
+  "costs": {"solarsim:structurals": 8000, "solarsim:credits": 8400},
+  "requiredTech": "dawn_of_ages:banking",
+  "maxLevel": 3,
+  "map": {
+    "ground": ["home"],
+    "shape": "palace",
+    "workers": 2,
+    "limit": 3,
+    "age": "dawn_of_ages:early_modern",
+    "home": {"wealth": 2.6, "stability": 3}
+  }
+}

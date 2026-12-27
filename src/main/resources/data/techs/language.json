@@ -1,0 +1,8 @@
+{
+  "id": "dawn_of_ages:language",
+  "name": "Language",
+  "description": "What one of us learns, all of us can know.",
+  "age": "dawn_of_ages:stone",
+  "scienceCost": 25,
+  "home": {"knowledge": 0.15}
+}

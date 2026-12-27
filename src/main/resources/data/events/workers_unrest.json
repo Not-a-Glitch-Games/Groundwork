@@ -1,0 +1,35 @@
+{
+  "id": "dawn_of_ages:workers_unrest",
+  "title": "Strikes in the Works",
+  "body": "Ten thousand workers march past the palace asking for shorter days and real votes.",
+  "spawn": {
+    "on": "day",
+    "chance": 0.0055,
+    "repeatEvery": 900,
+    "conditions": [{"type": "age", "target": "dawn_of_ages:modern"}, {"type": "tech", "target": "dawn_of_ages:factory_system"}]
+  },
+  "choices": [
+    {
+      "id": "reform_the_laws",
+      "label": "Reform the laws",
+      "outcomeText": "Coal dust stays; fury eases.",
+      "effects": [
+        {"type": "stability", "amount": 8},
+        {"type": "resource", "target": "solarsim:credits", "amount": -200},
+        {"type": "health", "amount": 4}
+      ]
+    },
+    {
+      "id": "call_out_the_troops",
+      "label": "Call out the troops",
+      "outcomeText": "The streets clear, for now.",
+      "effects": [{"type": "stability", "amount": -14}, {"type": "people", "amount": -0.02}]
+    },
+    {
+      "id": "let_the_revolution_come",
+      "label": "Let the revolution come",
+      "outcomeText": "Banners rise over the square.",
+      "effects": [{"type": "revolution"}]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:granary",
+  "name": "Granary",
+  "description": "A full granary is worth more than a full treasury.",
+  "costs": {"solarsim:structurals": 70},
+  "requiredTech": "dawn_of_ages:irrigation",
+  "maxLevel": 3,
+  "map": {"ground": ["home"], "shape": "hut", "limit": 6, "age": "dawn_of_ages:copper", "home": {"food": 0.25, "growth": 0.03}}
+}

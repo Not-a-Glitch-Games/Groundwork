@@ -1,0 +1,18 @@
+{
+  "id": "dawn_of_ages:spaceport",
+  "name": "Launch Pad",
+  "description": "A tower of steel aimed straight out of the sky. Cheaper launches in the space ages.",
+  "costs": {"solarsim:structurals": 38500, "solarsim:credits": 33000},
+  "requiredTech": "dawn_of_ages:rocketry",
+  "maxLevel": 1,
+  "map": {
+    "ground": ["home"],
+    "shape": "obelisk",
+    "size": 2.8,
+    "group": "space_program",
+    "limit": 1,
+    "age": "dawn_of_ages:modern",
+    "home": {"knowledge": 4.5, "stability": 10, "defense": 20},
+    "legacy": {"LAUNCH_FUEL_COST_MULT": 0.96}
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "dawn_of_ages:long_winter_stone",
+  "title": "The Long Winter",
+  "body": "The snow came early and will not go. The stores are running low.",
+  "spawn": {"on": "day", "chance": 0.004, "repeatEvery": 900, "conditions": [{"type": "age", "target": "dawn_of_ages:stone"}]},
+  "choices": [
+    {
+      "id": "share_everything",
+      "label": "Share everything",
+      "outcomeText": "Everyone is hungry, and nobody starves.",
+      "effects": [{"type": "resource", "target": "solarsim:food", "amount": -20}, {"type": "stability", "amount": 4}]
+    },
+    {
+      "id": "hunters_eat_first",
+      "label": "Hunters eat first",
+      "outcomeText": "The hunters come back with meat. Some of the old are gone.",
+      "effects": [
+        {"type": "people", "amount": -0.08},
+        {"type": "resource", "target": "solarsim:food", "amount": 15},
+        {"type": "stability", "amount": -6}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "dawn_of_ages:guild_hall",
+  "name": "Guild Hall",
+  "description": "Workshops, ledgers and a hall where prices are argued fairly.",
+  "costs": {"solarsim:structurals": 3100, "solarsim:credits": 2000},
+  "requiredTech": "dawn_of_ages:guilds",
+  "maxLevel": 3,
+  "map": {
+    "ground": ["home"],
+    "shape": "market",
+    "workers": 2,
+    "limit": 5,
+    "age": "dawn_of_ages:medieval",
+    "home": {"wealth": 0.9, "materials": 0.8, "stability": 1}
+  }
+}

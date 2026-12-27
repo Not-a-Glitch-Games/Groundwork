@@ -1,0 +1,25 @@
+{
+  "id": "dawn_of_ages:cathedral_feast",
+  "title": "Festival of the Spire",
+  "body": "Pilgrims crowd every road to see the colored glass shine at noon.",
+  "spawn": {
+    "on": "day",
+    "chance": 0.004,
+    "repeatEvery": 0,
+    "conditions": [{"type": "age", "target": "dawn_of_ages:medieval"}, {"type": "building", "target": "dawn_of_ages:grand_cathedral"}]
+  },
+  "choices": [
+    {
+      "id": "welcome_them_all",
+      "label": "Welcome them all",
+      "outcomeText": "Inns overflow and everyone leaves singing.",
+      "effects": [{"type": "resource", "target": "solarsim:credits", "amount": 180}, {"type": "stability", "amount": 8}]
+    },
+    {
+      "id": "keep_order_first",
+      "label": "Keep order first",
+      "outcomeText": "Quiet, clean and a little dull.",
+      "effects": [{"type": "stability", "amount": 4}, {"type": "health", "amount": 3}]
+    }
+  ]
+}

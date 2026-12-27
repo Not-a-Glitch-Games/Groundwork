@@ -1,0 +1,8 @@
+{
+  "id": "dawn_of_ages:printing_press",
+  "name": "Printing Press",
+  "description": "Moveable type turns one book into a thousand overnight.",
+  "age": "dawn_of_ages:early_modern",
+  "scienceCost": 26900,
+  "home": {"knowledge": 0.25, "stability": -2}
+}

@@ -1,0 +1,17 @@
+{
+  "id": "dawn_of_ages:temple",
+  "name": "Temple",
+  "description": "Cool stone and the smell of incense.",
+  "costs": {"solarsim:structurals": 1700, "solarsim:credits": 840},
+  "requiredTech": "dawn_of_ages:organized_faith",
+  "maxLevel": 3,
+  "map": {
+    "ground": ["home"],
+    "shape": "temple",
+    "workers": 1,
+    "size": 1.4,
+    "limit": 5,
+    "age": "dawn_of_ages:ancient",
+    "home": {"stability": 2, "wealth": 0.2}
+  }
+}

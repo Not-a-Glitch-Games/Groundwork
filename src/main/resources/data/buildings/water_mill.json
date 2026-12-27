@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:water_mill",
+  "name": "Water Mill",
+  "description": "It never asks for a day off.",
+  "costs": {"solarsim:structurals": 1550, "solarsim:credits": 560},
+  "requiredTech": "dawn_of_ages:water_mills",
+  "maxLevel": 3,
+  "map": {"ground": ["home"], "shape": "mill", "workers": 1, "limit": 6, "age": "dawn_of_ages:ancient", "home": {"food": 0.7, "materials": 0.6}}
+}

@@ -1,0 +1,11 @@
+{
+  "id": "dawn_of_ages:feudal_realm",
+  "group": "government",
+  "name": "Feudal Realm",
+  "description": "Land traded for loyalty keeps borders stiff when crowns are weak.",
+  "age": "dawn_of_ages:medieval",
+  "lastAge": "dawn_of_ages:early_modern",
+  "requires": "dawn_of_ages:feudal_law",
+  "home": {"defense": 25, "stability": 5, "materials": 0.08},
+  "legacy": {"COMBAT_DEFENSE_MULT": 1.02}
+}

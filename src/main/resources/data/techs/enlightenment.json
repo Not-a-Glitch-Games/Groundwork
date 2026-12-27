@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:enlightenment",
+  "name": "Enlightenment",
+  "description": "Reason asks why kings rule, and expects a real answer.",
+  "age": "dawn_of_ages:early_modern",
+  "scienceCost": 49600,
+  "prerequisites": ["dawn_of_ages:scientific_method"],
+  "home": {"knowledge": 0.2, "stability": 4, "wealth": 0.1}
+}

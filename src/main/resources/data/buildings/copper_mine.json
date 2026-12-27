@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:copper_mine",
+  "name": "Copper Mine",
+  "description": "Tunnels follow the green veins into the hill.",
+  "costs": {"solarsim:structurals": 70},
+  "requiredTech": "dawn_of_ages:copper_smelting",
+  "maxLevel": 3,
+  "map": {"ground": ["home"], "shape": "mine", "workers": 2, "needs": "copper", "age": "dawn_of_ages:copper", "home": {"materials": 0.55}}
+}

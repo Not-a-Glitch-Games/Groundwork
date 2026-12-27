@@ -1,0 +1,34 @@
+{
+  "id": "dawn_of_ages:first_steps",
+  "title": "First Steps",
+  "start": {"conditions": [{"type": "age", "target": "dawn_of_ages:stone"}]},
+  "stages": [
+    {
+      "id": "tools",
+      "text": "Your people have a place to live. Choose something to learn on the Knowledge page: stone tools are a good start.",
+      "goals": [{"type": "tech", "target": "dawn_of_ages:stone_tools"}],
+      "effects": [{"type": "resource", "target": "solarsim:structurals", "amount": 12}]
+    },
+    {
+      "id": "food",
+      "text": "Now make sure that they eat. Build a Gathering Ground, or a Hunting Ground where there is game.",
+      "goals": [{"type": "people", "amount": 6}],
+      "effects": [{"type": "resource", "target": "solarsim:food", "amount": 25}]
+    },
+    {
+      "id": "fire",
+      "text": "With enough to eat, there is time to think. Learn to keep a fire, and to talk about it.",
+      "goals": [{"type": "tech", "target": "dawn_of_ages:fire"}, {"type": "tech", "target": "dawn_of_ages:language"}],
+      "effects": [{"type": "resource", "target": "solarsim:science", "amount": 10}]
+    },
+    {
+      "id": "farms",
+      "text": "Learn Farming, and lay out your first Fields. Fertile ground gives half as much again.",
+      "goals": [{"type": "building", "target": "dawn_of_ages:fields", "amount": 1}],
+      "effects": [
+        {"type": "stability", "amount": 5},
+        {"type": "message", "text": "The first harvest is in. Your people will not have to follow the herds again."}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "dawn_of_ages:strange_mushrooms",
+  "title": "Strange Mushrooms",
+  "body": "The children have found a ring of red mushrooms and want to know if they are food.",
+  "spawn": {"on": "day", "chance": 0.006, "repeatEvery": 0, "conditions": [{"type": "age", "target": "dawn_of_ages:stone"}]},
+  "choices": [
+    {
+      "id": "nobody_eats_them",
+      "label": "Nobody eats them",
+      "outcomeText": "A disappointed silence, and no funerals.",
+      "effects": [{"type": "stability", "amount": 1}]
+    },
+    {
+      "id": "the_oldest_tries_one",
+      "label": "The oldest tries one",
+      "outcomeText": "They see the sky open, and talk about it for years.",
+      "effects": [{"type": "resource", "target": "solarsim:science", "amount": 10}, {"type": "people", "amount": -0.03}]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "dawn_of_ages:aqueduct",
+  "name": "Aqueduct",
+  "description": "Arches as far as you can see.",
+  "costs": {"solarsim:structurals": 2100, "solarsim:credits": 700},
+  "requiredTech": "dawn_of_ages:aqueducts",
+  "maxLevel": 2,
+  "map": {
+    "ground": ["home"],
+    "shape": "wall",
+    "size": 1.6,
+    "limit": 4,
+    "age": "dawn_of_ages:ancient",
+    "home": {"health": 6, "housing": 8, "food": 0.2, "wealth": -0.3}
+  }
+}

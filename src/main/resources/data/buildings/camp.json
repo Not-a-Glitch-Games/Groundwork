@@ -1,0 +1,8 @@
+{
+  "id": "dawn_of_ages:camp",
+  "name": "Settlement",
+  "description": "Your people live here. It holds the land around it and grows as they do.",
+  "costs": {"solarsim:structurals": 16},
+  "maxLevel": 5,
+  "map": {"settlement": true, "ground": ["home"], "spacing": 7, "size": 1, "age": "dawn_of_ages:stone"}
+}

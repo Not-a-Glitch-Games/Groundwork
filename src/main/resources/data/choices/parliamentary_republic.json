@@ -1,0 +1,10 @@
+{
+  "id": "dawn_of_ages:parliamentary_republic",
+  "group": "government",
+  "name": "Parliamentary Republic",
+  "description": "Debate is slow, noisy, and rarely breaks into civil war.",
+  "age": "dawn_of_ages:modern",
+  "requires": "dawn_of_ages:mass_press",
+  "home": {"stability": 9, "wealth": 0.15, "knowledge": 0.12},
+  "legacy": {"SCIENCE_RATE_MULT": 1.02}
+}

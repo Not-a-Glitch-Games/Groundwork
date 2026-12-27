@@ -1,0 +1,111 @@
+{
+  "id": "dawn_of_ages:history",
+  "name": "Dawn of Ages",
+  "layout": "timeline",
+  "parts": [
+    {
+      "name": "Stone Age",
+      "age": "dawn_of_ages:stone",
+      "top": "#4A3324",
+      "bottom": "#241710",
+      "pattern": "cave",
+      "ink": "#60E8B080",
+      "shape": "circle",
+      "fill": "#8A5A38",
+      "edge": "#E0A060",
+      "line": "curved",
+      "lineColor": "#C09070"
+    },
+    {
+      "name": "Copper Age",
+      "age": "dawn_of_ages:copper",
+      "top": "#6A3A26",
+      "bottom": "#331A12",
+      "pattern": "clay",
+      "ink": "#50FFC8A0",
+      "shape": "tablet",
+      "fill": "#A85A38",
+      "edge": "#F0A070",
+      "line": "stepped",
+      "lineColor": "#E0A080"
+    },
+    {
+      "name": "Bronze Age",
+      "age": "dawn_of_ages:bronze",
+      "top": "#5A4418",
+      "bottom": "#2A1E0A",
+      "pattern": "bronze",
+      "ink": "#58FFE0A0",
+      "shape": "shield",
+      "fill": "#A07830",
+      "edge": "#F0C870",
+      "line": "straight",
+      "lineColor": "#E0C080"
+    },
+    {
+      "name": "Iron Age",
+      "age": "dawn_of_ages:iron",
+      "top": "#2E3748",
+      "bottom": "#161B26",
+      "pattern": "grid",
+      "ink": "#40C8D8F0",
+      "shape": "hexagon",
+      "fill": "#566880",
+      "edge": "#B8CCE8",
+      "line": "straight",
+      "lineColor": "#A8B8D0"
+    },
+    {
+      "name": "Ancient World",
+      "age": "dawn_of_ages:ancient",
+      "top": "#6A5A34",
+      "bottom": "#322A16",
+      "pattern": "papyrus",
+      "ink": "#58FFF0C0",
+      "shape": "arch",
+      "fill": "#A08A50",
+      "edge": "#F8E4A8",
+      "line": "curved",
+      "lineColor": "#E8D8A8"
+    },
+    {
+      "name": "Medieval Age",
+      "age": "dawn_of_ages:medieval",
+      "top": "#3E2E4A",
+      "bottom": "#1B1422",
+      "pattern": "manuscript",
+      "ink": "#4CE8C8FF",
+      "shape": "shield",
+      "fill": "#7A5894",
+      "edge": "#E8D0FF",
+      "line": "curved",
+      "lineColor": "#D0B0F0"
+    },
+    {
+      "name": "Early Modern",
+      "age": "dawn_of_ages:early_modern",
+      "top": "#233F52",
+      "bottom": "#101E28",
+      "pattern": "engraving",
+      "ink": "#46B8E8FF",
+      "shape": "square",
+      "fill": "#3D6E8A",
+      "edge": "#A8E0FF",
+      "line": "stepped",
+      "lineColor": "#88CCF0"
+    },
+    {
+      "name": "Modern Age",
+      "age": "dawn_of_ages:modern",
+      "top": "#163458",
+      "bottom": "#0A182B",
+      "pattern": "blueprint",
+      "ink": "#4C8CCEFF",
+      "shape": "gear",
+      "fill": "#2F659E",
+      "edge": "#88D0FF",
+      "line": "straight",
+      "lineColor": "#70C0FF"
+    }
+  ]
+}

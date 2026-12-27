@@ -1,0 +1,24 @@
+{
+  "id": "dawn_of_ages:flood_copper",
+  "title": "The River Rises",
+  "body": "It has rained for a week. The river stands at the lowest houses.",
+  "spawn": {"on": "day", "chance": 0.005, "repeatEvery": 900, "conditions": [{"type": "age", "target": "dawn_of_ages:copper"}]},
+  "choices": [
+    {
+      "id": "move_the_grain_first",
+      "label": "Move the grain first",
+      "outcomeText": "The grain is dry, and so are most of the beds.",
+      "effects": [{"type": "resource", "target": "solarsim:structurals", "amount": -15}]
+    },
+    {
+      "id": "pray_and_wait",
+      "label": "Pray and wait",
+      "outcomeText": "The water takes the lower granary, and leaves black, rich mud.",
+      "effects": [
+        {"type": "resource", "target": "solarsim:food", "amount": -30},
+        {"type": "stability", "amount": -3},
+        {"type": "resource", "target": "solarsim:science", "amount": 6}
+      ]
+    }
+  ]
+}

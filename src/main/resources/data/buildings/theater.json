@@ -1,0 +1,17 @@
+{
+  "id": "dawn_of_ages:theater",
+  "name": "Theater",
+  "description": "A whisper on the stage reaches the last row.",
+  "costs": {"solarsim:structurals": 1700, "solarsim:credits": 840},
+  "requiredTech": "dawn_of_ages:theatre",
+  "maxLevel": 2,
+  "map": {
+    "ground": ["home"],
+    "shape": "steps",
+    "workers": 1,
+    "size": 1.2,
+    "limit": 3,
+    "age": "dawn_of_ages:ancient",
+    "home": {"stability": 2, "wealth": 0.35}
+  }
+}

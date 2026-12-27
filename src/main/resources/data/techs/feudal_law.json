@@ -1,0 +1,8 @@
+{
+  "id": "dawn_of_ages:feudal_law",
+  "name": "Feudal Law",
+  "description": "Oaths, land and duty keep a fragmented realm standing.",
+  "age": "dawn_of_ages:medieval",
+  "scienceCost": 6600,
+  "home": {"stability": 3, "defense": 18}
+}

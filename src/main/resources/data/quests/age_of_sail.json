@@ -1,0 +1,29 @@
+{
+  "id": "dawn_of_ages:age_of_sail",
+  "title": "Print and Sail",
+  "start": {"conditions": [{"type": "age", "target": "dawn_of_ages:early_modern"}]},
+  "stages": [
+    {
+      "id": "press",
+      "text": "Spread ideas faster than horses can carry them. Invent the Printing Press.",
+      "goals": [{"type": "tech", "target": "dawn_of_ages:printing_press"}],
+      "effects": [{"type": "resource", "target": "solarsim:science", "amount": 220}]
+    },
+    {
+      "id": "bank",
+      "text": "Fund global fleets with a Central Bank.",
+      "goals": [{"type": "building", "target": "dawn_of_ages:bank", "amount": 1}],
+      "effects": [{"type": "resource", "target": "solarsim:credits", "amount": 300}]
+    },
+    {
+      "id": "reason",
+      "text": "Welcome the Enlightenment to every council hall.",
+      "goals": [{"type": "tech", "target": "dawn_of_ages:enlightenment"}],
+      "effects": [
+        {"type": "stability", "amount": 8},
+        {"type": "resource", "target": "solarsim:science", "amount": 280},
+        {"type": "message", "text": "Old maps are torn up. New oceans belong to anyone bold enough to cross them."}
+      ]
+    }
+  ]
+}

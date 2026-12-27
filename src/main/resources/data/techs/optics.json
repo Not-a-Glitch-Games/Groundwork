@@ -1,0 +1,8 @@
+{
+  "id": "dawn_of_ages:optics",
+  "name": "Optics and Lenses",
+  "description": "Curved glass brings distant sails and tiny worlds into focus.",
+  "age": "dawn_of_ages:early_modern",
+  "scienceCost": 28600,
+  "home": {"knowledge": 0.18, "defense": 10}
+}

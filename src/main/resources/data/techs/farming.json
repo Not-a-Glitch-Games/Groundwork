@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:farming",
+  "name": "Farming",
+  "description": "Seeds put into the ground come back as food. Your people can stay in one place.",
+  "age": "dawn_of_ages:stone",
+  "scienceCost": 105,
+  "prerequisites": ["dawn_of_ages:shelters", "dawn_of_ages:healing_herbs"],
+  "home": {"food": 0.2, "growth": 0.1}
+}

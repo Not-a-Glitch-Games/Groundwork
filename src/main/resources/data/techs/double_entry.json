@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:double_entry",
+  "name": "Double-Entry Books",
+  "description": "Every coin written twice makes theft and loss hard to hide.",
+  "age": "dawn_of_ages:medieval",
+  "scienceCost": 11000,
+  "prerequisites": ["dawn_of_ages:guilds", "dawn_of_ages:paper_making"],
+  "home": {"wealth": 0.22, "stability": 2}
+}

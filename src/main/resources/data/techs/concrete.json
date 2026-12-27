@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:concrete",
+  "name": "Concrete",
+  "description": "Stone that can be poured, and that hardens under water.",
+  "age": "dawn_of_ages:ancient",
+  "scienceCost": 3900,
+  "prerequisites": ["dawn_of_ages:aqueducts"],
+  "home": {"materials": 0.15, "housing": 10}
+}

@@ -1,0 +1,18 @@
+{
+  "id": "dawn_of_ages:skyline_tower",
+  "name": "Steel Spire",
+  "description": "A tower taller than any mountain of stone before it. More structurals in the space ages.",
+  "costs": {"solarsim:structurals": 35800, "solarsim:credits": 30800},
+  "requiredTech": "dawn_of_ages:steel_making",
+  "maxLevel": 1,
+  "map": {
+    "ground": ["home"],
+    "shape": "obelisk",
+    "size": 2.6,
+    "group": "modern_wonder",
+    "limit": 1,
+    "age": "dawn_of_ages:modern",
+    "home": {"wealth": 4.2, "materials": 3.5, "stability": 9},
+    "legacy": {"STRUCTURALS_INCOME_MULT": 1.04}
+  }
+}

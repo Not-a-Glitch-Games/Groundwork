@@ -1,0 +1,17 @@
+{
+  "id": "dawn_of_ages:shipyard",
+  "name": "Ocean Shipyard",
+  "description": "Tall timbers bend into hulls built for the open ocean.",
+  "costs": {"solarsim:structurals": 8400, "solarsim:credits": 6600},
+  "requiredTech": "dawn_of_ages:ocean_caravel",
+  "maxLevel": 3,
+  "map": {
+    "ground": ["coast"],
+    "shape": "harbor",
+    "workers": 2,
+    "size": 1.5,
+    "limit": 5,
+    "age": "dawn_of_ages:early_modern",
+    "home": {"wealth": 1.6, "food": 0.8, "defense": 14}
+  }
+}

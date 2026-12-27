@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:city_walls",
+  "name": "City Walls",
+  "description": "Everyone inside sleeps better.",
+  "age": "dawn_of_ages:bronze",
+  "scienceCost": 820,
+  "prerequisites": ["dawn_of_ages:bronze_casting"],
+  "home": {"defense": 20, "stability": 2}
+}

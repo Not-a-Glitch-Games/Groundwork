@@ -1,0 +1,16 @@
+{
+  "id": "dawn_of_ages:gathering_ground",
+  "name": "Gathering Ground",
+  "description": "Berries, roots and eggs, gathered by hand.",
+  "costs": {"solarsim:structurals": 7},
+  "maxLevel": 2,
+  "map": {
+    "ground": ["home"],
+    "shape": "hut",
+    "workers": 1,
+    "size": 0.8,
+    "lastAge": "dawn_of_ages:bronze",
+    "age": "dawn_of_ages:stone",
+    "home": {"food": 0.28}
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "dawn_of_ages:other_tribe",
+  "title": "The Other Tribe",
+  "body": "Strangers stand on the far bank of the river. They hold up a string of shells.",
+  "spawn": {
+    "on": "day",
+    "chance": 0.006,
+    "repeatEvery": 0,
+    "conditions": [{"type": "age", "target": "dawn_of_ages:stone"}, {"type": "tech", "target": "dawn_of_ages:language"}]
+  },
+  "choices": [
+    {
+      "id": "trade_with_them",
+      "label": "Trade with them",
+      "outcomeText": "Shells for flint. They show your people a better way to tie a knot.",
+      "effects": [{"type": "resource", "target": "solarsim:credits", "amount": 6}, {"type": "resource", "target": "solarsim:science", "amount": 8}]
+    },
+    {
+      "id": "ask_them_to_stay",
+      "label": "Ask them to stay",
+      "outcomeText": "Their children are playing with yours before the evening.",
+      "effects": [{"type": "people", "amount": 0.15}, {"type": "resource", "target": "solarsim:food", "amount": -10}]
+    },
+    {
+      "id": "show_them_your_spears",
+      "label": "Show them your spears",
+      "outcomeText": "They leave the shells behind.",
+      "effects": [{"type": "resource", "target": "solarsim:credits", "amount": 4}, {"type": "stability", "amount": -3}]
+    }
+  ]
+}

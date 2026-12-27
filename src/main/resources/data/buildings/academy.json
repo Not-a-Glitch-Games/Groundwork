@@ -1,0 +1,16 @@
+{
+  "id": "dawn_of_ages:academy",
+  "name": "Academy",
+  "description": "People walk up and down here, disagreeing.",
+  "costs": {"solarsim:structurals": 1550, "solarsim:credits": 980},
+  "requiredTech": "dawn_of_ages:philosophy",
+  "maxLevel": 3,
+  "map": {
+    "ground": ["home"],
+    "shape": "school",
+    "workers": 2,
+    "limit": 4,
+    "age": "dawn_of_ages:ancient",
+    "home": {"knowledge": 0.6, "wealth": -0.35}
+  }
+}

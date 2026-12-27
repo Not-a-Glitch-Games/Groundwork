@@ -1,0 +1,18 @@
+{
+  "id": "dawn_of_ages:grand_cathedral",
+  "name": "Grand Cathedral",
+  "description": "Colored glass turns daylight into story. Steadier growth in the space ages.",
+  "costs": {"solarsim:structurals": 9200, "solarsim:credits": 5700},
+  "requiredTech": "dawn_of_ages:stone_castles",
+  "maxLevel": 1,
+  "map": {
+    "ground": ["home"],
+    "shape": "temple",
+    "size": 2.8,
+    "group": "medieval_wonder",
+    "limit": 1,
+    "age": "dawn_of_ages:medieval",
+    "home": {"stability": 12, "health": 5, "wealth": 0.8},
+    "legacy": {"POPULATION_GROWTH_MULT": 1.03}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:cave_painting",
+  "name": "Cave Painting",
+  "description": "Hands, herds and hunters on the wall: the first stories that outlive their teller.",
+  "age": "dawn_of_ages:stone",
+  "scienceCost": 55,
+  "prerequisites": ["dawn_of_ages:fire", "dawn_of_ages:language"],
+  "home": {"knowledge": 0.1, "stability": 2}
+}

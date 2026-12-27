@@ -1,0 +1,16 @@
+{
+  "id": "dawn_of_ages:stone",
+  "name": "Stone Age",
+  "description": "A few families with fire and sharp stones. Find a good place, learn from it, and grow your first food.",
+  "from": -50000,
+  "to": -6000,
+  "minutes": 35,
+  "sky": "#2A1C14",
+  "accent": "#E0A060",
+  "goals": [
+    {"type": "tech", "target": "dawn_of_ages:farming"},
+    {"type": "tech", "target": "dawn_of_ages:ancestor_rites"},
+    {"type": "building", "target": "dawn_of_ages:fields", "amount": 1},
+    {"type": "people", "amount": 14}
+  ]
+}

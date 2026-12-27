@@ -1,0 +1,10 @@
+{
+  "id": "dawn_of_ages:humanism",
+  "group": "belief",
+  "name": "Humanism",
+  "description": "Study the world as it is, and make room for curiosity.",
+  "age": "dawn_of_ages:early_modern",
+  "requires": "dawn_of_ages:printing_press",
+  "home": {"knowledge": 0.14, "health": 5, "stability": 5},
+  "legacy": {"SCIENCE_RATE_MULT": 1.02}
+}

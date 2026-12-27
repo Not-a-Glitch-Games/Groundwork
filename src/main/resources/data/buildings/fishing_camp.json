@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:fishing_camp",
+  "name": "Fishing Camp",
+  "description": "Nets and boats at the water's edge.",
+  "costs": {"solarsim:structurals": 11},
+  "requiredTech": "dawn_of_ages:dugout_boats",
+  "maxLevel": 3,
+  "map": {"ground": ["coast"], "shape": "harbor", "workers": 1, "size": 0.9, "age": "dawn_of_ages:stone", "home": {"food": 0.42, "wealth": 0.03}}
+}

@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:mechanical_clock",
+  "name": "Mechanical Clock",
+  "description": "The bell rings the hour for everyone at once.",
+  "age": "dawn_of_ages:medieval",
+  "scienceCost": 12300,
+  "prerequisites": ["dawn_of_ages:universities", "dawn_of_ages:windmill"],
+  "home": {"materials": 0.12, "knowledge": 0.15, "wealth": 0.08}
+}

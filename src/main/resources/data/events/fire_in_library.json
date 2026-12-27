@@ -1,0 +1,25 @@
+{
+  "id": "dawn_of_ages:fire_in_library",
+  "title": "Smoke over the Library",
+  "body": "A lamp has fallen over in the reading room.",
+  "spawn": {
+    "on": "day",
+    "chance": 0.004,
+    "repeatEvery": 0,
+    "conditions": [{"type": "age", "target": "dawn_of_ages:ancient"}, {"type": "building", "target": "dawn_of_ages:great_library"}]
+  },
+  "choices": [
+    {
+      "id": "save_the_books",
+      "label": "Save the books",
+      "outcomeText": "Hands are burnt. The books are not.",
+      "effects": [{"type": "people", "amount": -0.02}, {"type": "resource", "target": "solarsim:science", "amount": 120}]
+    },
+    {
+      "id": "save_the_people",
+      "label": "Save the people",
+      "outcomeText": "Everyone gets out. Ten thousand scrolls do not.",
+      "effects": [{"type": "resource", "target": "solarsim:science", "amount": -150}, {"type": "stability", "amount": 5}]
+    }
+  ]
+}

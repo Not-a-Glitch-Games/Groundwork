@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:road_station",
+  "name": "Road Station",
+  "description": "Fresh horses, hot soup and the latest rumors.",
+  "costs": {"solarsim:structurals": 540, "solarsim:credits": 180},
+  "requiredTech": "dawn_of_ages:paved_roads",
+  "maxLevel": 2,
+  "map": {"ground": ["home"], "shape": "house", "workers": 1, "limit": 6, "age": "dawn_of_ages:iron", "home": {"wealth": 0.2, "defense": 4}}
+}

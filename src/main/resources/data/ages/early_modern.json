@@ -1,0 +1,19 @@
+{
+  "id": "dawn_of_ages:early_modern",
+  "name": "Early Modern Age",
+  "description": "Presses roar, sails cross oceans, and old certainties are put to the test.",
+  "from": 1450,
+  "to": 1760,
+  "minutes": 35,
+  "sky": "#1E2E3A",
+  "accent": "#98D4F0",
+  "goals": [
+    {"type": "tech", "target": "dawn_of_ages:printing_press"},
+    {"type": "tech", "target": "dawn_of_ages:banking"},
+    {"type": "tech", "target": "dawn_of_ages:scientific_method"},
+    {"type": "tech", "target": "dawn_of_ages:enlightenment"},
+    {"type": "building", "target": "dawn_of_ages:printing_house", "amount": 1},
+    {"type": "building", "target": "dawn_of_ages:bank", "amount": 1},
+    {"type": "people", "amount": 210}
+  ]
+}

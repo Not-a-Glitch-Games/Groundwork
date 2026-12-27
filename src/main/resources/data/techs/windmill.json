@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:windmill",
+  "name": "Windmills",
+  "description": "Sails turn on high ground where no river runs.",
+  "age": "dawn_of_ages:medieval",
+  "scienceCost": 8200,
+  "prerequisites": ["dawn_of_ages:crop_rotation"],
+  "home": {"food": 0.15, "materials": 0.1}
+}

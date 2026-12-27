@@ -1,0 +1,25 @@
+{
+  "id": "dawn_of_ages:wandering_bard",
+  "title": "A Wandering Bard",
+  "body": "A blind poet offers to sing the story of your people. All of it. It will take nine evenings.",
+  "spawn": {
+    "on": "day",
+    "chance": 0.006,
+    "repeatEvery": 0,
+    "conditions": [{"type": "age", "target": "dawn_of_ages:iron"}, {"type": "tech", "target": "dawn_of_ages:epic_poetry"}]
+  },
+  "choices": [
+    {
+      "id": "all_nine_evenings",
+      "label": "All nine evenings",
+      "outcomeText": "On the last one, even the guards are crying.",
+      "effects": [{"type": "stability", "amount": 8}, {"type": "resource", "target": "solarsim:credits", "amount": -20}]
+    },
+    {
+      "id": "just_the_battles",
+      "label": "Just the battles",
+      "outcomeText": "It is over by the second evening, and very loud.",
+      "effects": [{"type": "stability", "amount": 3}, {"type": "country_attitude", "amount": -3}]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "dawn_of_ages:organized_faith",
+  "name": "Organized Faith",
+  "description": "Priests, feasts and temples: the same prayer in every town.",
+  "age": "dawn_of_ages:ancient",
+  "scienceCost": 3050,
+  "home": {"stability": 4}
+}

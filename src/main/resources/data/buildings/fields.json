@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:fields",
+  "name": "Fields",
+  "description": "Food for many from the work of a few. Best on fertile ground.",
+  "costs": {"solarsim:structurals": 14},
+  "requiredTech": "dawn_of_ages:farming",
+  "maxLevel": 4,
+  "map": {"ground": ["home"], "shape": "field", "workers": 1, "size": 1.2, "age": "dawn_of_ages:stone", "home": {"food": 0.55}}
+}

@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:great_libraries",
+  "name": "Great Libraries",
+  "description": "Every ship in the harbor lends its books to be copied.",
+  "age": "dawn_of_ages:ancient",
+  "scienceCost": 4700,
+  "prerequisites": ["dawn_of_ages:geometry", "dawn_of_ages:medicine_schools"],
+  "home": {"knowledge": 0.25}
+}

@@ -1,0 +1,10 @@
+{
+  "id": "dawn_of_ages:constitutional_monarchy",
+  "group": "government",
+  "name": "Constitutional Monarchy",
+  "description": "A crown checked by law keeps both merchants and crowds calm.",
+  "age": "dawn_of_ages:early_modern",
+  "requires": "dawn_of_ages:enlightenment",
+  "home": {"stability": 8, "wealth": 0.12, "knowledge": 0.08},
+  "legacy": {"CREDITS_INCOME_MULT": 1.02}
+}

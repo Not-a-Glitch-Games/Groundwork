@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:shield_wall",
+  "name": "Shield Wall",
+  "description": "No one is braver than when a neighbor covers their side.",
+  "age": "dawn_of_ages:iron",
+  "scienceCost": 2550,
+  "prerequisites": ["dawn_of_ages:iron_smelting"],
+  "home": {"defense": 25}
+}

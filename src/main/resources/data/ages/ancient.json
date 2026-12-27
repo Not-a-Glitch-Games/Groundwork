@@ -1,0 +1,19 @@
+{
+  "id": "dawn_of_ages:ancient",
+  "name": "Ancient World",
+  "description": "Philosophers, legions and marble. Build something that will still stand when your people reach the stars.",
+  "from": -500,
+  "to": 500,
+  "minutes": 35,
+  "sky": "#33290F",
+  "accent": "#F0D890",
+  "goals": [
+    {"type": "tech", "target": "dawn_of_ages:civic_law"},
+    {"type": "tech", "target": "dawn_of_ages:concrete"},
+    {"type": "tech", "target": "dawn_of_ages:great_libraries"},
+    {"type": "building", "target": "dawn_of_ages:pyramid", "amount": 1},
+    {"type": "building", "target": "dawn_of_ages:ancient_wonder", "amount": 1},
+    {"type": "choice", "target": "dawn_of_ages:belief"},
+    {"type": "people", "amount": 90}
+  ]
+}

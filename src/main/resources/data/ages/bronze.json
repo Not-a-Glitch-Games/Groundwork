@@ -1,0 +1,18 @@
+{
+  "id": "dawn_of_ages:bronze",
+  "name": "Bronze Age",
+  "description": "Cities, scribes and kings. You are no longer alone: other countries rise on your world.",
+  "from": -3300,
+  "to": -1200,
+  "minutes": 30,
+  "sky": "#33260E",
+  "accent": "#E0B050",
+  "goals": [
+    {"type": "tech", "target": "dawn_of_ages:bronze_casting"},
+    {"type": "tech", "target": "dawn_of_ages:writing"},
+    {"type": "tech", "target": "dawn_of_ages:code_of_laws"},
+    {"type": "building", "target": "dawn_of_ages:scribe_house", "amount": 1},
+    {"type": "choice", "target": "dawn_of_ages:government"},
+    {"type": "people", "amount": 80}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:legions",
+  "name": "Standing Legions",
+  "description": "Soldiers by trade, who also build bridges.",
+  "age": "dawn_of_ages:ancient",
+  "scienceCost": 4050,
+  "prerequisites": ["dawn_of_ages:civic_law"],
+  "home": {"defense": 35}
+}

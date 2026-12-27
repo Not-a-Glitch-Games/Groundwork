@@ -1,0 +1,17 @@
+{
+  "id": "dawn_of_ages:star_fort",
+  "name": "Star Fort",
+  "description": "Angled ramparts hold the coast against cannon fire.",
+  "costs": {"solarsim:structurals": 9100, "solarsim:credits": 6300},
+  "requiredTech": "dawn_of_ages:star_forts",
+  "maxLevel": 2,
+  "map": {
+    "ground": ["home"],
+    "shape": "wall",
+    "workers": 2,
+    "size": 1.6,
+    "limit": 4,
+    "age": "dawn_of_ages:early_modern",
+    "home": {"defense": 70, "stability": 4, "wealth": -0.8}
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:aqueducts",
+  "name": "Aqueducts",
+  "description": "A river on legs, falling a hand's breadth every hundred steps.",
+  "age": "dawn_of_ages:ancient",
+  "scienceCost": 3250,
+  "prerequisites": ["dawn_of_ages:monumental_masonry"],
+  "home": {"health": 8, "housing": 12}
+}

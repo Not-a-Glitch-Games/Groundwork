@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:mathematics",
+  "name": "Mathematics",
+  "description": "To measure a field, a granary or a stair to the sky.",
+  "age": "dawn_of_ages:bronze",
+  "scienceCost": 880,
+  "prerequisites": ["dawn_of_ages:writing"],
+  "home": {"knowledge": 0.15, "materials": 0.05}
+}

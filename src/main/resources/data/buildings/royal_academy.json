@@ -1,0 +1,18 @@
+{
+  "id": "dawn_of_ages:royal_academy",
+  "name": "Royal Academy",
+  "description": "Letters link scholars on every coast. More science in the space ages.",
+  "costs": {"solarsim:structurals": 18200, "solarsim:credits": 14700},
+  "requiredTech": "dawn_of_ages:enlightenment",
+  "maxLevel": 1,
+  "map": {
+    "ground": ["home"],
+    "shape": "school",
+    "size": 2.6,
+    "group": "early_modern_wonder",
+    "limit": 1,
+    "age": "dawn_of_ages:early_modern",
+    "home": {"knowledge": 3.2, "stability": 7},
+    "legacy": {"SCIENCE_RATE_MULT": 1.04}
+  }
+}

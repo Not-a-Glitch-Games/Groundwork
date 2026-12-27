@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:kingship",
+  "name": "Kingship",
+  "description": "Someone has to decide, and they would like it to be them.",
+  "age": "dawn_of_ages:bronze",
+  "scienceCost": 760,
+  "prerequisites": ["dawn_of_ages:writing"],
+  "home": {"stability": 2, "defense": 10}
+}

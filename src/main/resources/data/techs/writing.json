@@ -1,0 +1,8 @@
+{
+  "id": "dawn_of_ages:writing",
+  "name": "Writing",
+  "description": "Marks for sheep, then for words, then for laws and poems.",
+  "age": "dawn_of_ages:bronze",
+  "scienceCost": 660,
+  "home": {"knowledge": 0.25}
+}

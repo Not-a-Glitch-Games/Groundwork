@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:geometry",
+  "name": "Geometry",
+  "description": "With a stick, a well and a shadow, someone measures the whole world.",
+  "age": "dawn_of_ages:ancient",
+  "scienceCost": 4400,
+  "prerequisites": ["dawn_of_ages:philosophy", "dawn_of_ages:monumental_masonry"],
+  "home": {"knowledge": 0.2}
+}

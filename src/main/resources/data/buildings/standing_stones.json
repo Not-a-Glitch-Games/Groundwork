@@ -1,0 +1,17 @@
+{
+  "id": "dawn_of_ages:standing_stones",
+  "name": "Standing Stones",
+  "description": "A ring of stones that greets the midsummer sun.",
+  "costs": {"solarsim:structurals": 30},
+  "requiredTech": "dawn_of_ages:ancestor_rites",
+  "maxLevel": 1,
+  "map": {
+    "ground": ["home"],
+    "shape": "circle",
+    "size": 1.4,
+    "limit": 1,
+    "lastAge": "dawn_of_ages:iron",
+    "age": "dawn_of_ages:stone",
+    "home": {"stability": 3, "knowledge": 0.06}
+  }
+}

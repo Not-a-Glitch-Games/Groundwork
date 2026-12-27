@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:bronze_foundry",
+  "name": "Bronze Foundry",
+  "description": "Copper and tin go in; plows, bells and swords come out.",
+  "costs": {"solarsim:structurals": 330, "solarsim:credits": 90},
+  "requiredTech": "dawn_of_ages:bronze_casting",
+  "maxLevel": 3,
+  "map": {"ground": ["home"], "shape": "smith", "workers": 2, "limit": 5, "age": "dawn_of_ages:bronze", "home": {"materials": 0.75, "defense": 4}}
+}

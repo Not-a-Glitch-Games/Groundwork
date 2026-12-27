@@ -1,0 +1,29 @@
+{
+  "id": "dawn_of_ages:drought_iron",
+  "title": "The Rains Fail",
+  "body": "For the second year, the fields are cracked and the cattle thin.",
+  "spawn": {"on": "day", "chance": 0.004, "repeatEvery": 900, "conditions": [{"type": "age", "target": "dawn_of_ages:iron"}]},
+  "choices": [
+    {
+      "id": "open_the_stores",
+      "label": "Open the stores",
+      "outcomeText": "The line is long, but it moves.",
+      "effects": [{"type": "resource", "target": "solarsim:food", "amount": -70}, {"type": "stability", "amount": 5}]
+    },
+    {
+      "id": "dig_deeper_wells",
+      "label": "Dig deeper wells",
+      "outcomeText": "Hard work, and a little water.",
+      "effects": [
+        {"type": "resource", "target": "solarsim:structurals", "amount": -50},
+        {"type": "resource", "target": "solarsim:food", "amount": -20}
+      ]
+    },
+    {
+      "id": "tax_the_rich_in_grain",
+      "label": "Tax the rich in grain",
+      "outcomeText": "The poor eat. The rich plot.",
+      "effects": [{"type": "resource", "target": "solarsim:food", "amount": 30}, {"type": "stability", "amount": -7}]
+    }
+  ]
+}

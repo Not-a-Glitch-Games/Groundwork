@@ -1,0 +1,10 @@
+{
+  "id": "dawn_of_ages:kingdom",
+  "group": "government",
+  "name": "Kingdom",
+  "description": "One family rules, and pays builders well.",
+  "age": "dawn_of_ages:bronze",
+  "requires": "dawn_of_ages:kingship",
+  "home": {"stability": 5, "materials": 0.1, "defense": 10},
+  "legacy": {"STRUCTURALS_INCOME_MULT": 1.02}
+}

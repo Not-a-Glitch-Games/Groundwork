@@ -1,0 +1,26 @@
+{
+  "id": "dawn_of_ages:iron_from_sky",
+  "title": "A Star Falls",
+  "body": "A burning stone has landed in a field, a day's ride away. It is metal, all the way through.",
+  "spawn": {"on": "day", "chance": 0.006, "repeatEvery": 0, "conditions": [{"type": "age", "target": "dawn_of_ages:iron"}]},
+  "choices": [
+    {
+      "id": "make_a_sword_of_it",
+      "label": "Make a sword of it",
+      "outcomeText": "No one who sees it wants to fight you.",
+      "effects": [{"type": "stability", "amount": 4}, {"type": "country_attitude", "amount": 6}]
+    },
+    {
+      "id": "study_it",
+      "label": "Study it",
+      "outcomeText": "It isn't like any iron from the ground. Where did it come from?",
+      "effects": [{"type": "resource", "target": "solarsim:science", "amount": 90}]
+    },
+    {
+      "id": "sell_it",
+      "label": "Sell it",
+      "outcomeText": "It ends up in a crown.",
+      "effects": [{"type": "resource", "target": "solarsim:credits", "amount": 90}]
+    }
+  ]
+}

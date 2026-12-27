@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:civic_law",
+  "name": "Civic Law",
+  "description": "Rights that are written down belong to more than the strong.",
+  "age": "dawn_of_ages:ancient",
+  "scienceCost": 3400,
+  "prerequisites": ["dawn_of_ages:philosophy"],
+  "home": {"stability": 3, "wealth": 0.1}
+}

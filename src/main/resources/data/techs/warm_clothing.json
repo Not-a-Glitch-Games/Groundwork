@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:warm_clothing",
+  "name": "Warm Clothing",
+  "description": "Sewn hides let your people live where the winters are long.",
+  "age": "dawn_of_ages:stone",
+  "scienceCost": 40,
+  "prerequisites": ["dawn_of_ages:stone_tools", "dawn_of_ages:fire"],
+  "home": {"health": 4, "growth": 0.1}
+}

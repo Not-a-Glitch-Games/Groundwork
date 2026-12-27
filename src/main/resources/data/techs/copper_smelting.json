@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:copper_smelting",
+  "name": "Copper Smelting",
+  "description": "Green stones in a hot enough fire give up a red metal.",
+  "age": "dawn_of_ages:copper",
+  "scienceCost": 145,
+  "prerequisites": ["dawn_of_ages:pottery"],
+  "home": {"materials": 0.15, "defense": 10}
+}

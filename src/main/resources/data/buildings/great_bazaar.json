@@ -1,0 +1,18 @@
+{
+  "id": "dawn_of_ages:great_bazaar",
+  "name": "Grand Bazaar",
+  "description": "Caravans and ships meet under one painted roof. More credits in the space ages.",
+  "costs": {"solarsim:structurals": 8400, "solarsim:credits": 6200},
+  "requiredTech": "dawn_of_ages:double_entry",
+  "maxLevel": 1,
+  "map": {
+    "ground": ["coast"],
+    "shape": "market",
+    "size": 2.6,
+    "group": "medieval_wonder",
+    "limit": 1,
+    "age": "dawn_of_ages:medieval",
+    "home": {"wealth": 3.2, "stability": 6},
+    "legacy": {"CREDITS_INCOME_MULT": 1.03}
+  }
+}

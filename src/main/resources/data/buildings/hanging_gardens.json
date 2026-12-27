@@ -1,0 +1,18 @@
+{
+  "id": "dawn_of_ages:hanging_gardens",
+  "name": "Hanging Gardens",
+  "description": "A green hill where no hill should be. More food in the space ages.",
+  "costs": {"solarsim:structurals": 3900, "solarsim:credits": 1950},
+  "requiredTech": "dawn_of_ages:aqueducts",
+  "maxLevel": 1,
+  "map": {
+    "ground": ["home"],
+    "shape": "steps",
+    "size": 2.4,
+    "group": "ancient_wonder",
+    "limit": 1,
+    "age": "dawn_of_ages:ancient",
+    "home": {"health": 8, "food": 1.2, "stability": 5},
+    "legacy": {"FOOD_INCOME_MULT": 1.05}
+  }
+}

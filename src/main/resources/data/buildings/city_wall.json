@@ -1,0 +1,16 @@
+{
+  "id": "dawn_of_ages:city_wall",
+  "name": "City Wall",
+  "description": "Gates closed at dusk.",
+  "costs": {"solarsim:structurals": 420},
+  "requiredTech": "dawn_of_ages:city_walls",
+  "maxLevel": 3,
+  "map": {
+    "ground": ["home"],
+    "shape": "wall",
+    "size": 1.4,
+    "limit": 8,
+    "age": "dawn_of_ages:bronze",
+    "home": {"defense": 14, "stability": 1, "wealth": -0.06}
+  }
+}

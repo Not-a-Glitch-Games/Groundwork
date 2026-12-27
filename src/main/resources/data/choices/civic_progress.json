@@ -1,0 +1,10 @@
+{
+  "id": "dawn_of_ages:civic_progress",
+  "group": "belief",
+  "name": "Spirit of Progress",
+  "description": "Tomorrow will be faster, brighter and better built than today.",
+  "age": "dawn_of_ages:modern",
+  "requires": "dawn_of_ages:steam_power",
+  "home": {"materials": 0.14, "wealth": 0.1, "knowledge": 0.1, "stability": -2},
+  "legacy": {"CRAFT_SPEED_MULT": 1.02}
+}

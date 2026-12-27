@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:code_of_laws",
+  "name": "Code of Laws",
+  "description": "Carved in stone where everyone can see it, so that nobody can change it at night.",
+  "age": "dawn_of_ages:bronze",
+  "scienceCost": 1050,
+  "prerequisites": ["dawn_of_ages:kingship"],
+  "home": {"stability": 4}
+}

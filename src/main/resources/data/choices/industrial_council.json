@@ -1,0 +1,10 @@
+{
+  "id": "dawn_of_ages:industrial_council",
+  "group": "government",
+  "name": "Industrial Council",
+  "description": "Engineers and factories steer the whole state for output.",
+  "age": "dawn_of_ages:modern",
+  "requires": "dawn_of_ages:factory_system",
+  "home": {"materials": 0.25, "wealth": 0.12, "stability": -6},
+  "legacy": {"STRUCTURALS_INCOME_MULT": 1.03}
+}

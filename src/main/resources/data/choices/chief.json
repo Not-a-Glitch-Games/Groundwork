@@ -1,0 +1,10 @@
+{
+  "id": "dawn_of_ages:chief",
+  "group": "government",
+  "name": "Chief",
+  "description": "The best hunter leads, for as long as the hunting is good.",
+  "age": "dawn_of_ages:stone",
+  "lastAge": "dawn_of_ages:iron",
+  "requires": "dawn_of_ages:throwing_spears",
+  "home": {"defense": 15, "food": 0.05}
+}

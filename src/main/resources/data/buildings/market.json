@@ -1,0 +1,9 @@
+{
+  "id": "dawn_of_ages:market",
+  "name": "Market",
+  "description": "Everything has a price here, and none of them is the first one.",
+  "costs": {"solarsim:structurals": 80, "solarsim:credits": 25},
+  "requiredTech": "dawn_of_ages:barter",
+  "maxLevel": 4,
+  "map": {"ground": ["home"], "shape": "market", "workers": 1, "limit": 8, "age": "dawn_of_ages:copper", "home": {"wealth": 0.15}}
+}

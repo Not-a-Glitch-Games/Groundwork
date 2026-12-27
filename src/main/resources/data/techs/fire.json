@@ -1,0 +1,8 @@
+{
+  "id": "dawn_of_ages:fire",
+  "name": "Fire",
+  "description": "Warmth at night, cooked food, and a circle to sit around.",
+  "age": "dawn_of_ages:stone",
+  "scienceCost": 16,
+  "home": {"food": 0.1, "health": 3}
+}

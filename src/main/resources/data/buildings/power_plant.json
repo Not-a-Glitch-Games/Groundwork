@@ -1,0 +1,16 @@
+{
+  "id": "dawn_of_ages:power_plant",
+  "name": "Power Plant",
+  "description": "Humming dynamos turn the night sky pale with lamps.",
+  "costs": {"solarsim:structurals": 22000, "solarsim:credits": 18700},
+  "requiredTech": "dawn_of_ages:electricity",
+  "maxLevel": 3,
+  "map": {
+    "ground": ["home"],
+    "shape": "factory",
+    "workers": 2,
+    "limit": 4,
+    "age": "dawn_of_ages:modern",
+    "home": {"materials": 2.8, "wealth": 2.2, "housing": 16, "stability": 2}
+  }
+}
