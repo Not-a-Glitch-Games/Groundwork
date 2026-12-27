@@ -20,6 +20,19 @@ solarsim {
     authors.set(listOf("Not a Glitch Studios"))
     alsoBuildJar.set(false)
     description.set("Begin with one tribe on your own planet. Settle, build and rule on its map through the ages of history, survive plagues, wars and revolutions, and then reach for space, where the usual game goes on.")
+    signing {
+        val key = providers.gradleProperty("solarsimSigningKey")
+            .orElse(providers.environmentVariable("SOLARSIM_SIGNING_KEY_FILE"))
+            .orNull?.trim().orEmpty()
+        if (key.isNotEmpty()) {
+            keyFile.set(key)
+            signerLabel.set(
+                providers.gradleProperty("solarsimSignerLabel")
+                    .orElse(providers.environmentVariable("SOLARSIM_SIGNER_LABEL"))
+                    .orElse("Not a Glitch Games")
+            )
+        }
+    }
 }
 
 dependencies {

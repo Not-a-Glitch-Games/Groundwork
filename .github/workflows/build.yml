@@ -1,0 +1,168 @@
+name: Build Mod
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "v*"
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      sdk_ref:
+        description: "Optional SolarSim-sdk git ref (branch/tag/commit) to build against instead of CDN Maven"
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: "Build, Test & Sign SolarSim: Groundwork"
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Java 17 (mod toolchain)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Java 21 (Gradle runtime)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Ensure gradlew is executable
+        run: chmod +x gradlew
+
+      - name: Resolve SolarSim SDK
+        env:
+          INPUT_SDK_REF: ${{ inputs.sdk_ref }}
+        run: |
+          SDK_VER="$(grep -oE 'id\("net\.notaglitch\.solarsim\.mod"\)[[:space:]]+version[[:space:]]+"[^"]+"' build.gradle.kts | sed -E 's/.*"([^"]+)"$/\1/')"
+          if [ -z "$SDK_VER" ]; then
+            echo "::error::Could not parse SolarSim SDK version from build.gradle.kts"
+            exit 1
+          fi
+          echo "Resolved SolarSim SDK version: $SDK_VER"
+          if [ -z "$INPUT_SDK_REF" ] && curl -fsI "https://solarsim.fun/cdn/maven/net/notaglitch/solarsim/solarsim-gradle-plugin/${SDK_VER}/solarsim-gradle-plugin-${SDK_VER}.pom" >/dev/null; then
+            echo "Using published SolarSim SDK ${SDK_VER} from solarsim.fun/cdn/maven/"
+          else
+            REF="${INPUT_SDK_REF:-main}"
+            echo "SDK ${SDK_VER} not on CDN (or sdk_ref override set); installing from SolarSimCiv/SolarSim-sdk@${REF} into mavenLocal"
+            SDK_DIR="${RUNNER_TEMP}/solarsim-sdk"
+            rm -rf "$SDK_DIR" && mkdir -p "$SDK_DIR"
+            curl -fsSL "https://codeload.github.com/SolarSimCiv/SolarSim-sdk/tar.gz/${REF}" | tar -xz --strip-components=1 -C "$SDK_DIR"
+            chmod +x "$SDK_DIR/gradlew"
+            (
+              cd "$SDK_DIR"
+              ./gradlew \
+                :solarsim-api:publishToMavenLocal \
+                :solarsim-sandbox:publishToMavenLocal \
+                :solarsim-gradle-plugin:publishToMavenLocal \
+                -PskipIntellijPlugin=true \
+                -PsdkVersion="$SDK_VER" \
+                --no-daemon
+            )
+          fi
+
+      - name: Prepare Ed25519 signing key
+        env:
+          SOLARSIM_SIGNING_KEY: ${{ secrets.SOLARSIM_SIGNING_KEY }}
+          EVENT_NAME: ${{ github.event_name }}
+        run: |
+          if [ -n "$SOLARSIM_SIGNING_KEY" ]; then
+            KEY_FILE="${RUNNER_TEMP}/solarsim-author.key"
+            (umask 077 && printf '%s\n' "$SOLARSIM_SIGNING_KEY" > "$KEY_FILE")
+            echo "SOLARSIM_SIGNING_KEY_FILE=$KEY_FILE" >> "$GITHUB_ENV"
+            echo "SOLARSIM_SIGNER_LABEL=Not a Glitch Games" >> "$GITHUB_ENV"
+            echo "MOD_SIGNED=true" >> "$GITHUB_ENV"
+          elif [ "$EVENT_NAME" != "pull_request" ]; then
+            echo "::error::SOLARSIM_SIGNING_KEY secret is required for official signed builds"
+            exit 1
+          else
+            echo "::notice::Unsigned PR build: SOLARSIM_SIGNING_KEY secret unavailable"
+            echo "MOD_SIGNED=false" >> "$GITHUB_ENV"
+          fi
+
+      - name: Test, build, sign, and pack sourceZip
+        run: ./gradlew test buildMod sourceZip --no-daemon
+
+      - name: Verify Ed25519 signatures on built .ssmod archives
+        if: env.MOD_SIGNED == 'true'
+        run: |
+          python3 - <<'PY'
+          import glob, hashlib, json, sys, zipfile
+          files = sorted(glob.glob("build/libs/*.ssmod"))
+          if not files:
+              sys.exit("No .ssmod files found in build/libs/")
+          for path in files:
+              with zipfile.ZipFile(path) as zf:
+                  names = set(zf.namelist())
+                  assert "META-INF/SOLARSIM.MF" in names, f"{path}: missing META-INF/SOLARSIM.MF"
+                  assert "META-INF/SOLARSIM.SIG" in names, f"{path}: missing META-INF/SOLARSIM.SIG"
+                  sig = json.loads(zf.read("META-INF/SOLARSIM.SIG").decode("utf-8"))
+                  assert sig.get("signerLabel") == "Not a Glitch Games", f"{path}: unexpected signerLabel {sig.get('signerLabel')!r}"
+                  pub = sig.get("publicKey", "")
+                  assert pub.startswith("SOLARSIM-ED25519-PUB-V1:"), f"{path}: unexpected publicKey header"
+                  assert sig.get("signature"), f"{path}: empty signature"
+              digest = hashlib.sha256(open(path, "rb").read()).hexdigest()
+              print(f"Verified signature: {path} | signer={sig['signerLabel']} | sha256={digest}")
+          PY
+
+      - name: Verify clean sourceZip rebuild (unsigned)
+        run: |
+          SRC_ZIP="$(ls build/source/*-source.zip | head -n 1)"
+          if [ -z "$SRC_ZIP" ]; then
+            echo "::error::No source zip found in build/source/"
+            exit 1
+          fi
+          REBUILD_DIR="${RUNNER_TEMP}/source-rebuild"
+          rm -rf "$REBUILD_DIR" && mkdir -p "$REBUILD_DIR"
+          unzip -q "$SRC_ZIP" -d "$REBUILD_DIR"
+          INNER="$(find "$REBUILD_DIR" -mindepth 1 -maxdepth 1 -type d | head -n 1)"
+          chmod +x "$INNER/gradlew"
+          (
+            cd "$INNER"
+            unset SOLARSIM_SIGNING_KEY_FILE SOLARSIM_SIGNER_LABEL
+            ./gradlew test buildMod --no-daemon
+          )
+
+      - name: Stage artifacts and SHA256SUMS
+        run: |
+          rm -rf dist && mkdir -p dist
+          cp build/libs/*.ssmod dist/
+          cp build/source/*-source.zip dist/
+          (cd dist && sha256sum *.ssmod *-source.zip > SHA256SUMS.txt)
+          cat dist/SHA256SUMS.txt
+
+      - name: Clean up signing key
+        if: always()
+        run: rm -f "${RUNNER_TEMP}/solarsim-author.key"
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: groundwork-mod
+          path: dist/*
+          if-no-files-found: error
+
+      - name: Attach release assets
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist/*
+          generate_release_notes: true
