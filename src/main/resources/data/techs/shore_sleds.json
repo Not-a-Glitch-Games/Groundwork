@@ -1,0 +1,9 @@
+{
+  "id": "groundwork:shore_sleds",
+  "name": "Shore Sleds",
+  "description": "Water-filled hide skins, reed frames and damp-clay troughs: crude and tiring, but enough to haul ore and work on dry shore.",
+  "age": "groundwork:copper",
+  "scienceCost": 95,
+  "prerequisites": ["groundwork:dugout_boats"],
+  "home": {"materials": 0.08}
+}

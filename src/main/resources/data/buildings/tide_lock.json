@@ -1,0 +1,17 @@
+{
+  "id": "groundwork:tide_lock",
+  "name": "Tidal Causeway",
+  "description": "Flooded stone troughs and wet-hide sleds at the water's edge, letting aquatic peoples stage onto dry land and bare rock.",
+  "costs": {"solarsim:structurals": 24},
+  "requiredTech": "groundwork:shore_sleds",
+  "maxLevel": 2,
+  "map": {
+    "ground": ["coast"],
+    "shape": "harbor",
+    "workers": 1,
+    "size": 0.95,
+    "limit": 6,
+    "age": "groundwork:copper",
+    "home": {"materials": 0.14, "housing": 2}
+  }
+}

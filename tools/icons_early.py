@@ -274,6 +274,25 @@ def _(f):
     bubbles(f, (84, 178, 140), (-0.6, 0.46, 0.13), (-0.68, 0.24, 0.1))
 
 
+@icon("shore_sleds", COPPER_AGE)
+def _(f):
+    ground(f, 0.46, MUD)
+    f.polygon([(-1, 0.46), (-0.48, 0.46), (-0.58, 1), (-1, 1)], SEA)
+    # Curved wooden/reed sled runners with copper bindings
+    f.curve([(-0.78, 0.44), (-0.6, 0.5), (0.58, 0.5), (0.82, 0.28)], 0.1, WOOD)
+    f.line(-0.5, 0.3, 0.5, 0.3, 0.09, WOOD)
+    for x in (-0.36, 0.32):
+        f.line(x, 0.3, x, 0.48, 0.08, COPPER)
+    # Water-filled brine hide bladder lashed onto the sled
+    f.oval(-0.04, 0.02, 0.5, 0.28, HIDE)
+    f.oval(-0.06, -0.02, 0.38, 0.16, mix(WATER, CYAN, 0.35))
+    for x in (-0.28, 0.2):
+        f.line(x, -0.24, x, 0.3, 0.06, COPPER)
+    # Trailing water drops & copper ore nugget
+    bubbles(f, CYAN, (-0.64, 0.22, 0.08), (-0.48, 0.12, 0.06), (0.46, 0.16, 0.06))
+    f.polygon([(0.48, 0.3), (0.64, 0.1), (0.78, 0.26), (0.66, 0.42)], COPPER)
+
+
 @icon("barter", COPPER_AGE)
 def _(f):
     f.put(pot, -0.42, -0.2, 0.36, 0, CLAY, BONE)
