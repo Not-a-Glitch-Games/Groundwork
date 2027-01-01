@@ -10,6 +10,8 @@
     "shape": "obelisk",
     "size": 2.6,
     "group": "modern_wonder",
+    "interior": "hall",
+    "district": "trade",
     "limit": 1,
     "age": "groundwork:modern",
     "home": {"wealth": 4.2, "materials": 3.5, "stability": 4},

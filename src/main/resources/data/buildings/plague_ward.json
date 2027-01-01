@@ -10,6 +10,8 @@
     "shape": "dome",
     "workers": 2,
     "limit": 3,
+    "interior": "clinic",
+    "district": "homes",
     "age": "groundwork:medieval",
     "home": {"health": 4, "growth": 0.04, "wealth": -0.4}
   }

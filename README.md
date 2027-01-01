@@ -1,6 +1,6 @@
 # SolarSim: Groundwork
 
-An official add-on for SolarSim Civ, by Not a Glitch Studios. Get it in the game under **Mods**, or from [mods.solarsim.fun](https://mods.solarsim.fun). Requires game `0.8.8c8.8` or later.
+An official add-on for SolarSim Civ, by Not a Glitch Studios. Get it in the game under **Mods**, or from [mods.solarsim.fun](https://mods.solarsim.fun). Requires game `0.9.0` or later.
 
 Begin with one tribe on your own homeworld, place settlements and buildings on the planet's map, and lead your people through eight ages of history before launching into the Planetary Age and the usual space game.
 

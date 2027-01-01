@@ -1,10 +1,10 @@
 plugins {
-    id("net.notaglitch.solarsim.mod") version "0.2.0-0.8.8c8.7"
+    id("net.notaglitch.solarsim.mod") version "0.3.0-0.9.0"
 }
 
-val release = "0.1.3"
-val game = "0.8.8c8.8" // land access for aquatic peoples is in this version
-val sdk = "0.2.0-0.8.8c8.7" // the plugin above has to repeat it
+val release = "0.2.0"
+val game = "0.9.0" // families, zoning and insides of buildings are in this version
+val sdk = "0.3.0-$game" // the plugin above has to repeat it
 
 group = "net.notaglitch.solarsim.groundwork"
 version = release

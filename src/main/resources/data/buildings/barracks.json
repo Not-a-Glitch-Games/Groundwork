@@ -5,5 +5,13 @@
   "costs": {"solarsim:structurals": 760, "solarsim:credits": 270},
   "requiredTech": "groundwork:shield_wall",
   "maxLevel": 3,
-  "map": {"ground": ["home"], "shape": "tower", "workers": 2, "limit": 5, "age": "groundwork:iron", "home": {"defense": 26, "wealth": -0.4}}
+  "map": {
+    "ground": ["home"],
+    "shape": "tower",
+    "workers": 2,
+    "limit": 5,
+    "interior": "barracks",
+    "age": "groundwork:iron",
+    "home": {"defense": 26, "wealth": -0.4}
+  }
 }

@@ -1,0 +1,30 @@
+{
+  "id": "groundwork:the_cousin",
+  "title": "A Cousin of Yours",
+  "body": "A stranger with a cart full of children says that they are family. They have a story, a ring, and nearly the right nose.",
+  "spawn": {"on": "day", "chance": 0.003, "repeatEvery": 2600, "conditions": [{"type": "generation", "amount": 12}]},
+  "choices": [
+    {
+      "id": "welcome_them",
+      "label": "Welcome them",
+      "outcomeText": "It may even be true.",
+      "effects": [
+        {"type": "people", "amount": 0.02},
+        {"type": "resource", "target": "solarsim:food", "amount": -20},
+        {"type": "stability", "amount": 1}
+      ]
+    },
+    {
+      "id": "ask_the_elders",
+      "label": "Ask the elders",
+      "outcomeText": "It takes them a month. They find four other cousins on the way.",
+      "effects": [{"type": "resource", "target": "solarsim:science", "amount": 30}]
+    },
+    {
+      "id": "wish_them_luck",
+      "label": "Wish them luck",
+      "outcomeText": "The nose looks sad as it leaves.",
+      "effects": [{"type": "stability", "amount": -1}]
+    }
+  ]
+}

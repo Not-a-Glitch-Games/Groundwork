@@ -10,6 +10,8 @@
     "shape": "temple",
     "size": 2.4,
     "group": "ancient_wonder",
+    "interior": "library",
+    "district": "learning",
     "limit": 1,
     "age": "groundwork:ancient",
     "home": {"knowledge": 1.6, "stability": 3},

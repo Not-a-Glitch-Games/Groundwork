@@ -1,0 +1,20 @@
+{
+  "id": "groundwork:time_to_go",
+  "title": "{commander} Is Tired",
+  "body": "{commander} has led for a long time, and has started to talk about a garden. {heir} listens carefully.",
+  "spawn": {"on": "day", "chance": 0.0025, "repeatEvery": 2400, "conditions": [{"type": "generation", "amount": 4}, {"type": "heirs", "amount": 1}]},
+  "choices": [
+    {
+      "id": "let_heir_lead",
+      "label": "Let {heir} lead",
+      "outcomeText": "The garden is a success.",
+      "effects": [{"type": "succession"}, {"type": "stability", "amount": 3}]
+    },
+    {
+      "id": "one_more_winter",
+      "label": "One more winter",
+      "outcomeText": "It is a long one.",
+      "effects": [{"type": "stability", "amount": -1}, {"type": "resource", "target": "solarsim:science", "amount": 10}]
+    }
+  ]
+}

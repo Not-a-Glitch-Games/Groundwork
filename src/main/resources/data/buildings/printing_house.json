@@ -10,6 +10,8 @@
     "shape": "house",
     "workers": 2,
     "limit": 5,
+    "interior": "workshop",
+    "district": "learning",
     "age": "groundwork:early_modern",
     "home": {"knowledge": 1.9, "wealth": 0.4}
   }

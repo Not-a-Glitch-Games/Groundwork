@@ -1,0 +1,26 @@
+{
+  "id": "groundwork:two_heirs",
+  "title": "Two Who Would Lead",
+  "body": "{heir} is to lead one day. One of the other children has better ideas about everything, and has begun to say so at dinner.",
+  "spawn": {"on": "day", "chance": 0.0035, "repeatEvery": 1500, "conditions": [{"type": "heirs", "amount": 2}]},
+  "choices": [
+    {
+      "id": "it_stays_as_it_was",
+      "label": "It stays as it was",
+      "outcomeText": "{heir} hears all of the ideas anyway, for years.",
+      "effects": [{"type": "stability", "amount": 2}]
+    },
+    {
+      "id": "the_other_one_should_lea",
+      "label": "The other one should lead",
+      "outcomeText": "It is a loud evening, and a quiet week.",
+      "effects": [{"type": "change_heir"}, {"type": "stability", "amount": -2}]
+    },
+    {
+      "id": "let_them_argue_it_out",
+      "label": "Let them argue it out",
+      "outcomeText": "In front of everyone. It becomes a tradition.",
+      "effects": [{"type": "resource", "target": "solarsim:science", "amount": 8}]
+    }
+  ]
+}

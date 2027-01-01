@@ -1,0 +1,20 @@
+{
+  "id": "groundwork:same_face",
+  "title": "The Same Face",
+  "body": "Behind a wall, somebody has found a very old picture of the founder. Everyone looks at it, then at {heir}, then at the picture again.",
+  "spawn": {"on": "day", "chance": 0.003, "repeatEvery": 2600, "conditions": [{"type": "generation", "amount": 6}, {"type": "heirs", "amount": 1}]},
+  "choices": [
+    {
+      "id": "hang_it_up",
+      "label": "Hang it up",
+      "outcomeText": "Visitors are asked to guess who it is.",
+      "effects": [{"type": "stability", "amount": 3}]
+    },
+    {
+      "id": "study_it",
+      "label": "Study it",
+      "outcomeText": "The clothes alone tell a story that everyone had forgotten.",
+      "effects": [{"type": "resource", "target": "solarsim:science", "amount": 15}]
+    }
+  ]
+}

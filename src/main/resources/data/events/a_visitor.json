@@ -1,0 +1,31 @@
+{
+  "id": "groundwork:a_visitor",
+  "title": "Someone from the {tribe}",
+  "body": "A young traveler from the {tribe} has been here for three weeks now. They say it is about trade. They mostly talk to {commander}.",
+  "spawn": {"on": "day", "chance": 0.004, "repeatEvery": 900, "conditions": [{"type": "tribe_met", "amount": 1}, {"type": "no_partner"}]},
+  "choices": [
+    {
+      "id": "ask_them_to_stay",
+      "label": "Ask them to stay",
+      "outcomeText": "There is a wedding before the leaves turn, with drums from both sides.",
+      "effects": [
+        {"type": "suitor"},
+        {"type": "wedding"},
+        {"type": "tribe_attitude", "amount": 10},
+        {"type": "resource", "target": "solarsim:food", "amount": -8}
+      ]
+    },
+    {
+      "id": "let_us_see",
+      "label": "Let us see",
+      "outcomeText": "They will be here when {commander} looks for a partner.",
+      "effects": [{"type": "suitor"}, {"type": "tribe_attitude", "amount": 3}]
+    },
+    {
+      "id": "it_really_is_about_trade",
+      "label": "It really is about trade",
+      "outcomeText": "It isn't, but they are polite about it.",
+      "effects": [{"type": "resource", "target": "solarsim:credits", "amount": 8}, {"type": "tribe_attitude", "amount": -6}]
+    }
+  ]
+}

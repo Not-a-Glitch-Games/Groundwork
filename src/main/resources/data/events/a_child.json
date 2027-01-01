@@ -1,0 +1,20 @@
+{
+  "id": "groundwork:a_child",
+  "title": "{heir} Is Born",
+  "body": "{commander} hasn't slept in two days, and has never been so proud. The whole settlement has come to look.",
+  "spawn": {"on": "day", "chance": 0.002, "repeatEvery": 1700, "conditions": [{"type": "heirs", "amount": 1}]},
+  "choices": [
+    {
+      "id": "hold_a_feast",
+      "label": "Hold a feast",
+      "outcomeText": "Everyone agrees that {heir} has {partner}'s eyes, or possibly {commander}'s.",
+      "effects": [{"type": "resource", "target": "solarsim:food", "amount": -12}, {"type": "stability", "amount": 3}]
+    },
+    {
+      "id": "let_them_rest",
+      "label": "Let them rest",
+      "outcomeText": "By evening the doorstep is covered in small gifts.",
+      "effects": [{"type": "resource", "target": "solarsim:food", "amount": 6}]
+    }
+  ]
+}

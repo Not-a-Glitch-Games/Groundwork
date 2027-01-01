@@ -10,6 +10,7 @@
     "shape": "obelisk",
     "size": 2.8,
     "group": "space_program",
+    "interior": "launch",
     "limit": 1,
     "age": "groundwork:modern",
     "home": {"knowledge": 4.5, "stability": 5, "defense": 20},

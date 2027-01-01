@@ -5,5 +5,14 @@
   "costs": {"solarsim:structurals": 24200, "solarsim:credits": 8400},
   "requiredTech": "groundwork:banking",
   "maxLevel": 3,
-  "map": {"ground": ["home"], "shape": "palace", "workers": 2, "limit": 3, "age": "groundwork:early_modern", "home": {"wealth": 2.6}}
+  "map": {
+    "ground": ["home"],
+    "shape": "palace",
+    "workers": 2,
+    "limit": 3,
+    "interior": "hall",
+    "district": "trade",
+    "age": "groundwork:early_modern",
+    "home": {"wealth": 2.6}
+  }
 }

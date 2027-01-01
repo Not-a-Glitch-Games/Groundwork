@@ -5,5 +5,13 @@
   "costs": {"solarsim:structurals": 70},
   "requiredTech": "groundwork:irrigation",
   "maxLevel": 3,
-  "map": {"ground": ["home"], "shape": "hut", "limit": 6, "age": "groundwork:copper", "home": {"food": 0.25, "growth": 0.03}}
+  "map": {
+    "ground": ["home"],
+    "shape": "hut",
+    "limit": 6,
+    "interior": "storehouse",
+    "district": "homes",
+    "age": "groundwork:copper",
+    "home": {"food": 0.25, "growth": 0.03}
+  }
 }

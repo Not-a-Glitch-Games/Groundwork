@@ -12,6 +12,7 @@
     "size": 0.9,
     "limit": 2,
     "lastAge": "groundwork:iron",
+    "interior": "cave",
     "age": "groundwork:stone",
     "home": {"knowledge": 0.1, "stability": 2}
   }

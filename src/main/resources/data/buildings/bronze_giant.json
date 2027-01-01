@@ -10,6 +10,7 @@
     "shape": "obelisk",
     "size": 2.8,
     "group": "ancient_wonder",
+    "interior": "monument",
     "limit": 1,
     "age": "groundwork:ancient",
     "home": {"defense": 60, "stability": 6},

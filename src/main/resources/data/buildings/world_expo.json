@@ -10,6 +10,7 @@
     "shape": "dome",
     "size": 2.6,
     "group": "modern_wonder",
+    "interior": "theater",
     "limit": 1,
     "age": "groundwork:modern",
     "home": {"stability": 7, "wealth": 4.5, "health": 5},

@@ -10,6 +10,8 @@
     "shape": "school",
     "workers": 2,
     "limit": 4,
+    "interior": "laboratory",
+    "district": "learning",
     "age": "groundwork:modern",
     "home": {"knowledge": 4.2, "wealth": -1.1}
   }

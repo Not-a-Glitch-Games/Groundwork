@@ -5,5 +5,15 @@
   "costs": {"solarsim:structurals": 720, "solarsim:credits": 360},
   "requiredTech": "groundwork:coinage",
   "maxLevel": 2,
-  "map": {"ground": ["home"], "shape": "palace", "workers": 1, "needs": "gold", "limit": 2, "age": "groundwork:iron", "home": {"wealth": 0.9}}
+  "map": {
+    "ground": ["home"],
+    "shape": "palace",
+    "workers": 1,
+    "needs": "gold",
+    "limit": 2,
+    "interior": "workshop",
+    "district": "trade",
+    "age": "groundwork:iron",
+    "home": {"wealth": 0.9}
+  }
 }

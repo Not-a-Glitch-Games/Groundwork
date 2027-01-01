@@ -1,0 +1,20 @@
+{
+  "id": "groundwork:across_the_border",
+  "title": "A Wedding Across the Border",
+  "body": "{partner}'s relatives have come to visit, with guards, cooks and opinions.",
+  "spawn": {"on": "day", "chance": 0.004, "repeatEvery": 1800, "conditions": [{"type": "partner_country"}]},
+  "choices": [
+    {
+      "id": "show_them_everything",
+      "label": "Show them everything",
+      "outcomeText": "They go home impressed, and say so to those who matter there.",
+      "effects": [{"type": "country_attitude", "amount": 10}, {"type": "resource", "target": "solarsim:credits", "amount": -20}]
+    },
+    {
+      "id": "talk_about_trade",
+      "label": "Talk about trade",
+      "outcomeText": "It turns out that {partner} is very good at this.",
+      "effects": [{"type": "resource", "target": "solarsim:credits", "amount": 35}, {"type": "country_attitude", "amount": 3}]
+    }
+  ]
+}

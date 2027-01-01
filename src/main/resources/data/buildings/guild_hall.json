@@ -10,6 +10,8 @@
     "shape": "market",
     "workers": 2,
     "limit": 5,
+    "interior": "hall",
+    "district": "trade",
     "age": "groundwork:medieval",
     "home": {"wealth": 0.9, "materials": 0.8}
   }

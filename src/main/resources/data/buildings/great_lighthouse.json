@@ -10,6 +10,7 @@
     "shape": "tower",
     "size": 2.6,
     "group": "ancient_wonder",
+    "interior": "lighthouse",
     "limit": 1,
     "age": "groundwork:ancient",
     "home": {"wealth": 1.6, "stability": 4},

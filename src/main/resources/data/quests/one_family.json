@@ -1,0 +1,53 @@
+{
+  "id": "groundwork:one_family",
+  "title": "One Family",
+  "start": {"conditions": [{"type": "generation", "amount": 1}]},
+  "stages": [
+    {
+      "id": "partner",
+      "text": "When there is something to decide, everyone looks at {commander}. But nobody leads forever. Open the Family page, and choose who will share {commander}'s life, or let the family see to it.",
+      "goals": [{"type": "partner"}],
+      "effects": [{"type": "resource", "target": "solarsim:food", "amount": 8}]
+    },
+    {
+      "id": "child",
+      "text": "{commander} and {partner} have built a house with too many rooms.",
+      "goals": [{"type": "heirs", "amount": 1}],
+      "effects": [{"type": "stability", "amount": 2}]
+    },
+    {
+      "id": "heir",
+      "text": "{heir} is learning what a leader does: mostly, listening. One day it will be their turn.",
+      "goals": [{"type": "generation", "amount": 2}],
+      "effects": [
+        {"type": "resource", "target": "solarsim:science", "amount": 8},
+        {"type": "message", "text": "The first of many: {commander} leads your people now"}
+      ]
+    },
+    {
+      "id": "ten",
+      "text": "Some of the family are remembered in songs, and some only for their bread. See ten of them lead your people.",
+      "goals": [{"type": "generation", "amount": 10}],
+      "effects": [{"type": "stability", "amount": 3}, {"type": "resource", "target": "solarsim:science", "amount": 40}]
+    },
+    {
+      "id": "twenty",
+      "text": "Half of the town has the founder's eyes by now, and the other half is married to them. See twenty of the family lead.",
+      "goals": [{"type": "generation", "amount": 20}],
+      "effects": [{"type": "stability", "amount": 3}, {"type": "resource", "target": "solarsim:credits", "amount": 120}]
+    },
+    {
+      "id": "thirty",
+      "text": "Their names fill a wall. See thirty of them lead your people.",
+      "goals": [{"type": "generation", "amount": 30}],
+      "effects": [
+        {"type": "stability", "amount": 4},
+        {"type": "resource", "target": "solarsim:science", "amount": 900},
+        {
+          "type": "message",
+          "text": "From one fire to all of this. The family stands before the wall of names, and looks for its own noses."
+        }
+      ]
+    }
+  ]
+}

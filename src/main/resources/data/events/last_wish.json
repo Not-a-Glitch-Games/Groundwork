@@ -1,0 +1,26 @@
+{
+  "id": "groundwork:last_wish",
+  "title": "A Last Wish",
+  "body": "Before the end, the old head of the family asked for one thing: to be remembered. It is the first morning on which {commander} decides.",
+  "spawn": {"on": "heir", "chance": 0.3, "repeatEvery": 1100, "conditions": [{"type": "generation", "amount": 2}]},
+  "choices": [
+    {
+      "id": "raise_a_stone",
+      "label": "Raise a stone",
+      "outcomeText": "It is a good stone. The children climb on it.",
+      "effects": [{"type": "resource", "target": "solarsim:structurals", "amount": -12}, {"type": "stability", "amount": 4}]
+    },
+    {
+      "id": "plant_a_tree",
+      "label": "Plant a tree",
+      "outcomeText": "In a hundred years, nobody will know why the square was built around it.",
+      "effects": [{"type": "health", "amount": 2}, {"type": "stability", "amount": 1}]
+    },
+    {
+      "id": "get_to_work",
+      "label": "Get to work",
+      "outcomeText": "That would have pleased them, too.",
+      "effects": [{"type": "resource", "target": "solarsim:structurals", "amount": 6}]
+    }
+  ]
+}

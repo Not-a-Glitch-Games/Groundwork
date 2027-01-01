@@ -10,6 +10,7 @@
     "shape": "steps",
     "size": 2.4,
     "group": "ancient_wonder",
+    "interior": "gardens",
     "limit": 1,
     "age": "groundwork:ancient",
     "home": {"health": 5, "food": 1.2, "stability": 5},

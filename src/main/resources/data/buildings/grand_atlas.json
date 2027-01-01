@@ -10,6 +10,8 @@
     "shape": "harbor",
     "size": 2.8,
     "group": "early_modern_wonder",
+    "interior": "library",
+    "district": "learning",
     "limit": 1,
     "age": "groundwork:early_modern",
     "home": {"wealth": 4.2, "food": 1.5},

@@ -10,6 +10,8 @@
     "shape": "hut",
     "workers": 1,
     "needs": "clay",
+    "interior": "workshop",
+    "district": "industry",
     "age": "groundwork:copper",
     "home": {"wealth": 0.16, "materials": 0.08}
   }

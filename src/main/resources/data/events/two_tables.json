@@ -1,0 +1,24 @@
+{
+  "id": "groundwork:two_tables",
+  "title": "Two Peoples, One Table",
+  "body": "The families of {commander} and {partner} are to eat together for the first time. Nobody can agree on what to cook.",
+  "spawn": {"on": "day", "chance": 0.004, "repeatEvery": 1500, "conditions": [{"type": "partner_tribe"}]},
+  "choices": [
+    {
+      "id": "cook_everything",
+      "label": "Cook everything",
+      "outcomeText": "The {tribe} take the leftovers home, and the recipe.",
+      "effects": [{"type": "resource", "target": "solarsim:food", "amount": -18}, {"type": "tribe_attitude", "amount": 12}]
+    },
+    {
+      "id": "everyone_cooks_for_the_o",
+      "label": "Everyone cooks for the others",
+      "outcomeText": "Some of it is even good.",
+      "effects": [
+        {"type": "stability", "amount": 2},
+        {"type": "tribe_attitude", "amount": 6},
+        {"type": "resource", "target": "solarsim:science", "amount": 4}
+      ]
+    }
+  ]
+}

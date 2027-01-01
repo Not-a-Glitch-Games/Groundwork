@@ -11,6 +11,8 @@
     "workers": 2,
     "needs": "oil",
     "limit": 4,
+    "interior": "power",
+    "district": "industry",
     "age": "groundwork:modern",
     "home": {"wealth": 3.2, "materials": 2, "health": -2}
   }

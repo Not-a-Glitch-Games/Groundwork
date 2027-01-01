@@ -10,6 +10,8 @@
     "shape": "factory",
     "workers": 2,
     "limit": 4,
+    "interior": "power",
+    "district": "industry",
     "age": "groundwork:modern",
     "home": {"materials": 2.8, "wealth": 2.2, "housing": 16}
   }
